@@ -42,7 +42,9 @@
 - The book documents the physical barrier to "open" weights: Moonshot's
   own blog recommends deployment on "supernodes of 64+ accelerators,"
   with an arithmetic estimate of ~5.6TB (BF16), ~2.8TB (INT8), or ~1.4TB
-  (INT4) storage — noting sparsity (32B active of 2.8T total, 1.8%)
+  (INT4) storage — noting sparsity
+  (Corrected on December 6, 2026)
+  (104B active of 2.8T total, about 3.7%)
   reduces compute but not memory footprint, since all 896 experts must be
   held in memory
 
@@ -97,6 +99,26 @@
   open-weight strategy reflects genuine openness or a state-directed
   soft-power play — stating "断じない、という判断" (the decision not to
   adjudicate) is itself the strongest claim the book can responsibly make
+
+- Updates through v1.7 (December 5, 2026): Artificial Analysis revised
+  its Intelligence Index to v5 on October 27, 2026 (about 60% private
+  evaluations); by the company's own announcement the gap between the top
+  closed and top open-weight models widened from 3 to 12 points, and Kimi
+  K3 now shows "N/A" on the current version. As of December 5 (v5.0.2):
+  Claude Fable 5.2 65 vs. Kimi K3.1 Pro 47 (weights released November 4;
+  1.56 TB MXFP4, same as K3; license text identical to the Kimi K3 License
+  except for the name). Amazon Ergo (December 1; 1.1T; 626 GB MXFP4) scores
+  38, the top U.S. open-weight model, and its license draws the same
+  Model-as-a-Service line ($20M over any 12 consecutive months) as Kimi
+  K3 and Meta's Muse Model License. GLM-5.4 (November 23) and MiniMax M4
+  (December 3) launched without weights, citing safety work. The book
+  records Anthropic's September 10 threat report (Moonshot allegedly relayed
+  ~300,000 customer requests via 5,380 fraudulent accounts) and joint
+  advisory AA26-251A as [party-to-the-claim], with no third-party
+  verification found; the EO 14409 framework (reportedly seven pages,
+  closed models only) withheld in full on October 30; and the BIS
+  overseas-compute rule (effective November 19) and House report
+  (November 20) as state levers moving to compute and procurement
 
 ## Author & Full Catalog
 

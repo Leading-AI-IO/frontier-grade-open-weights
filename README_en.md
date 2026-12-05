@@ -4,7 +4,7 @@
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![Language](https://img.shields.io/badge/Language-Japanese%20%7C%20English-blue)](docs/)
-[![Last Updated](https://img.shields.io/badge/Last%20Updated-2026--10--19-brightgreen)](https://github.com/Leading-AI-IO/frontier-grade-open-weights/releases)
+[![Last Updated](https://img.shields.io/badge/Last%20Updated-2026--12--05-brightgreen)](https://github.com/Leading-AI-IO/frontier-grade-open-weights/releases)
 
 <p align="left">
   <img src="./assets/ogp_design.png" width="90%">
@@ -51,6 +51,9 @@ On August 27–28, 2026, Z.ai published the GLM-5.3 weights (753B, 756 GB) on Hu
 **Addendum (October 19, 2026): U.S. open weights have rejoined the line. Their license drew the same line as Kimi K3.** 
 On October 15, 2026, Meta published the weights of Muse Spark Open (816B, 42B active) on Hugging Face. Under independent measurement (Artificial Analysis Intelligence Index v4.3.2), it scores 39—far above gpt-oss-120b (12) and Llama 4 Maverick (9), the two U.S. models this book used as evidence—narrowing the gap to the highest Chinese score (GLM-5.3 at 45) to six points. Its license, the "Muse Model License," drops the MAU clause and instead requires a separate written agreement with Meta for Model-as-a-Service businesses whose aggregate gross revenue, including affiliates, exceeds US$20 million over any consecutive twelve months — **the same amount and the same period as the Kimi K3 License.** The distributed BF16 weights total about 1.64 TB. Meta wrote that the model "runs on your desktop" using two Mac Studios, but the two machines' combined unified memory is one terabyte, and the precision used is not stated. **Privileged Open is not an attribute of a country.** The verification is recorded in Addendum 2 to Chapter 1 and Addendum 4 to Chapters 3 and 4.
 
+**Addendum (December 5, 2026): When the ruler changed, the gap quadrupled. The weight of the top door did not change.**
+On October 27, 2026, Artificial Analysis revised its Intelligence Index to v5. Private evaluations now make up about 60% of the index, and according to the company's announcement, the gap between the top closed and top open-weight models **widened from 3 points to 12.** GLM-5.3 fell from 45 to 32 and Muse Spark Open from 39 to 25, while **Kimi K3, the starting point of this book, has no number on the current version.** As of December 5 (v5.0.2), the leader, Claude Fable 5.2, scores 65 and the top open-weight model, Kimi K3.1 Pro (weights released November 4), scores 47—a gap of 18 points. Kimi K3.1 Pro's distribution size is the same 1.56 TB as Kimi K3, and **its license is word for word identical except for the name.** On December 1, Amazon released Amazon Ergo (1.1T, 626 GB), which at 38 became the top U.S. open-weight model. Its license also requires a separate agreement for Model-as-a-Service businesses with total revenue above US$20 million over twelve consecutive months — **the third license to draw the same line.** Meanwhile, GLM-5.4 and MiniMax M4 were launched without their weights, pending safety work: **the time barrier has returned.** On distillation, accusations from three U.S. agencies and Anthropic were added, but there is still no third-party verification. The U.S. review framework was reported to have been completed as a seven-page document but was withheld in full, and state controls have begun to target compute and procurement. The verification is recorded in the addenda to Chapters 1, 2, 3, 4, 6, 7, and 8.
+
 ---
 
 ## 📄 Document
@@ -68,6 +71,7 @@ This is a **continuously observed** open-source book. Because its subject is sti
 
 | Version | Date | Contents |
 | --- | --- | --- |
+| [**v1.7**](https://github.com/Leading-AI-IO/frontier-grade-open-weights/releases/tag/v1.7) | 2026-12-05 | Added Intelligence Index v5, Kimi K3.1 Pro, Amazon Ergo, the unreleased weights of GLM-5.4 and MiniMax M4, the distillation accusations by Anthropic and the U.S. government, the withholding of the U.S. review framework, and the BIS rule, House report, and Moonshot IPO reporting (Prologue, Chapters 1, 2, 3, 4, 6, 7, 8, and Epilogue); corrected Kimi K3's active parameters in llms.txt to 104B (about 3.7%) |
 | [**v1.6**](https://github.com/Leading-AI-IO/frontier-grade-open-weights/releases/tag/v1.6) | 2026-10-19 | Added Meta's Muse Spark Open (weight release, independent measurement, and the Muse Model License) (Chapters 1, 3, and 4) |
 | [**v1.5**](https://github.com/Leading-AI-IO/frontier-grade-open-weights/releases/tag/v1.5) | 2026-10-18 | Added GLM-5.3 weight release and license text, DeepSeek V4.1 Flash, and the reported Moonshot IPO filing (Prologue, Chapters 3, 4, and 8) |
 | [**v1.4**](https://github.com/Leading-AI-IO/frontier-grade-open-weights/releases/tag/v1.4) | 2026-09-25 | Added the gap as described before Congress, the revised evaluation index, the distillation estimate, Hugging Face primary documents, and adoption metrics (Prologue, Chapters 1, 2, 6, 7, and 8). Corrected the ATOM Report reversal date in Chapter 8 |
