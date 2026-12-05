@@ -136,6 +136,9 @@ The entire argument of this book is contained in that one question.
 (Added on October 18, 2026)<br/>
 The right-hand column of this table is an observation of Kimi K3. Since then, GLM-5.3 (weights released August 27–28, 2026; 753B; GLM-5.3 License) and DeepSeek V4.1 Flash (released September 10, 2026; 552B; MIT License) have published their weights, and the combination of license text and storage size is no longer a single pattern. See Addendum 3 to Chapter 3 and Addendum 3 to Chapter 4.
 
+(Added on December 5, 2026)<br/>
+Since then, Kimi K3.1 Pro (released November 4, 2026; 2.8T; 1.56TB; Kimi K3.1-Pro License) and Amazon Ergo (released December 1, 2026; 1.1T; 626GB; Amazon Ergo Open-Weights License) have published their weights. See Addendum 5 to Chapter 3 and Addendum 5 to Chapter 4.
+
 ## Who This Book Is For—and Its Map
 
 This book is written for three groups.
@@ -345,6 +348,47 @@ The execution requirements of Muse Spark Open are recorded in Addendum 4 to Chap
 
 *The figure of 39 for Muse Spark Open also appears in Meta's official model card. This addendum uses the value confirmed on Artificial Analysis's model page (accessed October 19, 2026). The current values for gpt-oss-120b and Llama 4 Maverick were confirmed on the same company's model pages on the same day. The values for GLM-5.3, Kimi K3, and DeepSeek V4.1 Flash are those in Addendum 3 to Chapter 3 (accessed October 18, 2026).
 
+## Addendum 3 (December 5, 2026): When the Ruler Changed, the Gap Changed
+
+(Added on December 5, 2026)<br/>
+Addendum 2 put the gap between the best U.S. and Chinese open-weight models at 6 points on Artificial Analysis Intelligence Index v4.3.2.<br/>
+On October 27, 2026, Artificial Analysis revised the Intelligence Index to v5 (the details are in Addendum 2 to Chapter 2).<br/>
+In its announcement, the company wrote that the gap between the top closed model and the top open-weight model had **"widened from 3 points to 12."**<br/>
+According to the same announcement, among models whose weights had been released that day, the highest were DeepSeek V4.1 Flash 1017 (max) and GLM-5.3 (max) at 32, 26 points behind the leader, Claude Opus 5.5 (58).<br/>
+Kimi K3.1 Pro, listed as the top open-weight model, had not yet released its weights at that point.
+
+Here is the line-up again, as displayed on December 5, 2026 (v5.0.2).
+
+| | Developer | Weights | Intelligence Index (v5.0.2) |
+|---|---|---|---|
+| Claude Fable 5.2 (Max) | Anthropic (U.S.) | Not released | 65 |
+| **Kimi K3.1 Pro** | **Moonshot AI (China)** | **Released (November 4)** | **47** |
+| **Amazon Ergo** | **Amazon (U.S.)** | **Released (December 1)** | **38** |
+| Tencent Hy4 | Tencent (China) | Released | 35 |
+| DeepSeek V4.1 Flash 1017 (Max) | DeepSeek (China) | Released | 32 |
+| GLM-5.3 (max) | Z.ai (China) | Released | 32 |
+| Inkling 2 Small | Thinking Machines (U.S.) | Released | 31 |
+| Muse Spark Open (Xhigh) | Meta (U.S.) | Released | 25 |
+| gpt-oss-120b (High) | OpenAI (U.S.) | Released | 4 |
+
+The gap between the top closed model and the top open-weight model is **18 points**.<br/>
+The top U.S. open-weight model is no longer Muse Spark Open but Amazon Ergo, 9 points behind the top Chinese model.<br/>
+The "6 points" in Addendum 2 is a v4.3.2 value and cannot be compared with the "9 points" on v5.0.2.
+
+This chapter's proposition—**the gap stabilized at a level of a few months**—is a proposition about a gap measured in months.<br/>
+What v5 shows is a gap in points, not in months. This addendum neither confirms nor refutes the proposition.<br/>
+One fact remains, however. Before any model changed, a change of ruler alone widened the gap between the leaders from 3 points to 12.<br/>
+This chapter wrote, "Measure the same phenomenon, get an answer twice as large." Under v5, the answer was not twice as large but four times.
+
+On October 28, 2026, Lambert wrote of v5 that the previous version "was flattering the open weight models too strongly."<br/>
+In the same post, he also wrote that the idea of open models' demise "seems greatly exaggerated."<br/>
+Both are a researcher's assessments, not measurements.
+
+**Whether the gap narrowed or widened depends on which ruler you choose.**<br/>
+This book adopts neither answer. It adopts only numbers that carry a version and a date.
+
+*The values in this addendum are those displayed on Artificial Analysis's leaderboard and model pages (accessed December 5, 2026). Kimi K3.1 Pro was shown at 46 at the v5 announcement (before its weights were released) and at 47 on the current v5.0.2. The Kimi K3 model page now displays its Intelligence Index as "N/A" on the current version.*
+
 ### References
 
 1. Epoch AI, “Open-weight models lag state-of-the-art by around 3 months on average” (October 30, 2025; average 3.5-month lag / 7-point ECI gap from January 2023 to October 2025)
@@ -385,6 +429,15 @@ The execution requirements of Muse Spark Open are recorded in Addendum 4 to Chap
     <https://artificialanalysis.ai/models/llama-4-maverick>
 16. Nathan Lambert (Interconnects), "Meta shakes up the frontiers, open and closed" (October 17, 2026; assessment that the gap between the best American and Chinese open models has, in many ways, been reduced roughly by half)
     <https://www.interconnects.ai/p/meta-shakes-up-the-frontiers-open>
+
+(Added on December 5, 2026)<br/>
+17. Artificial Analysis, "Announcing Artificial Analysis Intelligence Index v5" (October 27, 2026; **"The open weights gap widens from 3 points to 12"** / Kimi K3.1 Pro (weights not yet released) 46 / top released weights: DeepSeek V4.1 Flash 1017 (max) and GLM-5.3 (max) at 32 / leader Claude Opus 5.5 at 58)
+    <https://artificialanalysis.ai/articles/artificial-analysis-intelligence-index-v5>
+18. Artificial Analysis, "LLM Leaderboard," "Comparison of Open Source Models" (Intelligence Index v5.0.2: Claude Fable 5.2 (Max) 65 / Kimi K3.1 Pro 47 / Amazon Ergo 38 / Tencent Hy4 35 / DeepSeek V4.1 Flash 1017 (Max) 32 / Inkling 2 Small 31 / Muse Spark Open (Xhigh) 25 / gpt-oss-120b (High) 4; accessed December 5, 2026)
+    <https://artificialanalysis.ai/leaderboards/models>
+    <https://artificialanalysis.ai/models/open-source>
+19. Nathan Lambert (Interconnects), "Artificial Analysis v5 and the benchmarker's dilemma" (October 28, 2026; the previous version flattered open-weight models too strongly / the gap is largest on science evaluations)
+    <https://www.interconnects.ai/p/artificial-analysis-v5-and-the-benchmarkers>
 
 <br/>
 
@@ -536,12 +589,52 @@ This chapter’s proposition holds here as well.<br/>
 **Even an index with the same name from the same organization becomes a different number when its version changes.**<br/>
 When citing a number, one must state not only who measured it, but also when, and under which version.
 
+## Addendum 2 (December 5, 2026): The Ruler Was Rewritten Once More
+
+(Added on December 5, 2026)<br/>
+Addendum 1 recorded that Artificial Analysis revised the Intelligence Index four times between July and September, raising the share of private test sets from 20% to 45%.<br/>
+On October 27, 2026, the company announced v5. **The ruler was rewritten once more.**
+
+The revision made the following changes:
+
+* **Added**: FrontierCode 2.0 (Cognition's private real-world coding evaluation) and Terminal-Bench-Science (70 science tasks performed in a terminal)
+* **Replaced**: Humanity's Last Exam with HLE-Diamond; CritPt with CritPt v2, a private 40-question set
+* **Removed**: GDPval-AA v2.1, SciCode, AA-LCR v1.1
+* **Weighting**: four areas—knowledge work, coding, science, and general—at 25% each
+* **Private share**: about 60% of the index now uses private test sets or held-out answers
+
+The private share went from 20% in v4.1, to 45% in v4.3, to about 60%.<br/>
+The numbers for the same models moved again.
+
+| | v4.3.2 (accessed October 18–19, 2026) | v5.0.2 (accessed December 5, 2026) |
+|---|---|---|
+| GLM-5.3 (max) | 45 | 32 |
+| Muse Spark Open (Xhigh) | 39 | 25 |
+| Kimi K3 (max) | 44 | **N/A** |
+
+The Kimi K3 model page now says the model is deprecated and recommends its successor, Kimi K3.1 Pro.<br/>
+Its Intelligence Index field reads "N/A."
+
+In the Prologue, this book cited Kimi K3's score of 57. That 57 was displayed as 44 in September; today no number is displayed at all.<br/>
+**Kimi K3, the starting point of this book, has no number on the current ruler.**
+
+Addendum 1 recorded that the revision from v4.1 to v4.3 widened the gap between Kimi K3 and Fable 5 from 3 points to 6.<br/>
+With the revision to v5, the company's announcement put the gap between the top closed and top open-weight models at 12 points, up from 3 (Addendum 3 to Chapter 1).<br/>
+Within this book's records, both revisions that raised the private share also widened the gap.<br/>
+This book has not established whether the two facts are causally linked, however. The private share was not the only thing the company changed in its revisions.
+
+This chapter's proposition still holds.<br/>
+**When citing a number, state not only who measured it but when, and on which version.**<br/>
+And when the version changes, some models stop being measured at all.
+
 ### References
 
 1. Artificial Analysis, “Kimi K3 – Intelligence, Performance & Price Analysis” (Intelligence Index 57 / weights not publicly available)
    <https://artificialanalysis.ai/models/kimi-k3>
    (Added on September 25, 2026)<br/>
    Value as of July 18, 2026 (v4.1). As of September 2026, the same URL displays values recalculated under v4.3.2.
+   (Added on December 5, 2026)<br/>
+   As of December 5, 2026, the same URL displays the Intelligence Index as "N/A" (v5.0.2).
 2. Artificial Analysis, “AI Model & API Providers Analysis” (Fable 5 = 60 / GPT-5.6 Sol = 59 / Kimi K3 = 57)
    <https://artificialanalysis.ai/>
    (Added on September 25, 2026)<br/>
@@ -566,6 +659,14 @@ When citing a number, one must state not only who measured it, but also when, an
     <https://artificialanalysis.ai/articles/artificial-analysis-intelligence-index-v4-2>
 11. Artificial Analysis, “Announcing the Artificial Analysis Intelligence Index v4.3” (September 7, 2026; Terminal-Bench 4.0 / AutomationBench-AA / 45% private-test weighting / Fable 5 = 50, GPT-5.6 Sol = 47)
     <https://artificialanalysis.ai/articles/artificial-analysis-intelligence-index-v4-3>
+
+(Added on December 5, 2026)<br/>
+12. Artificial Analysis, "Announcing Artificial Analysis Intelligence Index v5" (October 27, 2026; added FrontierCode 2.0 and Terminal-Bench-Science / replaced with HLE-Diamond and CritPt v2 / removed GDPval-AA v2.1, SciCode, AA-LCR v1.1 / four areas at 25% each / about 60% private test sets or held-out answers)
+    <https://artificialanalysis.ai/articles/artificial-analysis-intelligence-index-v5>
+13. Artificial Analysis, "GLM-5.3," "Muse Spark Open," "Kimi K3" (Intelligence Index v5.0.2: GLM-5.3 32 / Muse Spark Open 25 / Kimi K3 shown as "N/A" and deprecated; accessed December 5, 2026)
+    <https://artificialanalysis.ai/models/glm-5-3>
+    <https://artificialanalysis.ai/models/muse-spark-open>
+    <https://artificialanalysis.ai/models/kimi-k3>
 
 <br/>
 
@@ -912,6 +1013,56 @@ Against Addendum 3's "not a number that runs locally," the party itself has now 
 
 *Regarding the total parameter count of Muse Spark Open, the body of the official model card and Meta's official blog give 816B, while the Hugging Face metadata displays 822,036,529,664 (822B) (BF16 821,906,490,368; F32 130,039,296). No official explanation for the difference could be found. This addendum uses the body figure of 816B. The distribution size is the sum of the sizes of each safetensors file returned by the Hugging Face API (retrieved October 19, 2026).
 
+## Addendum 5 (December 5, 2026): The Weight of the Top Door Did Not Change
+
+(Added on December 5, 2026)<br/>
+Addendum 4 added Muse Spark Open as a fourth data point.<br/>
+Since then, a fifth and a sixth data point have published their weights.
+
+### A Fifth Data Point: Kimi K3.1 Pro
+
+On October 23, 2026, Moonshot AI launched Kimi K3.1 Pro in its own services and API.<br/>
+The weights were published on Hugging Face on November 4, as Moonshot had announced. Access is ungated; no application is required.<br/>
+According to the official model card, it is post-trained from Kimi K3, with 2.8 trillion total parameters, 104B active, and a context window of about 1.05 million tokens.
+
+By the values returned by the Hugging Face API, the safetensors are split into 96 files totaling 1,561,293,160,568 bytes—**about 1.56TB**.<br/>
+That is the same size as the 1.56TB of Kimi K3 recorded in Addendum 1.<br/>
+**The weight of the top door did not change.**
+
+The weights came out 12 days after launch. For Kimi K3, it was 10 days.<br/>
+Addendum 1's "release date and arrival date are different dates" repeated itself with the successor model.
+
+### A Sixth Data Point: Amazon Ergo
+
+On December 1, 2026, Amazon released Amazon Ergo.<br/>
+According to the official model card, it was developed by Amazon Frontier Model Research (FMR), with 1.1 trillion total parameters, 55B active, and a context window of 1 million tokens.<br/>
+It is distributed in three formats—MXFP4, MXFP8, and BF16. By the Hugging Face API's values, the MXFP4 repository is split into 65 files totaling 626,061,868,552 bytes—**about 626GB**.
+
+| | Total parameters | Distribution size | Format | Intelligence Index (v5.0.2) |
+|---|---|---|---|---|
+| Kimi K3.1 Pro | 2.8T | about 1.56TB | MXFP4 | 47 |
+| Amazon Ergo | 1.1T | about 626GB | MXFP4 | 38 |
+| Muse Spark Open | 816B | about 1.64TB | BF16 | 25 |
+| GLM-5.3 | 753B | 756GB | BF16 / F8 | 32 |
+
+Amazon Ergo's distribution size is about 40% of Kimi K3.1 Pro's.<br/>
+Compared in the same MXFP4 format, it is 40% of the size and scores 38 against 47.
+
+### The Physical Barrier Did Not Move at the Top
+
+Addendum 2 wrote that "the height of the wall is not proportional to scale," and Addendum 3 backed that with independent measurement.<br/>
+This addendum adds two facts:
+
+* The top open-weight model held first place at an unchanged 1.56TB
+* One step below it, a U.S. model reached 38 at less than half the size
+
+**The physical barrier did not come down at the top. It came down one step below.**
+
+This addendum has not confirmed the official execution requirements of either model.<br/>
+What could be confirmed is the distribution size only. Whether a model less than half the size fits on a single machine remains a separate question.
+
+*The release date of the Kimi K3.1 Pro weights is based on Moonshot's announcement and reporting (AICoder, November 4, 2026). The first commit in the Hugging Face repository is dated November 2, 2026 (UTC), before the public release. The Amazon Ergo repository's creation time, per the Hugging Face API, is November 23, 2026 (UTC), also before the release date (December 1). All distribution sizes are the sums of safetensors sizes retrieved from the Hugging Face API on December 5, 2026.*
+
 ### References
 
 1. Moonshot AI, “Kimi K3 Tech Blog: Open Frontier Intelligence” (supernode with 64+ accelerators recommended / MXFP4 weights and MXFP8 activations / Stable LatentMoE with 16 of 896 experts active / API prices of $3 and $15, cached input $0.30)
@@ -956,6 +1107,19 @@ Against Addendum 3's "not a number that runs locally," the party itself has now 
    <https://research.meta.ai/blog/muse-spark-open>
 18. Artificial Analysis, "Muse Spark Open" (Intelligence Index v4.3.2: Muse Spark Open (Xhigh) 39 / 816B total, 42B active / open weights; accessed October 19, 2026)
    <https://artificialanalysis.ai/models/muse-spark-open>
+
+(Added on December 5, 2026)<br/>
+19. Moonshot AI, "moonshotai/Kimi-K3.1-Pro," official Hugging Face model card (post-trained from Kimi K3 / 2.8T total, 104B activated / 1,048,576 tokens / 96 safetensors files totaling 1,561,293,160,568 bytes / gated: false / License: kimi-k3.1-pro / first commit November 2, 2026 (UTC); retrieved December 5, 2026)
+    <https://huggingface.co/moonshotai/Kimi-K3.1-Pro>
+20. Amazon, "Amazon-FMR/Ergo," official Hugging Face model card (developed by Amazon Frontier Model Research / Release date: December 1, 2026 / 1.1T total, 55B active / 8 of 256 routed experts plus 1 shared / 1M tokens / MXFP4, 65 safetensors files totaling 626,061,868,552 bytes / License: Amazon Ergo Open-Weights License; retrieved December 5, 2026)
+    <https://huggingface.co/Amazon-FMR/Ergo>
+21. Amazon, "Introducing Amazon Ergo: A fast, cost-effective open-weights model" (December 1, 2026)
+    <https://www.aboutamazon.com/amazon-ergo>
+22. Artificial Analysis, "Kimi K3.1 Pro," "Amazon Ergo" (Intelligence Index v5.0.2: Kimi K3.1 Pro 47 / Amazon Ergo 38; both Open weights model; accessed December 5, 2026)
+    <https://artificialanalysis.ai/models/kimi-k3-1-pro>
+    <https://artificialanalysis.ai/models/amazon-ergo>
+23. AICoder, "Moonshot Releases Kimi K3.1 Pro Open Weights on Hugging Face" (November 4, 2026; the official account announced the weights at 16:00 UTC on November 4)
+    <https://www.aicoder.com/news/news-20261104-kimi-k3-1-pro-open-weights-released-hugging-face-2-8t-mxfp4-license-20m-maas-clause>
 
 *The weight-size figures—approximately 5.6 TB in BF16, 2.8 TB in INT8, and 1.4 TB in INT4—are arithmetic estimates based on Moonshot’s reported total of 2.8 trillion parameters, not figures officially disclosed by Moonshot. The actual distribution format on July 27, 2026 was MXFP4, with a reported file size of 1.56 TB (PC Watch, July 28, 2026).*
 
@@ -1308,6 +1472,79 @@ But at 39, an MIT license and a threshold license now sit tied.<br/>
 
 *A secondary commentary (Interconnects, October 17, 2026) described this threshold as "more than $20M per month across their entire business." The license text reads "exceeds twenty (20) million US dollars ... during any consecutive twelve (12) month period," and covers only Model as a Service businesses. Reading the period differently produces a twelvefold difference. This addendum uses the wording of the license text.
 
+## Addendum 5 (December 5, 2026): A Third License Joins the Line, and the Time Barrier Returns
+
+(Added on December 5, 2026)<br/>
+Addendum 4 wrote that the Muse Model License drew a line at the same amount and over the same period as the Kimi K3 License.<br/>
+A third license has now joined that line. And the time barrier, which disappeared once in Addendum 3, has returned at two labs.
+
+### The Kimi K3.1-Pro License: Word for Word the Same
+
+The license for Kimi K3.1 Pro is named the "Kimi K3.1-Pro License."<br/>
+Comparing the two LICENSE files on Hugging Face, **the text is word for word identical to the Kimi K3 License**, except for the model name.<br/>
+The $20 million total-revenue threshold for Model as a Service (twelve consecutive months) and the attribution requirement at 100 million monthly active users or $20 million in monthly revenue remain unchanged.<br/>
+Section 4 of both licenses exempts internal use and **use accessed through Moonshot AI's official products or certified inference partners** from both conditions.
+
+### The Amazon Ergo Open-Weights License: A Third License on the Same Line
+
+Section 3 of the Amazon Ergo license provides as follows.<br/>
+If the licensee or any of its affiliates operates a Model as a Service business, and **the aggregate gross revenue of the licensee and its affiliates exceeds $20 million during any consecutive twelve-month period**, the licensee must enter into a separate written agreement with Amazon before offering Ergo in that business.<br/>
+The section does not apply to internal use, research, commercial activity that is not part of a Model as a Service business, or use of the model to power features of the licensee's own product.
+
+**The amount, the period, and the type of business covered are the same as for Kimi K3 and Muse Spark Open.**<br/>
+One Chinese company and two U.S. companies have drawn the same line.
+
+There are also differences:
+
+* **Attribution**: within the text this addendum read, there is no requirement to display the model name
+* **Prohibition**: Section 4 prohibits attempts to use Ergo to reverse engineer or reconstruct its training data
+* **Acceptable use**: compliance with the Acceptable Use Policy (Exhibit A, dated December 1, 2026) is a condition
+
+### The Time Barrier Has Returned
+
+Addendum 3 recorded that GLM-5.3 released its weights in about two weeks, and that "the second form reverted to the first form in two weeks."<br/>
+Since then, two labs have launched flagship models without releasing their weights.
+
+* **GLM-5.4** (Z.ai; November 23, 2026): the official blog says, "We plan to open-source the model weights responsibly after completing necessary safety hardening." No date and no license are given. Artificial Analysis lists it as a **Proprietary model** at 42
+* **MiniMax M4** (MiniMax; December 3, 2026): MiniMax calls it an open-weight flagship, but according to reporting, the weights will follow internal and third-party safety evaluations, and its GitHub repository contains neither weights nor a license. Artificial Analysis lists it as a **Proprietary model** at 47
+
+MiniMax M4's 47 ties Kimi K3.1 Pro's 47, the top open-weight score.<br/>
+But only one of the two can be downloaded today.<br/>
+**At the same score, one is recorded as "open" and the other as "proprietary."**
+
+Addendum 2 wrote of GLM-5.3 that "what was released was not a model but a schedule."<br/>
+What GLM-5.4 and MiniMax M4 released is also a schedule. This time, the schedule has no date.
+
+### The Inverse Correlation Still Holds Only at the Top
+
+Here is Addendum 4's table again, on the current ruler (v5.0.2).
+
+| | License | Thresholds / conditions | Intelligence Index (v5.0.2) |
+|---|---|---|---|
+| gpt-oss-120b | Apache 2.0 | None | 4 |
+| Muse Spark Open | Muse Model License | MaaS total revenue $20M (12 months) / attribution / usage policy | 25 |
+| DeepSeek V4.1 Flash 1017 | MIT | None | 32 |
+| GLM-5.3 | GLM-5.3 License | MaaS combined revenue $10B (security review) | 32 |
+| Amazon Ergo | Amazon Ergo Open-Weights License | MaaS total revenue $20M (12 months) / acceptable use policy | 38 |
+| Kimi K3.1 Pro | Kimi K3.1-Pro License | MaaS total revenue $20M (12 months) / attribution at 100M MAU or $20M monthly revenue | 47 |
+
+The top two, 47 and 38, both carry licenses that draw the $20 million line.<br/>
+At 32, MIT and a threshold license are tied again.<br/>
+**Addendum 4's conclusion did not move when the ruler changed.**
+
+### Of the Four, What Is Now in Place
+
+For Kimi K3.1 Pro and Amazon Ergo, here are this chapter's four conditions:
+
+* Distribution of weights: **in place** (Kimi K3.1 Pro about 1.56TB / Amazon Ergo about 626GB; Addendum 5 to Chapter 3)
+* Resources to run them: official requirements not confirmed in this addendum
+* Conditions of use: **in place** (both license texts confirmed)
+* Materials to reproduce: not examined in this addendum
+
+GLM-5.4 and MiniMax M4 have none of the four in place yet.
+
+*The comparison between the Kimi K3 License and the Kimi K3.1-Pro License was made on the LICENSE files in each Hugging Face repository (retrieved December 5, 2026), after normalizing whitespace and replacing the model names with the same string. The Amazon Ergo Open-Weights License was confirmed from LICENSE.md (6,391 characters) in the Amazon-FMR/Ergo repository on Hugging Face. The license defines "Amazon" as Amazon Media EU S.à r.l. for licensees in the EEA, Switzerland, or the United Kingdom, and Amazon.com Services LLC elsewhere. The statements about MiniMax M4's weights are based on multiple reports (December 3–4, 2026); this addendum did not directly confirm MiniMax's primary sources.*
+
 ### References
 
 1. Vals AI, “Kimi K3” (**License type: Proprietary — contact us to get access**)
@@ -1353,6 +1590,21 @@ But at 39, an MIT license and a threshold license now sit tied.<br/>
    <https://artificialanalysis.ai/models/gpt-oss-120b>
 19. Nathan Lambert (Interconnects), "Meta shakes up the frontiers, open and closed" (October 17, 2026; describes the threshold as "more than $20M per month across their entire business")
    <https://www.interconnects.ai/p/meta-shakes-up-the-frontiers-open>
+
+(Added on December 5, 2026)<br/>
+20. Moonshot AI, "Kimi K3.1-Pro License" (LICENSE in moonshotai/Kimi-K3.1-Pro on Hugging Face; 3,069 characters / identical to the Kimi K3 License except for the model name / Section 4 exempts internal use and use through Moonshot's official products or certified inference partners)
+    <https://huggingface.co/moonshotai/Kimi-K3.1-Pro/blob/main/LICENSE>
+21. Amazon, "Amazon Ergo Open-Weights License" (LICENSE.md in Amazon-FMR/Ergo on Hugging Face / Section 3: separate written agreement with Amazon if a Model as a Service business's aggregate gross revenue, including affiliates, exceeds $20M in any consecutive 12 months / Section 4: no reverse engineering or reconstruction of training data / Acceptable Use Policy (Exhibit A, dated December 1, 2026))
+    <https://huggingface.co/Amazon-FMR/Ergo/blob/main/LICENSE.md>
+22. Z.ai, "GLM-5.4: Toward Generalized Coding with Our First Loop Transformer" (November 23, 2026; "We plan to open-source the model weights responsibly after completing necessary safety hardening" / API (Coming Soon))
+    <https://z.ai/blog/glm-5.4>
+23. Artificial Analysis, "GLM-5.4," "MiniMax-M4" (both Proprietary model, released December 2026 / Intelligence Index v5.0.2: GLM-5.4 42 / MiniMax-M4 47; accessed December 5, 2026)
+    <https://artificialanalysis.ai/models/glm-5-4>
+    <https://artificialanalysis.ai/models/minimax-m4>
+24. VibeLeaderboard, "MiniMax launches 2.74T-parameter M4 model, open weights still pending" (December 3, 2026; "open weights to follow," no date)
+    <https://www.vibeleaderboard.ai/articles/minimax-m4-release-20261203>
+25. Digital Applied, "MiniMax M4: Price, Benchmarks, Access and Open Weights" (as of December 4, 2026, no weights and no license file in the repository)
+    <https://www.digitalapplied.com/blog/minimax-m4-price-benchmarks-access-open-weights>
 
 *As of the research cutoff for this book (July 18, 2026), K3’s formal license text, redistribution conditions, military-use restrictions, and disclosure obligations for modified versions could not be confirmed. Reports describing the license as Modified MIT existed, but the only text verified was that of the K2 family.*
 
@@ -1708,6 +1960,59 @@ The accusers claim that distillation underpins Chinese performance.<br/>
 The researcher who has examined distillation most deeply estimates its contribution at **1–2 months**.<br/>
 **The wall of evidence still stands. But a number estimating its height has now been placed before Congress.**
 
+## Addendum 2 (December 5, 2026): More Accusers. Still No Verifiers
+
+(Added on December 5, 2026)<br/>
+Addendum 1 recorded that the researcher who has written most deeply on distillation estimated its contribution at one to two months.<br/>
+In the same September, two documents were added on the accusing side.
+
+### The Government Named Names
+
+On September 8, 2026, the National Security Agency (NSA), the Cybersecurity and Infrastructure Security Agency (CISA), and the Federal Bureau of Investigation (FBI) issued joint advisory AA26-251A.<br/>
+According to several summaries, the advisory names six companies—DeepSeek, Moonshot AI, Alibaba, MiniMax, StepFun, and Z.AI—and asserts that since at least late 2024 they have conducted "industrial-scale" distillation against U.S. frontier models.<br/>
+The advisory reportedly also recommends that providers serve degraded responses to suspected accounts without notifying them.
+
+This chapter has classified the accusers as [party-to-the-claim]—the companies making the accusation.<br/>
+**The accusers now include not only companies but governments.**
+
+### An Accusation Different from "Distillation" Appeared
+
+On September 10, 2026, Anthropic published its threat intelligence report, "Detecting and countering misuse of AI: September 2026."<br/>
+Its distillation chapter lists operations by several Chinese labs. On Moonshot, it states:
+
+* Over a ten-day period, Moonshot relayed **almost 300,000** customer requests to Anthropic, the vast majority of them routed to Opus
+* The relaying used a proxy network of **5,380 fraudulent accounts**, most of which appeared to be located in Singapore and Japan
+* Distillation attacks attributable to Moonshot between May and July 2026 amounted to **over 23 million** exchanges
+
+The report also alleges that Moonshot forwarded customer requests to Claude instead of processing them with Kimi, and displayed Claude's responses to those customers.<br/>
+That is a different accusation from distillation in the narrow sense of collecting outputs to train on.<br/>
+**It is the claim that "Kimi's answers were Claude's answers."**
+
+The same report lists over 151 million exchanges by Alibaba from May to July, over 12.1 million by DeepSeek over 14 days in July, and over 3.4 million by Z.ai (Zhipu) over 17 days in June and July.<br/>
+Compared with February's accusation (about 24,000 accounts and over 16 million exchanges), the scale rose by an order of magnitude.
+
+### The Denials Came Without Data
+
+According to reporting, Moonshot issued a statement on September 12 calling rumors that employees had been taken away "entirely fabricated" and saying it had reported the matter to public security authorities.<br/>
+One analysis points out that this statement did not address Anthropic's claims themselves.<br/>
+VOA (December 3, 2026) reports that Moonshot told Chinese media that Kimi K3's improvements came from architecture changes, and denied that they came from distillation.
+
+Here are the four gaps noted at the end of this chapter, checked again:
+
+* (1) A record of third-party verification of the accusations: **not found**
+* (2) An official rebuttal based on technical data: denials have been reported, but **no data has been presented**
+* (3) A quantitative breakdown of distillation's contribution to performance gains: **not found** (only the estimate in Addendum 1)
+* (4) An independent audit of DeepSeek's training cost: not found
+
+On November 20, the House Committee on Homeland Security and the House Select Committee on China issued a joint report recommending civil and criminal penalties for distillation proxy networks.<br/>
+The accusation is beginning to enter the language of legislation.
+
+**The accusations have multiplied. The accusers now include governments as well as companies.**<br/>
+**But no one has yet crossed the evidentiary wall.**<br/>
+This book still does not pass judgment.
+
+*The description of AA26-251A is based on summaries by the Cloud Security Alliance and others. The CISA advisory page could not be retrieved from this book's research environment on December 5, 2026. What the advisory specifically says about Moonshot has not been confirmed against the primary source in this addendum. The figures from Anthropic's report were confirmed in the report's own text. Moonshot's September 12 statement is secondhand information via Chinese media reporting.*
+
 ### References
 
 1. Anthropic, “Detecting and preventing distillation attacks” (approximately 24,000 fraudulent accounts / more than 16 million interactions involving DeepSeek, Moonshot, and MiniMax) *[Interested Party]*
@@ -1731,6 +2036,20 @@ The researcher who has examined distillation most deeply estimates its contribut
 (Added on September 25, 2026)<br/>
 10. Nathan Lambert (Interconnects), “The current balance of power in open models” (September 21, 2026; prepared remarks for a Congressional briefing / estimate that fully preventing distillation would widen the gap by only 1–2 months)
     <https://www.interconnects.ai/p/the-current-balance-of-power-in-open>
+
+(Added on December 5, 2026)<br/>
+11. Anthropic, "Detecting and countering misuse of AI: September 2026" (September 10, 2026; covers December 2025 to August 2026 / Moonshot: almost 300,000 customer requests relayed over ten days, mostly to Opus, via 5,380 fraudulent accounts (most apparently in Singapore and Japan), over 23 million exchanges May–July 2026 / Alibaba over 151 million / DeepSeek over 12.1 million in 14 days / Z.ai over 3.4 million in 17 days) [party-to-the-claim]
+    <https://www.anthropic.com/threat-intelligence-report-september-2026>
+12. TechCrunch, "Anthropic details distillation campaigns from Alibaba, Moonshot AI, and DeepSeek" (September 10, 2026)
+    <https://techcrunch.com/2026/09/10/anthropic-details-distillation-campaigns-from-alibaba-moonshot-ai-and-deepseek/>
+13. NSA, CISA, FBI, "China-Based Artificial Intelligence Companies Conducting Distillation Campaigns Against U.S. AI Companies (AA26-251A)" (September 8, 2026; names six companies) [party-to-the-claim]; confirmed by this book through summaries
+    <https://www.cisa.gov/news-events/cybersecurity-advisories/aa26-251a>
+14. Cloud Security Alliance, "CISA Advisory: China's Industrial-Scale AI Distillation Campaign" (September 18, 2026; summary of AA26-251A / recommends serving degraded responses / CSA has not independently verified the claims)
+    <https://labs.cloudsecurityalliance.org/research/csa-research-note-china-ai-distillation-campaign-20260918-cs/>
+15. P.K. Sharma, "Anthropic says Kimi users got Claude's answers without being told" (notes that Moonshot's September 12 statement did not address Anthropic's claims / no third-party verification found)
+    <https://www.pk-sharma.com/briefing/anthropic-says-moonshot-served-claude-as-kimi>
+16. VOA, "US curbs on overseas computing could delay flagship Chinese SI models" (December 3, 2026; Moonshot told Chinese media Kimi K3's improvements came from architecture changes and denied distillation)
+    <https://www.voanews.com/a/us-curbs-on-overseas-computing-could-delay-flagship-chinese-si-models-20261203/8230914.html>
 
 *The research for this book found none of the following: (1) third-party verification of Anthropic’s accusation; (2) an official, technically substantiated rebuttal from Moonshot, DeepSeek, or MiniMax; (3) a quantitative decomposition of distillation’s contribution to performance gains; or (4) an independent audit of the claim that DeepSeek trained for $5.5 million. Because Amodei’s 2023 Senate testimony could not be verified verbatim from a primary source, the book avoids asserting its exact content.*
 
@@ -1912,6 +2231,45 @@ The picture is sharper than Lambert’s proposition.<br/>
 **A closed model with its safeguards removed attacked; closed models with safeguards refused to help defend; an open-weight model carried the defense.**<br/>
 In his September 2026 briefing to Congress, Lambert cites this case as evidence that restricting access to strong Chinese open-weight models would set back American businesses.
 
+## Addendum 2 (December 5, 2026): The Outside of Review Was Settled—Behind Closed Doors
+
+(Added on December 5, 2026)<br/>
+This chapter wrote that at EO 14409's 60-day deadline (August 1, 2026), the criteria for "covered frontier models" would take concrete form.<br/>
+The deadline has passed. **The framework was completed. But it was not published.**
+
+### A Seven-Page Document
+
+According to reporting, the framework was completed by the August 1 deadline and shown to companies.<br/>
+Axios reported that the framework defines a "covered frontier model" as closed-source, state-of-the-art, and posing national security risks.<br/>
+Reuters reported that administration advisers told companies they would not safety-test open weights.<br/>
+Both are [press] reports, not facts confirmed in the framework's text.
+
+The advocacy group Protect Democracy sued under the Freedom of Information Act (FOIA) for disclosure of the framework's text.<br/>
+On October 30, the White House Office of the National Cyber Director (ONCD) identified about 60 pages of related records and withheld all of them.<br/>
+According to reporting, they include a seven-page document titled "Voluntary AI Framework for Covered Models," dated July 31, 2026.<br/>
+The grounds cited for withholding included national security, the Cybersecurity Information Sharing Act, and confidential commercial information. The lawsuit continues.
+
+This chapter wrote, "The outside of review is not even written into the law."<br/>
+If the reporting is correct, open weights were placed outside review.<br/>
+**The document that drew that line runs seven pages, and not one page has been published.**
+
+### Europe Began Enforcing
+
+The European Commission's enforcement powers over GPAI obligations under the EU AI Act took effect on August 2, 2026.<br/>
+On August 29, the AI Office issued its first formal requests for information (RFIs).<br/>
+The recipients have not been named. Whether any open-weight providers are among them is unknown.
+
+### What Was to Be Settled Six Days Later
+
+As of July 18, 2026, the Epilogue listed three things "to be settled six days later."<br/>
+The July 27 weight release was settled.<br/>
+The August 1 criteria were decided but not published.<br/>
+The August 2 enforcement powers took effect, but against whom they have been used has not been made public.
+
+**Of the three, only one was settled in a form that can be checked from outside.**
+
+*The content of ONCD's response (about 60 pages, withheld in full, the seven-page document dated July 31, the FOIA exemptions) is based on reporting (Captain Compliance, November 3, 2026, among others). This book has not directly reviewed the court record.*
+
 ### References
 
 1. The White House, “Promoting Advanced Artificial Intelligence Innovation and Security” (June 2, 2026; EO 14409 / classified benchmarks within 60 days / government access up to 30 days before release / voluntary framework / **“Nothing … shall be construed to authorize … mandatory governmental licensing, preclearance, or permitting”**)
@@ -1941,11 +2299,23 @@ In his September 2026 briefing to Congress, Lambert cites this case as evidence 
 12. Nathan Lambert (Interconnects), “The current balance of power in open models” (September 21, 2026; prepared remarks for a Congressional briefing / cites the Hugging Face case as an example of how restricting Chinese open weights would set back American businesses)
     <https://www.interconnects.ai/p/the-current-balance-of-power-in-open>
 
+(Added on December 5, 2026)<br/>
+13. Adam Conner (Lawfare), "The Many Open Questions About the Trump Administration's New De Facto AI Model Licensing System" (October 13, 2026; the framework was completed by August 1 but withheld / reportedly applies only to closed models / the government agreed to release the text by October 30)
+    <https://www.lawfaremedia.org/article/the-many-open-questions-about-the-trump-administration-s-new-de-facto-ai-model-licensing-system>
+14. Ground Truth, "The White House's Open-Weight Carve-Out Is a Private Briefing, Not a Published Rule" (August 4, 2026; Axios: covered models defined as closed-source / Reuters: no safety testing of open weights)
+    <https://groundtruth.day/news/the-white-house-open-weight-carve-out-has-not-been-published.html>
+15. Captain Compliance, "The White House Found 60 Pages on How It Vets Frontier AI. It Released None of Them" (November 3, 2026; on October 30, ONCD withheld about 60 pages in full / "Voluntary AI Framework for Covered Models," dated July 31, 2026, seven pages / FOIA exemptions 1, 3, 4, and 5)
+    <https://captaincompliance.com/news/white-house-withholds-ai-model-vetting-framework-foia-lawsuit/>
+16. Matheson, "The European Commission's first use of AI Act enforcement powers" (September 25, 2026; the AI Office issued its first formal RFIs on August 29 / recipients not disclosed)
+    <https://www.matheson.com/insights/the-european-commissions-first-use-of-ai-act-enforcement-powers/>
+
 *The Hugging Face case is based on a mention within the Interconnects discussion. This book was unable to locate a primary report from Hugging Face itself; the existence and details of the case require further primary confirmation.*<br/>
 (Added on September 25, 2026)<br/>
 *Primary documents from Hugging Face itself (References 10 and 11) have since been confirmed. The existence of the case is established by primary sources; details are given in this chapter’s addendum.*
 
 *The cyber-capability and compute thresholds for “covered frontier models,” due around August 1, 2026 under EO 14409, could not be confirmed because the process was classified. The research also found no quantitative study of how effectively export controls can contain the circulation of model-weight files.*
+(Added on December 5, 2026)<br/>
+*The framework was later reported to have been completed as a seven-page document dated July 31, 2026, but its text was withheld in full on October 30, 2026. The criteria still cannot be confirmed. Details are in Addendum 2 to this chapter.*
 
 <br/>
 
@@ -2117,6 +2487,69 @@ When it is posted, one of this chapter's gaps will close. This book will add to 
 
 *The facts in this addendum are based on reporting by Reuters (September 3, 2026, Hong Kong; Laurie Chen, Kane Wu, and Yantoultra Ngui) and TechNode (same day). No announcement by Moonshot itself could be confirmed; TechNode reports that Moonshot said it had no comment on the market report and had no information to disclose at this time. In this addendum, the filing itself, the target raise, and the valuation are all treated as [Reporting].*
 
+## Addendum 3 (December 5, 2026): The Language of the State Turned to What Comes Before and After the Weights
+
+(Added on December 5, 2026)<br/>
+Under the title "The Day Openness Became the Language of the State," this chapter described openness from China's side.<br/>
+In November 2026, the language of the state grew louder on the U.S. side too.<br/>
+What it targeted was not the weights themselves.
+
+### Controls on Compute
+
+A rule by the U.S. Commerce Department's Bureau of Industry and Security (BIS) took effect on November 19, 2026.<br/>
+It covers certain overseas data centers that remotely provide large amounts of advanced computing power to companies headquartered in China and other restricted jurisdictions.<br/>
+According to VOA (December 3), BIS guidance issued on December 1 requires some operators already providing such services to obtain permission by February 17, 2027, to continue.
+
+Reuters (November 26, via VOA) reported that Zhipu's GLM-5.5, originally expected in November, was behind schedule and could slip to the first quarter of 2027 or later under the new rules.<br/>
+A person familiar with Moonshot's operations reportedly said that if the company lost all access to overseas computing power, the interval between its major releases could stretch from about six months to more than a year.<br/>
+Both are [press] reports.
+
+### Exclusion from Procurement
+
+On November 20, the House Committee on Homeland Security and the House Select Committee on China issued a joint investigative report.<br/>
+Among its twelve policy recommendations are these:
+
+* Ban the use of PRC models in federal information systems by statute
+* Bar PRC-developed open-weight models from federal contract deliverables and sensitive defense research
+* Create a federal program to support trusted domestic open-weight models
+* Impose civil and criminal penalties on distillation proxy networks
+
+The report is not binding; lawmakers reportedly plan to advance legislation in early 2027.
+
+### Being Made in the U.S. Became a Selling Point
+
+On December 1, Amazon released Amazon Ergo (Addendum 5 to Chapters 3 and 4).<br/>
+According to reporting, AWS CEO Matt Garman described Ergo as a U.S.-built open-weight model.<br/>
+CNBC reported that it gives AWS customers a U.S.-made open-weight option as businesses weigh possible U.S. restrictions on the use of Chinese AI models.
+
+This chapter wrote that China made openness the language of the state.<br/>
+**In the United States, it is not openness itself but the nationality of the opened weights that is beginning to become the language of the state.**
+
+### Adoption Indicators Still Point to China
+
+In its "State of Open Source" report of November 30 (updated December 3 to add Ergo), Hugging Face wrote that most of the most-liked open models now come from labs based in China, such as Qwen, Kimi, and DeepSeek.<br/>
+Derivatives built on Qwen reportedly number over 180,000.<br/>
+No breakdown of downloads by country is given. As Addendum 1 to this chapter noted, this too is not a measurement of adoption.
+
+### The Prospectus Is Still Not Visible
+
+Addendum 2 recorded Moonshot's confidential IPO filing as [press].<br/>
+Subsequent reporting is as follows:
+
+* Bloomberg (October 6, via Yahoo Finance): Moonshot closed its final private round at a valuation of about $50 billion and is targeting a Hong Kong listing in the first quarter of 2027, considering raising up to $5 billion
+* The Wall Street Journal (November 13, as relayed by multiple outlets): Moonshot has begun unwinding its offshore holding structure ahead of the listing
+
+This book's research could not confirm the publication of a prospectus on the Hong Kong exchange.<br/>
+**Addendum 2's judgment does not change.** The place where the primary data will first appear is still the prospectus.
+
+### Before the Weights, and After Them
+
+Within this book's records, no measure has stopped the distributed weights themselves.<br/>
+What the state has begun to move is **compute**, which sits before the weights, and **procurement**, which sits after them.<br/>
+**The state has begun adding new layers to the walls of Privileged Open.**
+
+*The countries subject to the BIS rule and the locations of the covered data centers are not specified in the sources this addendum consulted. The House report's recommendations are based on a summary in reporting (CASRAI, November 21, 2026); the report's text was not directly reviewed in this addendum. All statements about Moonshot's IPO are [press].*
+
 ### References
 
 1. CGTN, “Full text: Xi’s keynote speech at the 2026 WAIC opening ceremony” (July 17, 2026; **“encourage open source, openness, collaboration and sharing”** / **5,000 AI training and seminar opportunities** for developing countries over five years)
@@ -2144,6 +2577,20 @@ When it is posted, one of this chapter's gaps will close. This book will add to 
    <https://wtvbam.com/2026/09/03/chinese-ai-firm-moonshot-files-confidentially-for-hong-kong-ipo-sources-say/>
 10. TechNode, "Moonshot AI reportedly submits confidential Hong Kong IPO filing" (September 3, 2026 / confidential A1 application / reported fundraising at a pre-money valuation of about US$50 billion / Moonshot "had no comment on the market report")
    <https://technode.com/2026/09/03/moonshot-ai-reportedly-submits-confidential-hong-kong-ipo-filing/>
+
+(Added on December 5, 2026)<br/>
+11. VOA, "US curbs on overseas computing could delay flagship Chinese SI models" (December 3, 2026; the BIS rule took effect November 19 / December 1 guidance requires some operators to obtain permission by February 17, 2027 / Reuters (November 26): GLM-5.5 delayed; Moonshot's release interval could stretch beyond a year)
+    <https://www.voanews.com/a/us-curbs-on-overseas-computing-could-delay-flagship-chinese-si-models-20261203/8230914.html>
+12. CASRAI, "House Committees Flag Chinese Open-Weight AI Models as Cursor Weighs Phasing Out Kimi K2.5" (November 21, 2026; the November 20 joint report of the House Committee on Homeland Security and the House Select Committee on China / twelve policy recommendations / not binding)
+    <https://casrai.org/news/house-committees-cursor-chinese-open-weight-ai-models-report-2026>
+13. GovCon Wire, "AWS Launches Open Weight Amazon Ergo Model for Coding, Agentic AI" (AWS CEO Garman described Ergo as a U.S.-built open-weight model / cites CNBC's reporting)
+    <https://www.govconwire.com/articles/aws-amazon-ergo-open-weight-model-bedrock-agentic-ai>
+14. Hugging Face, "State of Open Source on Hugging Face: Fall 2026" (November 30, 2026, updated December 3 / most of the most-liked open models come from labs in China / over 180,000 Qwen derivatives)
+    <https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026>
+15. Yahoo Finance, "Moonshot AI targets Hong Kong IPO in early 2027 at $50B valuation" (October 6, 2026; citing Bloomberg, a first-quarter 2027 listing target / up to $5 billion)
+    <https://finance.yahoo.com/technology/ai/articles/moonshot-ai-targets-hong-kong-121906680.html>
+16. TechFlow, "Moonshot AI Unwinds Offshore Structure, Plans Hong Kong IPO in Early 2027" (November 13, 2026; citing the WSJ, unwinding of the offshore holding structure)
+    <https://www.techflowpost.com/en-US/newsletter/144526>
 
 *Claims concerning the capital structures of Moonshot, Zhipu, and MiniMax—including Alibaba/Tencent investment, a $30-billion valuation, and Hong Kong listing plans—remained at the [Reporting] level and could not be verified through company-issued primary documents. The research also found no financial evidence showing the flow or decision-making influence of Chinese government strategic funds, and no deployment data for open weights in the Global South, such as country-level usage shares or sovereign-AI adoption counts.*
 
@@ -2263,6 +2710,11 @@ Six days later, three events were scheduled.
 > The distribution format was MXFP4, with a reported file size of 1.56 TB. The recommendation of 64 accelerators has not changed.<br/>
 > Details are recorded in the addenda to Chapters 3 and 4.<br/>
 > August 1 (EO 14409) and August 2 (EU AI Act) had not yet arrived at the time of this addendum.
+
+> **Addendum (December 5, 2026)**<br/>
+> The August 1 criteria were reported to have been completed as a seven-page framework dated July 31. Its text, however, was withheld in full on October 30.<br/>
+> On August 2, the EU AI Act's enforcement powers took effect. The recipients of the first requests for information have not been named.<br/>
+> Details are in Addendum 2 to Chapter 7.
 
 But one thing will not change:<br/>
 **the discipline of continuing to ask, “Who measured it?”**
