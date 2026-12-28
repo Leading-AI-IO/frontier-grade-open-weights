@@ -120,6 +120,26 @@
   overseas-compute rule (effective November 19) and House report
   (November 20) as state levers moving to compute and procurement
 
+- Updates through v1.8 (December 27, 2026): on Artificial Analysis
+  Intelligence Index v5.1.1, the top closed model (Claude Opus 5.6)
+  scores 65 and the top open-weight model (Kimi K3.1 Pro) 43. Behind it:
+  DeepSeek V4.1 Flash 1214 (MIT) 40, GLM-5.4 37, Mistral 5 Flash 37,
+  Amazon Ergo 35. Mistral 5 Flash (422B, about 258 GB) is about one-sixth
+  the size of Kimi K3.1 Pro, and its model card lists 8xH100 as required
+  hardware. GLM-5.4 weights were released December 23, 30 days after
+  launch; the security-review threshold in its license was changed from
+  $10B to $1B about four hours after the initial commit. The Mistral 5
+  license requires a commercial agreement from any Model-as-a-Service
+  operator regardless of revenue. MiniMax M4 and Kimi K3.2 Flash remain
+  without weights. Epoch AI measured an average 11.2-month lag for
+  open-weight models small enough for a laptop (under 40B parameters).
+  The Export Controls Modernization Act (S. 6088), passed by both
+  chambers and not yet law as of December 27, would create a public "AI
+  Model Extraction Attackers List" naming companies and models; the book
+  calls this a procedure, not independent verification. The TRACE Act
+  (H.R. 11301, introduced December 9) would require registration to
+  upload or download covered models
+
 ## Author & Full Catalog
 
 This book is one of 20+ open-source books by Satoshi Yamauchi (山内怜史),

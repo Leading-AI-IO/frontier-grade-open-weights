@@ -4,7 +4,7 @@
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![Language](https://img.shields.io/badge/Language-Japanese%20%7C%20English-blue)](docs/)
-[![Last Updated](https://img.shields.io/badge/Last%20Updated-2026--12--05-brightgreen)](https://github.com/Leading-AI-IO/frontier-grade-open-weights/releases)
+[![Last Updated](https://img.shields.io/badge/Last%20Updated-2026--12--27-brightgreen)](https://github.com/Leading-AI-IO/frontier-grade-open-weights/releases)
 
 <p align="left">
   <img src="./assets/ogp_design.png" width="90%">
@@ -59,6 +59,9 @@
 > **追記（2026年12月5日）｜物差しが変わると、距離は4倍になった。最上位の扉の重さは、変わらなかった。**
 > 2026年10月27日、Artificial AnalysisはIntelligence Indexをv5に改定した。非公開の評価の比重は約60%になり、同社の発表で、クローズドとオープンウェイトの首位どうしの差は**3点から12点に広がった。** GLM-5.3は45から32に、Muse Spark Openは39から25に下がり、**本書の起点だったKimi K3は、現行の版で数字を持たない。** 12月5日時点（v5.0.2）では、首位のClaude Fable 5.2が65、オープンウェイトの首位Kimi K3.1 Pro（11月4日に重みを公開）が47で、差は18点である。Kimi K3.1 Proの配布容量はKimi K3と同じ1.56TBで、**条文は名称を除いて一字一句同じ**だった。12月1日、AmazonはAmazon Ergo（1.1T・626GB）を公開し、38で米国製オープンウェイトの首位に立った。その条文も、Model as a Serviceの総収入2,000万ドル（連続12ヶ月）で別途契約を求める——**同じ線を引く三つ目の条文である。** 一方、GLM-5.4とMiniMax M4は「安全性の確認後」として重みを出さずに公開され、**時間の壁が戻ってきた。** 蒸留では米政府3機関とAnthropicの告発が加わったが、第三者の検証はまだない。米国の枠組みは7ページで完成したと報じられたが全面非開示とされ、国家の規制は計算資源と調達に向かい始めた。検証は第1章・第2章・第3章・第4章・第6章・第7章・第8章の追記に記録している。
 
+> **追記（2026年12月27日）｜扉は一段下で軽くなり、扉の前に立つ者は増えた。**
+> 12月、DeepSeek V4.1 Flash 1214（MIT）、Mistral 5 Flash、GLM-5.4が重みを公開した。Mistral 5 Flashの配布容量は約258GBで、首位のKimi K3.1 Pro（1.56TB）の約6分の1。必要なハードウェアは、開発元の記載で**H100が8基**である。独立測定（Artificial Analysis Intelligence Index v5.1.1）では、Kimi K3.1 Proの43に対し、DeepSeekが40、GLM-5.4とMistral 5 Flashが37で並んだ。クローズドの首位は65で、差は22点である。条文も動いた。GLM-5.4 Licenseの安全審査の閾値は、**最初の登録から約4時間後に、100億ドルから10億ドルへ書き換えられた。** Mistral 5の条文は、モデルを他社に提供する事業者に、収入の額を問わず契約を求める。米議会では、蒸留をした企業とモデルの名前を公開リストに載せる法案（S. 6088）が両院を通過し、**重みのダウンロードに本人確認を求める法案（TRACE Act）**が提出された。検証は第1章〜第8章の追記に記録している。
+
 ---
 
 ## 📄 ドキュメント
@@ -76,6 +79,7 @@
 
 | 版 | 日付 | 内容 |
 | --- | --- | --- |
+| [**v1.8**](https://github.com/Leading-AI-IO/frontier-grade-open-weights/releases/tag/v1.8) | 2026-12-27 | Intelligence Index v5.1、ノートPCに載るモデルとの距離（Epoch AI）、DeepSeek V4.1 Flash 1214・Mistral 5 Flash・GLM-5.4の重み公開、GLM-5.4 Licenseの閾値の書き換え、Mistral 5の条文、Kimi K3.2 FlashとMiniMax M4の重み未公開、輸出管理近代化法案（S. 6088）、4州の提訴、TRACE Actを追記（序章・第1章〜第8章・終章） |
 | [**v1.7**](https://github.com/Leading-AI-IO/frontier-grade-open-weights/releases/tag/v1.7) | 2026-12-05 | Intelligence Index v5、Kimi K3.1 Pro、Amazon Ergo、GLM-5.4・MiniMax M4の重み未公開、Anthropicと米政府の蒸留の告発、米国の審査の枠組みの非開示、BIS規則・下院報告書・Moonshot上場報道を追記（序章・第1章・第2章・第3章・第4章・第6章・第7章・第8章・終章）。llms.txtのKimi K3のアクティブパラメータを104B（約3.7%）に訂正 |
 | [**v1.6**](https://github.com/Leading-AI-IO/frontier-grade-open-weights/releases/tag/v1.6) | 2026-10-19 | MetaのMuse Spark Open（重みの公開・独立測定・Muse Model License）を追記（第1章・第3章・第4章） |
 | [**v1.5**](https://github.com/Leading-AI-IO/frontier-grade-open-weights/releases/tag/v1.5) | 2026-10-18 | GLM-5.3の重み公開と条文、DeepSeek V4.1 Flash、Moonshot上場申請報道を追記（序章・第3章・第4章・第8章） |
