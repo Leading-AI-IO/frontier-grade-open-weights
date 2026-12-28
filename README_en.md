@@ -4,7 +4,7 @@
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![Language](https://img.shields.io/badge/Language-Japanese%20%7C%20English-blue)](docs/)
-[![Last Updated](https://img.shields.io/badge/Last%20Updated-2026--12--27-brightgreen)](https://github.com/Leading-AI-IO/frontier-grade-open-weights/releases)
+[![Last Updated](https://img.shields.io/badge/Last%20Updated-2026--12--28-brightgreen)](https://github.com/Leading-AI-IO/frontier-grade-open-weights/releases)
 
 <p align="left">
   <img src="./assets/ogp_design.png" width="90%">
@@ -74,6 +74,7 @@ This is a **continuously observed** open-source book. Because its subject is sti
 
 | Version | Date | Contents |
 | --- | --- | --- |
+| [**v1.9**](https://github.com/Leading-AI-IO/frontier-grade-open-weights/releases/tag/v1.9) | 2026-12-28 | Rewrote the wording and formatting of every chapter so the book reads as a book rather than a paper (Japanese and English). Conclusions, figures, diagrams, tables, references, and addendum dates are unchanged |
 | [**v1.8**](https://github.com/Leading-AI-IO/frontier-grade-open-weights/releases/tag/v1.8) | 2026-12-27 | Added Intelligence Index v5.1, the lag of laptop-sized models (Epoch AI), the weight releases of DeepSeek V4.1 Flash 1214, Mistral 5 Flash, and GLM-5.4, the rewritten threshold in the GLM-5.4 License, the Mistral 5 license, the unreleased weights of Kimi K3.2 Flash and MiniMax M4, the Export Controls Modernization Act (S. 6088), the four-state lawsuit, and the TRACE Act (Prologue, Chapters 1 through 8, and Epilogue) |
 | [**v1.7**](https://github.com/Leading-AI-IO/frontier-grade-open-weights/releases/tag/v1.7) | 2026-12-05 | Added Intelligence Index v5, Kimi K3.1 Pro, Amazon Ergo, the unreleased weights of GLM-5.4 and MiniMax M4, the distillation accusations by Anthropic and the U.S. government, the withholding of the U.S. review framework, and the BIS rule, House report, and Moonshot IPO reporting (Prologue, Chapters 1, 2, 3, 4, 6, 7, 8, and Epilogue); corrected Kimi K3's active parameters in llms.txt to 104B (about 3.7%) |
 | [**v1.6**](https://github.com/Leading-AI-IO/frontier-grade-open-weights/releases/tag/v1.6) | 2026-10-19 | Added Meta's Muse Spark Open (weight release, independent measurement, and the Muse Model License) (Chapters 1, 3, and 4) |

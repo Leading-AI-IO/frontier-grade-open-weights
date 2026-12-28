@@ -4,7 +4,7 @@
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![Language](https://img.shields.io/badge/Language-Japanese%20%7C%20English-blue)](docs/)
-[![Last Updated](https://img.shields.io/badge/Last%20Updated-2026--12--27-brightgreen)](https://github.com/Leading-AI-IO/frontier-grade-open-weights/releases)
+[![Last Updated](https://img.shields.io/badge/Last%20Updated-2026--12--28-brightgreen)](https://github.com/Leading-AI-IO/frontier-grade-open-weights/releases)
 
 <p align="left">
   <img src="./assets/ogp_design.png" width="90%">
@@ -79,6 +79,7 @@
 
 | 版 | 日付 | 内容 |
 | --- | --- | --- |
+| [**v1.9**](https://github.com/Leading-AI-IO/frontier-grade-open-weights/releases/tag/v1.9) | 2026-12-28 | 本文の表現と書式を、読み物として読めるように全章で書き換え（日本語版・英語版）。結論・数字・図表・参考文献・追記の日付は変更なし |
 | [**v1.8**](https://github.com/Leading-AI-IO/frontier-grade-open-weights/releases/tag/v1.8) | 2026-12-27 | Intelligence Index v5.1、ノートPCに載るモデルとの距離（Epoch AI）、DeepSeek V4.1 Flash 1214・Mistral 5 Flash・GLM-5.4の重み公開、GLM-5.4 Licenseの閾値の書き換え、Mistral 5の条文、Kimi K3.2 FlashとMiniMax M4の重み未公開、輸出管理近代化法案（S. 6088）、4州の提訴、TRACE Actを追記（序章・第1章〜第8章・終章） |
 | [**v1.7**](https://github.com/Leading-AI-IO/frontier-grade-open-weights/releases/tag/v1.7) | 2026-12-05 | Intelligence Index v5、Kimi K3.1 Pro、Amazon Ergo、GLM-5.4・MiniMax M4の重み未公開、Anthropicと米政府の蒸留の告発、米国の審査の枠組みの非開示、BIS規則・下院報告書・Moonshot上場報道を追記（序章・第1章・第2章・第3章・第4章・第6章・第7章・第8章・終章）。llms.txtのKimi K3のアクティブパラメータを104B（約3.7%）に訂正 |
 | [**v1.6**](https://github.com/Leading-AI-IO/frontier-grade-open-weights/releases/tag/v1.6) | 2026-10-19 | MetaのMuse Spark Open（重みの公開・独立測定・Muse Model License）を追記（第1章・第3章・第4章） |
