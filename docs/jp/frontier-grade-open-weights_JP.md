@@ -143,6 +143,9 @@ Moonshotは公式ブログに、こう書いている。<br/>
 （2026年12月5日追記）<br/>
 その後、Kimi K3.1 Pro（2026年11月4日公開・2.8T・1.56TB・Kimi K3.1-Pro License）とAmazon Ergo（2026年12月1日公開・1.1T・626GB・Amazon Ergo Open-Weights License）が重みを公開した。第3章追記5・第4章追記5を参照。
 
+（2026年12月27日追記）<br/>
+その後、Mistral 5 Flash（2026年12月17日公開・422B・約258GB・Mistral 5 Ecosystem Open-Weight License）とGLM-5.4（2026年12月23日に重みを公開・754B・約780GB・GLM-5.4 License）が加わった。第3章追記6・第4章追記6を参照。
+
 ## 本書の読者と地図
 
 本書は、次の3者のために書かれている。
@@ -393,6 +396,52 @@ Lambertは2026年10月28日、v5について、旧版はオープンウェイト
 
 ※本追記の値は、Artificial Analysisのリーダーボードと各モデルページの表示（2026年12月5日閲覧）である。Kimi K3.1 Proは、v5の発表時（重み公開前）に46、現行のv5.0.2で47と表示されている。Kimi K3のモデルページは、現行の版でIntelligence Indexを「N/A」と表示している。
 
+## 追記4（2026年12月27日）: 点の差は開き、2位以下は詰まった
+
+（2026年12月27日追記）<br/>
+追記3は、2026年12月5日時点の差を18点と書いた。<br/>
+それから3週間で、モデルも物差しも動いた。
+
+Artificial Analysisは12月18日、Intelligence Indexをv5.1に改定した（中身は第2章の追記3に記した）。<br/>
+同社の発表では、オープンウェイトの首位Kimi K3.1 Proは43で、全体の首位から19点離れていた。<br/>
+その後、クローズドの首位はClaude Opus 5.6に替わった。現在の表示（v5.1.1）で並べ直す。
+
+| | 開発元 | 重み | Intelligence Index（v5.1.1） |
+|---|---|---|---|
+| Claude Opus 5.6（Max） | Anthropic（米国） | 非公開 | 65 |
+| **Kimi K3.1 Pro（Max）** | **Moonshot AI（中国）** | **公開（11月4日）** | **43** |
+| DeepSeek V4.1 Flash 1214（Max） | DeepSeek（中国） | 公開（12月14日） | 40 |
+| **GLM-5.4（Max）** | **Z.ai（中国）** | **公開（12月23日）** | **37** |
+| **Mistral 5 Flash（Max）** | **Mistral（フランス）** | **公開（12月17日）** | **37** |
+| Amazon Ergo | Amazon（米国） | 公開（12月1日） | 35 |
+| Tencent Hy4 | Tencent（中国） | 公開 | 32 |
+| Inkling 2 Small | Thinking Machines（米国） | 公開 | 28 |
+
+クローズドの首位とオープンウェイトの首位の差は、**22点**である。<br/>
+追記3の18点とは版が違うため、「3週間で4点広がった」とは書けない。
+
+動いたのは、首位の下である。<br/>
+12月に重みを公開した4つのモデルが、35から40に並んだ。首位との差は、3点から8点である。<br/>
+中国以外の首位は、米国のAmazon Ergoから、フランスのMistral 5 Flashに替わった。
+
+### 手元に置けるモデルとの距離は、11ヶ月だった
+
+2026年12月22日、Epoch AIは別の距離を発表した。<br/>
+メモリ48GBのノートPCに載る、400億パラメータ未満のオープンウェイトが、最先端に何ヶ月遅れるかを測ったものである。
+
+| Epoch AIが測ったもの | 最先端からの遅れ |
+|---|---|
+| 最も高性能なオープンウェイト（2026年5月29日公表） | 平均4ヶ月 |
+| ノートPCに載るオープンウェイト（2026年12月22日公表） | 平均11.2ヶ月（90%信頼区間 9.8〜12.2ヶ月） |
+
+しかも、後者の距離は開いている。同社の計算では、2024年1月の6.3ヶ月から、2026年12月には16.2ヶ月になった。
+
+本章の命題は「距離は、数ヶ月という水準で安定した」だった。<br/>
+その命題が当てはまるのは、最も高性能なオープンウェイトである。第3章が示すとおり、それは個人の手元では動かない。<br/>
+**手元で動くモデルに限れば、距離は数ヶ月ではなく、およそ1年である。そして、広がっている。**
+
+※二つの遅れは、同じ能力指標（ECI）を使うが、計算の方法と対象期間が違う。差の「7ヶ月」に意味を持たせることはできない。Artificial Analysisの値は、2026年12月28日朝（日本時間）に閲覧した表示である。Kimi K3.2 Flash（44）とMiniMax M4（43）は、重みが公開されていないため表に入れていない（第4章の追記6）。
+
 ### 参考文献
 
 1. Epoch AI「Open-weight models lag state-of-the-art by around 3 months on average」（2025年10月30日・2023年1月–2025年10月の平均3.5ヶ月／ECI差7ポイント）
@@ -442,6 +491,17 @@ Lambertは2026年10月28日、v5について、旧版はオープンウェイト
     <https://artificialanalysis.ai/models/open-source>
 19. Nathan Lambert（Interconnects）「Artificial Analysis v5 and the benchmarker's dilemma」（2026年10月28日・旧版はオープンウェイトを持ち上げすぎていたという評価／差が最も大きいのは科学系の評価）
     <https://www.interconnects.ai/p/artificial-analysis-v5-and-the-benchmarkers>
+
+（2026年12月27日追記）<br/>
+20. Artificial Analysis「Announcing Artificial Analysis Intelligence Index v5.1」（2026年12月18日・Kimi K3.1 Pro 43、首位と19点差（v5.0.2では18点差））
+    <https://artificialanalysis.ai/articles/artificial-analysis-intelligence-index-v5-1>
+21. Artificial Analysis「LLM Leaderboard」「Comparison of Open Source Models」（Intelligence Index v5.1.1：Claude Opus 5.6（Max）65／Kimi K3.1 Pro 43／DeepSeek V4.1 Flash 1214（Max）40／GLM-5.4（Max）37／Mistral 5 Flash（Max）37／Amazon Ergo 35／Tencent Hy4 32／Inkling 2 Small 28、2026年12月28日閲覧）
+    <https://artificialanalysis.ai/leaderboards/models>
+    <https://artificialanalysis.ai/models/open-source>
+22. Artificial Analysis「Mistral 5 Flash scores 40 on the Intelligence Index, the leading open weights model developed outside China」（2026年12月17日・v5.0.2での値）
+    <https://artificialanalysis.ai/articles/mistral-5-flash-and-nano>
+23. Epoch AI「Laptop-sized open models match frontier 11 months later」（2026年12月22日・400億パラメータ未満／平均11.2ヶ月、90%信頼区間9.8〜12.2ヶ月／2024年1月の6.3ヶ月から2026年12月の16.2ヶ月へ拡大）
+    <https://epoch.ai/data-insights/laptop-open-models-eci-gap>
 
 <br/>
 
@@ -633,6 +693,39 @@ v5への改定で、クローズドとオープンウェイトの首位どうし
 **数字を引くときは、誰が測ったかに加えて、いつ、どの版で測ったかを併記しなければならない。**<br/>
 そして版が変われば、測られなくなるモデルも出てくる。
 
+## 追記3（2026年12月27日）: 3週間前の表から、三つの数字が消えた
+
+（2026年12月27日追記）<br/>
+追記2は、v5.0.2の数字を記録した。<br/>
+2026年12月18日、Artificial Analysisはv5.1を発表した。v5の発表から、52日後である。
+
+改定の中身は次のとおりである。
+
+* **置き換え**：物理の評価を、CritPt v2からFrontierPhysicsへ
+* **更新**：AutomationBench-AAを1.5へ、GDP.pdfをv1.1へ
+* **重み**：4領域の配分は変わらない。非公開のテストを使う評価の比重も、合計60%のまま
+
+同社によれば、点数は平均で約3点下がった。<br/>
+モデルは同じである。変わったのは、試験のほうだった。
+
+| | v5.0.2（2026年12月5日閲覧） | v5.1.1（2026年12月28日閲覧） |
+|---|---|---|
+| Kimi K3.1 Pro | 47 | 43 |
+| MiniMax M4 | 47 | 43 |
+| GLM-5.4 | 42 | 37 |
+| Amazon Ergo | 38 | 35 |
+| DeepSeek V4.1 Flash 1017 | 32 | 31 |
+| GLM-5.3 | 32 | **N/A** |
+| Muse Spark Open | 25 | **N/A** |
+| gpt-oss-120b | 4 | **N/A** |
+
+追記2は、本書の起点だったKimi K3が数字を失ったと書いた。<br/>
+今回は、12月5日の表に載せた三つのモデルが数字を失った。そのうちMuse Spark Openは、重みの公開から2ヶ月あまりしか経っていない。
+
+ここから、実務に使える注意が一つ導ける。<br/>
+**点数でモデルを選んだ企業は、数週間後に、その点数を確かめ直せなくなることがある。**<br/>
+選んだ理由を残すなら、点数だけでなく、版と日付も残さなければならない。
+
 ### 参考文献
 
 1. Artificial Analysis「Kimi K3 – Intelligence, Performance & Price Analysis」（Intelligence Index 57／weights not publicly available）
@@ -673,6 +766,15 @@ v5への改定で、クローズドとオープンウェイトの首位どうし
     <https://artificialanalysis.ai/models/glm-5-3>
     <https://artificialanalysis.ai/models/muse-spark-open>
     <https://artificialanalysis.ai/models/kimi-k3>
+
+（2026年12月27日追記）<br/>
+14. Artificial Analysis「Announcing Artificial Analysis Intelligence Index v5.1」（2026年12月18日・CritPt v2をFrontierPhysicsへ置き換え／AutomationBench-AA 1.5／GDP.pdf v1.1／平均で約3点低下／4領域の配分は不変）
+    <https://artificialanalysis.ai/articles/artificial-analysis-intelligence-index-v5-1>
+15. Artificial Analysis 各モデルページ（Intelligence Index v5.1.1：GLM-5.3・Muse Spark Open・gpt-oss-120bは「N/A」／DeepSeek V4.1 Flash 1017は31、2026年12月28日閲覧）
+    <https://artificialanalysis.ai/models/glm-5-3>
+    <https://artificialanalysis.ai/models/muse-spark-open>
+    <https://artificialanalysis.ai/models/gpt-oss-120b>
+    <https://artificialanalysis.ai/models/deepseek-v4-1-flash-1017>
 
 <br/>
 
@@ -1069,6 +1171,61 @@ Amazon Ergoの配布容量は、Kimi K3.1 Proの約4割である。<br/>
 
 ※Kimi K3.1 Proの重みの公開日は、Moonshotの告知と報道（AICoder、2026年11月4日）による。Hugging Faceのリポジトリの初回コミットは2026年11月2日（UTC）で、公開前に作成されている。Amazon Ergoのリポジトリの作成日時も、Hugging FaceのAPIでは2026年11月23日（UTC）であり、公開日（12月1日）より前である。配布容量は、いずれも2026年12月5日にHugging FaceのAPIで取得したsafetensorsのサイズの合計である。
 
+## 追記6（2026年12月27日）: 一段下の扉は、6分の1の重さになった
+
+（2026年12月27日追記）<br/>
+追記5は「物理の壁は、上端では下がらなかった。下がったのは、その一段下である」と書いた。<br/>
+12月、その一段下で、三つのモデルが重みを公開した。
+
+* **DeepSeek V4.1 Flash 1214**（12月14日）：552B。配布容量は約510GB
+* **Mistral 5 Flash**（12月17日・プレビュー版）：422B。配布容量は約258GB
+* **GLM-5.4**（12月23日）：754B。配布容量は約780GB
+
+首位のKimi K3.1 Proと並べる。
+
+| | 総パラメータ | 配布容量 | 動かすのに必要なメモリの目安（vLLM） | Intelligence Index（v5.1.1） |
+|---|---|---|---|---|
+| Kimi K3.1 Pro | 2.8兆 | 約1.56TB | 1,874GB | 43 |
+| Amazon Ergo | 1.1兆 | 約626GB | 980GB | 35 |
+| GLM-5.4 | 754B | 約780GB | 936GB | 37 |
+| DeepSeek V4.1 Flash 1214 | 552B | 約510GB | 614GB | 40 |
+| Mistral 5 Flash | 422B | 約258GB | 310GB | 37 |
+
+Mistral 5 Flashの配布容量は、Kimi K3.1 Proの約6分の1である。点数の差は、6点である。
+
+### 開発元が、8基で動くと書いた
+
+追記5は、Kimi K3.1 ProとAmazon Ergoの公式な実行要件を確認できなかった。<br/>
+今回は、開発元の記述がある。Mistralの公式モデルカードは、必要なハードウェアをこう示している。
+
+> 8xH100, 4xH200, 2xB200 or 2xB300
+
+本章の出発点は、Moonshotが推奨した「64アクセラレータ以上」だった。<br/>
+Mistral 5 Flashは、H100なら8基、B200なら2基である。<br/>
+64は推奨の構成で、8は必要な構成なので、単純に割り算はできない。それでも、置き場所は変わった。<br/>
+**データセンターの一区画がいる話から、サーバー1台の話になった。**
+
+### 同じ重さのまま、点数が上がった
+
+GLM-5.4の総パラメータは、前の版のGLM-5.3とほぼ同じである（753Bと754B）。<br/>
+同じ版の物差し（v5.0.2）で、GLM-5.3は32、GLM-5.4は42だった。<br/>
+Z.aiは、一部の層を2回通す構造（Loop Transformer）によるものだと説明している。
+
+Z.aiはさらに、GLM-5.4の知能を「2兆〜3兆パラメータ級に匹敵する」と書いた。これは[当事者]の記述である。<br/>
+独立測定では、2.8兆のKimi K3.1 Proが43、GLM-5.4が37だった。<br/>
+**近づいたことは測られた。並んだことは、測られていない。**
+
+### 壁は、二つの高さに分かれた
+
+* 首位（43）に届くには、いまも1.56TBを持たなければならない
+* 首位から3〜6点下でよければ、258〜780GBで足りる
+
+本章は「開放は、能力の配布を意味しない」と書いた。首位については、いまも変わらない。<br/>
+**だが、その一段下では、サーバー1台を持つ企業に、扉が開き始めた。**<br/>
+開いた扉を商用で通れるかどうかは、条文が決める。次章の追記6に記す。
+
+※配布容量は、Hugging FaceのAPIが返すsafetensorsのサイズの合計である（2026年12月28日取得。GLM-5.4は780,238,652,828バイト、DeepSeek V4.1 Flash 1214は510,296,712,944バイト、Mistral 5 Flashは258,266,030,870バイト）。必要なメモリの目安は、推論ソフトウェアvLLMの公式レシピにある最小値で、おおむね重みの容量に1.2を掛けた計算値である。開発元の公表値ではなく、本書は実機で確かめていない。DeepSeek V4.1 Flashの552Bは本体の値で、Hugging Faceのメタデータは付属の部分を含めて763Bと表示している。
+
 ### 参考文献
 
 1. Moonshot AI「Kimi K3 Tech Blog: Open Frontier Intelligence」（64アクセラレータ以上のスーパーノード推奨／MXFP4ウェイト・MXFP8アクティベーション／Stable LatentMoE 896エキスパート中16アクティブ／API $3・$15、キャッシュヒット時入力$0.30）
@@ -1126,6 +1283,20 @@ Amazon Ergoの配布容量は、Kimi K3.1 Proの約4割である。<br/>
     <https://artificialanalysis.ai/models/amazon-ergo>
 23. AICoder「Moonshot Releases Kimi K3.1 Pro Open Weights on Hugging Face」（2026年11月4日・公式アカウントが11月4日16:00 UTCに重みの公開を告知）
     <https://www.aicoder.com/news/news-20261104-kimi-k3-1-pro-open-weights-released-hugging-face-2-8t-mxfp4-license-20m-maas-clause>
+
+（2026年12月27日追記）<br/>
+24. Z.ai「zai-org/GLM-5.4」Hugging Face 公式リポジトリ（重みの公開2026年12月23日／753,985,860,610パラメータ／282分割safetensors・合計780,238,652,828バイト／MXFP8、BF16版は約1.51TB、2026年12月28日取得）
+    <https://huggingface.co/zai-org/GLM-5.4>
+25. Z.ai「GLM-5.4: Toward Generalized Coding with Our First Loop Transformer」（2026年11月23日・"reaching intelligence levels comparable to 2T-3T parameter models"）※[当事者]
+    <https://z.ai/blog/glm-5.4>
+26. Mistral AI「mistralai/NemoChonk-Flash-422B-A24B-Preview」Hugging Face 公式モデルカード（Mistral 5 Flash Preview／422.1B total・24.1B active／Required hardware：8xH100, 4xH200, 2xB200 or 2xB300／13分割safetensors・合計258,266,030,870バイト、2026年12月28日取得）
+    <https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview>
+27. DeepSeek「deepseek-ai/DeepSeek-V4.1-Flash-1214」Hugging Face 公式リポジトリ（公開2026年12月14日／48分割safetensors・合計510,296,712,944バイト／MIT License、2026年12月28日取得）
+    <https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214>
+28. vLLM Project 公式レシピ（vram_minimum_gb：Kimi K3.1 Pro 1,874／Amazon Ergo 980／GLM-5.4 936／DeepSeek V4.1 Flash 1214 614／Mistral 5 Flash 310、2026年12月28日取得）
+    <https://github.com/vllm-project/vllm/tree/main/recipes/models>
+29. Artificial Analysis「Comparison of Open Source Models」（Intelligence Index v5.1.1、2026年12月28日閲覧）
+    <https://artificialanalysis.ai/models/open-source>
 
 ※重みサイズ（BF16 約5.6TB／INT8 約2.8TB／INT4 約1.4TB）は、Moonshotが公表した総パラメータ数2.8兆からの算術推計であり、公式が開示した数値ではない。2026年7月27日の実配布形式はMXFP4で、報じられたファイルサイズは1.56TBである（PC Watch、2026年7月28日）。
 
@@ -1548,6 +1719,95 @@ GLM-5.4とMiniMax M4は、四つのうち、まだ一つも揃っていない。
 
 ※Kimi K3 LicenseとKimi K3.1-Pro Licenseの比較は、Hugging Faceの各リポジトリのLICENSEファイル（2026年12月5日取得）の本文を、空白を正規化し、モデル名を同じ文字列に置き換えたうえで照合した結果である。Amazon Ergo Open-Weights Licenseは、Hugging FaceのAmazon-FMR/Ergo内のLICENSE.md（6,391文字）で確認した。条文の「Amazon」は、EEA・スイス・英国の利用者についてはAmazon Media EU S.à r.l.、それ以外はAmazon.com Services LLCと定義されている。MiniMax M4の重みに関する記述は、複数の報道（2026年12月3〜4日）に基づき、MiniMaxの一次資料は本追記では直接確認していない。
 
+## 追記6（2026年12月27日）: 登録の4時間後、条文の数字が10分の1になった
+
+（2026年12月27日追記）<br/>
+追記5は、GLM-5.4とMiniMax M4が重みも条文も出していないと書いた。<br/>
+そのうち一つが、約束を果たした。
+
+### GLM-5.4 License：100億ドルが、10億ドルになった
+
+2026年12月23日、Z.aiはGLM-5.4の重みをHugging Faceで公開した。発表から30日後である。<br/>
+条文の名前は「GLM-5.4 License」。Model as a Serviceの事業を営み、関連会社を含む総収入が連続12ヶ月で一定の額を超える企業は、商用利用の前にZ.AIの安全審査に通らなければならない。<br/>
+この仕組みは、GLM-5.3 Licenseと同じである。違うのは、額だった。
+
+リポジトリの履歴には、二つの版の条文が残っている。
+
+| 時刻（2026年12月23日・UTC） | 条文の閾値 |
+|---|---|
+| 11:21（最初の登録） | 100億ドル |
+| 15:32（条文の更新） | **10億ドル** |
+
+最初の版は、GLM-5.3 Licenseと同じ100億ドルだった。<br/>
+**それが約4時間後に、10分の1に書き換えられた。**<br/>
+書き換えた理由の説明を、本書は見つけられなかった。誤記を直したのか、条件を変えたのかは分からない。
+
+本章は、条文がないまま公開されたKimi K3から始まった。<br/>
+GLM-5.4が示したのは、その次の問題である。<br/>
+**条文はあっても、動く。確かめるべきなのは、条文の有無だけでなく、いつの条文かである。**
+
+### Mistral 5：収入の額を問わない条文
+
+12月17日に公開されたMistral 5 Flashの条文は「Mistral 5 Ecosystem Open-Weight License」である。MITライセンスの修正版と書かれている。<br/>
+第2条は、次のどちらかに当てはまる企業に、Mistralとの別途の商用契約を求める。
+
+* Model as a Serviceの事業を営んでいる（**収入の額を問わない**）
+* 関連会社を含む総収入が、連続12ヶ月で10億ドルを超える（**用途を問わない**）
+
+例外は二つだけである。評価のための一時的な社内利用と、Mistralの公式製品を通じた利用である。<br/>
+Kimi K3 Licenseは、社内利用を条件から外していた。Mistral 5の条文では、売上10億ドルを超える企業は、社内で使うだけでも契約がいる。
+
+線を引く国は、中国と米国に、欧州が加わった。<br/>
+**閾値つきの公開は、もう特定の国のやり方ではない。**
+
+### 寛容さと能力の逆相関は、首位だけになった
+
+| | ライセンス | 別途の契約・審査が必要になる条件 | Intelligence Index（v5.1.1） |
+|---|---|---|---|
+| Kimi K3.1 Pro | Kimi K3.1-Pro License | MaaSで総収入2,000万ドル超 | 43 |
+| **DeepSeek V4.1 Flash 1214** | **MIT** | **なし** | **40** |
+| GLM-5.4 | GLM-5.4 License | MaaSで総収入10億ドル超（安全審査） | 37 |
+| Mistral 5 Flash | Mistral 5 Ecosystem Open-Weight License | MaaSはすべて／総収入10億ドル超はすべての用途 | 37 |
+| Amazon Ergo | Amazon Ergo Open-Weights License | MaaSで総収入2,000万ドル超 | 35 |
+
+※収入は、いずれも関連会社を含む連続12ヶ月の額。MaaSはModel as a Serviceの略。
+
+追記5では、上位の二つがどちらも2,000万ドルの線を引いていた。<br/>
+今回、2位に入ったのは、条件のないMITである。条件をつけた三つのモデルより、点数が高い。<br/>
+**「高性能なほど条件が厳しい」と言えるのは、もう首位の一つだけである。**<br/>
+しかも、その差は3点しかない。
+
+### 時間の壁：一つ解けて、一つ増えた
+
+| | 発表 | 重みの公開 | かかった日数 |
+|---|---|---|---|
+| Kimi K3 | 7月17日 | 7月27日 | 10日 |
+| GLM-5.3 | 8月14日 | 8月27日 | 13日 |
+| Kimi K3.1 Pro | 10月23日 | 11月4日 | 12日 |
+| GLM-5.4 | 11月23日 | 12月23日 | **30日** |
+| MiniMax M4 | 12月3日 | 未公開 | 24日が経過 |
+| Kimi K3.2 Flash | 12月22日 | 未公開 | 5日が経過 |
+
+MiniMax M4のGitHubには、いまも「We will release the weights soon（重みは近く公開する）」とある。Hugging Faceに公開のリポジトリはない。<br/>
+12月22日に発表されたKimi K3.2 Flashも、Moonshotは重みを「in the coming weeks（今後数週間で）」公開すると書く。日付も条文もない。
+
+Artificial Analysisの表示では、Kimi K3.2 Flashが44、MiniMax M4が43である。<br/>
+いま手に入るオープンウェイトの首位は、43である。<br/>
+**首位と同点か、それを上回る二つのモデルは、「公開する」と言われたまま、まだ手に入らない。**
+
+### 四つのうち、揃ったもの
+
+GLM-5.4とMistral 5 Flashについて、本章の四つの条件を確認する。
+
+* 重みの配布：**揃った**（GLM-5.4 約780GB／Mistral 5 Flash 約258GB）
+* 実行できる資源：Mistral 5 Flashは**開発元が書いた**（H100なら8基）。GLM-5.4は、開発元が示した必要メモリを確認できなかった
+* 使ってよい条件：**揃った**（いずれも条文を確認した）
+* 再現できる材料：本追記では確認していない
+
+MiniMax M4とKimi K3.2 Flashは、まだ一つも揃っていない。
+
+※GLM-5.4 Licenseの二つの版は、Hugging Faceのコミット履歴（cd20088とe123c58）のLICENSEファイルを突き合わせて確認した。違いは、英語と中国語の閾値の額だけだった。最初の登録の時刻は、リポジトリが一般に見えるようになった時刻とは限らない。GLM-5.3の重みの公開は、追記3の記録（8月27日〜28日）の早いほうで数えた。経過日数は12月27日時点である。
+
 ### 参考文献
 
 1. Vals AI「Kimi K3」（**License type: Proprietary — contact us to get access**）
@@ -1608,6 +1868,20 @@ GLM-5.4とMiniMax M4は、四つのうち、まだ一つも揃っていない。
     <https://www.vibeleaderboard.ai/articles/minimax-m4-release-20261203>
 25. Digital Applied「MiniMax M4: Price, Benchmarks, Access and Open Weights」（2026年12月4日時点でリポジトリに重みとライセンスファイルなし）
     <https://www.digitalapplied.com/blog/minimax-m4-price-benchmarks-access-open-weights>
+
+（2026年12月27日追記）<br/>
+26. Z.ai「GLM-5.4 License」（Hugging Face zai-org/GLM-5.4 内 LICENSE／最初の登録（cd20088）は100億ドル、更新後（e123c58）は10億ドル／Model as a Serviceで関連会社を含む総収入が連続12ヶ月で閾値を超える場合、商用利用の前にZ.AIの安全審査、2026年12月28日取得）
+    <https://huggingface.co/zai-org/GLM-5.4/blob/main/LICENSE>
+    <https://huggingface.co/zai-org/GLM-5.4/commits/main>
+27. Mistral AI「Mistral 5 Ecosystem Open-Weight License」（Hugging Face mistralai/NemoChonk-Flash-422B-A24B-Preview 内 LICENSE.md／第2条 Model as a Serviceの事業者、または関連会社を含む総収入が連続12ヶ月で10億ドル超の企業は、別途の商用契約／第3条 評価目的の一時的な社内利用と、公式製品経由の利用を除外、2026年12月28日取得）
+    <https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview/blob/main/LICENSE.md>
+28. MiniMax「MiniMax-M4」GitHub（"We will release the weights soon."／最終更新2026年12月4日、2026年12月28日取得）
+    <https://github.com/MiniMax-AI/MiniMax-M4>
+29. Moonshot AI「Kimi K3.2 Flash Tech Blog」（"We'll roll out API access and open the model weights in the coming weeks."）
+    <https://www.kimi.com/en/blog/kimi-k3-2-flash>
+30. Artificial Analysis「Kimi K3.2 Flash」「MiniMax-M4」（いずれもProprietary model／Intelligence Index v5.1.1：Kimi K3.2 Flash 44／MiniMax-M4 43、2026年12月28日閲覧）
+    <https://artificialanalysis.ai/models/kimi-k3-2-flash>
+    <https://artificialanalysis.ai/models/minimax-m4>
 
 ※K3の正式ライセンス全文・再配布条件・軍事利用制限・修正版公開義務は、本書の調査時点（2026年7月18日）では確認できなかった。「Modified MIT」とする報道は存在するが、確認できたのはK2系の条文のみである。
 
@@ -1741,6 +2015,22 @@ Anthropicのrun-rateは470億ドル。顧客1,000社超。OpenAIは月商20億�
 次章では、この転換の最大の争点に踏み込む。<br/>
 **中国勢の性能は、盗まれたものなのか。**
 
+## 追記（2026年12月27日）: 課金の入口が、条文に書かれた
+
+（2026年12月27日追記）<br/>
+本章は、Mistralを「オープンとクローズドを、最初から同時に持つ設計」の例に挙げた。<br/>
+重みを配って名前を広め、収益は自社のホスティングで回収する。そういう構造である。
+
+2026年12月17日に公開されたMistral 5の条文は、その構造を文章にしている。<br/>
+第2条は、このモデルを他社に提供する事業者に、収入の額を問わず、別途の商用契約を求める。<br/>
+第3条は、Mistralの公式製品を通じた利用を、その条件から外している。
+
+つまり、重みは誰でもダウンロードできる。だが、それを売る商売をするには、Mistralと契約するしかない。<br/>
+**重みは配る。売る権利は、手元に残す。**<br/>
+本章が価格から読み取った構造は、条文の言葉になった。
+
+※条文の全体は、第4章の追記6に記した。この条文がMistralの収益にどれだけ効いたかを示す数字は、確認していない。
+
 ### 参考文献
 
 1. Anthropic「Anthropic raises $30 billion in Series G funding at $380 billion post-money valuation」（2026年2月12日・run-rate 140億ドル／Claude Code run-rate 25億ドル・過半がエンタープライズ／成長はenterprises and developers主導）
@@ -1759,6 +2049,10 @@ Anthropicのrun-rateは470億ドル。顧客1,000社超。OpenAIは月商20億�
    <https://docs.mistral.ai/models/model-cards/mistral-medium-3-5-26-04>
 8. Mistral AI「Medium is the new large.」（プロプライエタリAPI／Le Chat Enterpriseの並行運営）
    <https://mistral.ai/news/mistral-medium-3/>
+
+（2026年12月27日追記）<br/>
+9. Mistral AI「Mistral 5 Ecosystem Open-Weight License」（第2条・第3条、2026年12月28日取得）
+   <https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview/blob/main/LICENSE.md>
 
 ※OpenAI・Anthropicとも、API／サブスクリプション／エンタープライズ契約の厳密な三分割比率は開示していない。「信頼性プレミアムが何%の価格差を正当化するか」を直接測定した独立研究も、本調査では発見できなかった。
 
@@ -2018,6 +2312,51 @@ VOA（2026年12月3日）は、Moonshotが中国メディアに対し、Kimi K3�
 
 ※AA26-251Aの記述は、Cloud Security Allianceなどの要約に基づく。CISAの勧告ページは、2026年12月5日に本書の調査環境から取得できなかった。勧告がMoonshotについて具体的に何を述べているかは、本追記では一次資料で確認していない。Anthropicの報告書の数値は、同社の報告書本文で確認した。Moonshotの9月12日の声明は、中国メディアの報道を通じた二次情報である。
 
+## 追記3（2026年12月27日）: 告発に、初めて手続きがついた
+
+（2026年12月27日追記）<br/>
+追記2は「告発は、立法の言葉になり始めている」と結んだ。<br/>
+その言葉は、1ヶ月あまりで議会を通った。
+
+2026年12月20日に米上院が、21日に下院が331対0で、輸出管理近代化法案（Export Controls Modernization Act of 2026、S. 6088）を可決した。<br/>
+12月27日、トランプ大統領は、署名はしないが成立は妨げないと表明した。報道によれば、2027年1月1日に、署名のないまま成立する見込みである。<br/>
+この追記の時点では、まだ法律ではない。
+
+### 法案が定める手続き
+
+法案は、蒸留を「モデル抽出攻撃（model extraction attack）」という言葉で定義した。<br/>
+クローズドなモデルの能力を、許可なく、産業規模で引き出す行為である。利用規約に沿った学習は、正当な研究の手法として区別している。
+
+成立した場合、次の順に進む。
+
+| 期限（成立から） | 行うこと |
+|---|---|
+| 90日以内 | 大統領が、誰がモデル抽出攻撃をしたか、**どのモデルがそこから生まれたか**を判定する |
+| 210日以内 | 判定の結果を議会に報告する |
+| 210日以内 | 商務省が、対象の企業を輸出規制リスト（Entity List）に載せるかを決める |
+| 期限の定めなし | 商務省が「AIモデル抽出攻撃者リスト」を作り、ウェブサイトで公開する |
+
+公開リストには、企業だけでなく、**モデルの名前も載る**。
+
+### 証拠の壁は、越えられるのか
+
+本章が一貫して問うてきたのは、誰が検証したのか、である。<br/>
+この法案は、その問いに半分だけ答える。
+
+**前に進む点。** リストに載せる前に、商務省は本人に通知し、証拠の要約を示し、反論の機会を与えなければならない。<br/>
+告発された側が証拠を見て答える手続きは、本書が記録してきた告発には、これまでなかった。
+
+**変わらない点。** 判定するのは、米国政府である。政府は9月に、すでに6社を名指ししている。<br/>
+判定の際に意見を聴く相手には、被害を訴えるモデルの所有者が含まれる。所有者が出した機密情報は、所有者の許可なしに公開されない。<br/>
+**告発した側が、判定もする。これは手続きであって、独立した検証ではない。**
+
+追記2で確かめた四つの空白のうち、①の第三者による検証と、②のデータを伴う反証は、今回の調査でも見つからなかった。
+
+リストが公開され、証拠の要約が示されれば、本章は初めて、告発の中身を読める可能性がある。<br/>
+本書は、その時点で追記する。それまでは、断じない。
+
+※法案の記述は、米議会図書館のCongress.govに掲載された、両院を通過した法案の本文（Enrolled Bill）の第6節で確認した。大統領の表明は報道と、本人の投稿の転載で確認した。
+
 ### 参考文献
 
 1. Anthropic「Detecting and preventing distillation attacks」（DeepSeek・Moonshot・MiniMaxによる約24,000の不正アカウント／1,600万回超のやり取り）※[当事者]
@@ -2055,6 +2394,14 @@ VOA（2026年12月3日）は、Moonshotが中国メディアに対し、Kimi K3�
     <https://www.pk-sharma.com/briefing/anthropic-says-moonshot-served-claude-as-kimi>
 16. VOA「US curbs on overseas computing could delay flagship Chinese SI models」（2026年12月3日・Moonshotが中国メディアにKimi K3の改善はアーキテクチャの変更によると説明し、蒸留を否定）
     <https://www.voanews.com/a/us-curbs-on-overseas-computing-could-delay-flagship-chinese-si-models-20261203/8230914.html>
+
+（2026年12月27日追記）<br/>
+17. U.S. Congress「S.6088 - Export Controls Modernization Act of 2026」（Enrolled Bill・2026年12月21日に大統領へ送付／第6節 モデル抽出攻撃の定義、90日以内の判定、210日以内の報告とEntity Listの決定、AI Model Extraction Attackers Listの公開、掲載前の通知と反論の機会）
+    <https://www.congress.gov/bill/119th-congress/senate-bill/6088/text>
+18. CNBC「Trump says he will let export-control bill become law without his signature」（2026年12月27日）
+    <https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html>
+19. Political.org「Trump Won't Sign Chip Export Bill but Will Let It Become Law」（2026年12月27日・2027年1月1日に成立する見込み）
+    <https://political.org/2026/12/27/trump-wont-sign-chip-export-bill-but-will-let-it-become-law/>
 
 ※本書の調査では、①Anthropicの告発を第三者が検証した記録、②Moonshot・DeepSeek・MiniMaxによる技術的データに基づく公式反証、③蒸留が性能向上に占める寄与度の定量分解、④「DeepSeekは550万ドルで学習した」という主張の独立監査——のいずれも発見できなかった。Amodeiの2023年上院証言については、一次資料での逐語確認ができていないため、内容の断定を避けた。また、Ben Thompsonの主張とLambertの反論は、いずれも公開された言説であり、どちらの立場も実験的に検証されたものではない。本書は、両者の対立そのものが「メカニズムが未解明である」ことの証拠だと位置づけている。
 
@@ -2277,6 +2624,32 @@ AI Officeは8月29日、最初の正式な情報提供要請（RFI）を出し�
 
 ※ONCDの回答の内容（約60ページ・全面非開示・7月31日付の7ページの文書・FOIAの適用除外）は、報道（Captain Compliance、2026年11月3日ほか）に基づく。本書は裁判所の記録を直接確認していない。
 
+## 追記3（2026年12月27日）: 審査の内側と外側が、同じ訴状に並んだ
+
+（2026年12月27日追記）<br/>
+追記2は、オープンウェイトを審査の外側に置いた7ページの文書が、1ページも公開されていないと書いた。<br/>
+本書の調査では、12月27日までに、本文の公開も、裁判所の判断も確認できなかった。
+
+一方で、別の動きがあった。<br/>
+2026年12月16日、ロードアイランド、ケンタッキー、ニューメキシコ、ニューハンプシャーの4州の司法長官が、AI企業を相手に連邦裁判所へ訴えを起こした。
+
+| 被告 | 主なモデルの公開のしかた |
+|---|---|
+| OpenAI・Anthropic・Google・SpaceX | 主力はクローズド |
+| Meta・Alibaba | クローズドと重みの公開の両方 |
+| DeepSeek・Moonshot AI・Z.ai | 重みを公開している |
+
+州が求めているのは、独立した機関による安全の監督である。<br/>
+報道によれば、独立した専門家が安全を確かめるまで、危険性の高いモデルの学習と公開を止めることも求めている。<br/>
+OpenAIとAnthropicは、監督の強化には賛成しつつ、訴えの主張には同意していない。
+
+本章は、審査がクローズドなモデルだけに働き、オープンウェイトはその外側にあると書いた。<br/>
+**この訴えは、内側と外側を区別していない。**<br/>
+認められれば、「外側」という場所そのものが小さくなる。<br/>
+ただし、まだ訴えが起こされただけである。中国の企業に米国の裁判所の命令がどこまで及ぶかも、分からない。
+
+※訴えの内容は、CNBCとNPRの報道に基づく。訴状は直接確認していない。表の「公開のしかた」は、本書による整理である。
+
 ### 参考文献
 
 1. The White House「Promoting Advanced Artificial Intelligence Innovation and Security」（2026年6月2日・EO 14409・60日以内の機密ベンチマーク／最大30日前の政府アクセス／任意枠組み／**"Nothing … shall be construed to authorize … mandatory governmental licensing, preclearance, or permitting"**）
@@ -2315,6 +2688,12 @@ AI Officeは8月29日、最初の正式な情報提供要請（RFI）を出し�
     <https://captaincompliance.com/news/white-house-withholds-ai-model-vetting-framework-foia-lawsuit/>
 16. Matheson「The European Commission's first use of AI Act enforcement powers」（2026年9月25日・AI Officeは8月29日に最初の正式なRFI／受け手は非公表）
     <https://www.matheson.com/insights/the-european-commissions-first-use-of-ai-act-enforcement-powers/>
+
+（2026年12月27日追記）<br/>
+17. CNBC「Anthropic, OpenAI, Meta, SpaceX, Alphabet sued by four states over safety concerns」（2026年12月16日）
+    <https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html>
+18. NPR「States sue OpenAI, Meta, Anthropic and Chinese AI giants over 'catastrophic' risks」（2026年12月16日）
+    <https://www.npr.org/2026/12/16/nx-s1-6080100/state-lawsuits-ai-safety-openai-anthropic>
 
 ※Hugging Faceの事例は、Interconnects対談内での言及に基づく。本書の調査では、Hugging Face自身による一次的な報告文書を特定できていない。事例の存在と詳細については、追加の一次確認が必要である。<br/>
 （2026年9月25日追記）<br/>
@@ -2557,6 +2936,69 @@ Qwenをもとにした派生モデルは、18万を超えるという。<br/>
 
 ※BIS規則の対象国と対象データセンターの所在国は、本追記の参照資料に明示されていない。下院の報告書の提言は、報道（CASRAI、2026年11月21日）の要約に基づき、報告書の本文は本追記では直接確認していない。Moonshotの上場に関する記述は、いずれも[報道]である。
 
+## 追記4（2026年12月27日）: 国家の手が、重みそのものに伸びた
+
+（2026年12月27日追記）<br/>
+追記3は、国家が動かし始めたのは、重みの手前にある計算資源と、重みの先にある調達だと書いた。<br/>
+そして「配布された重みそのものを止めた施策はない」と記した。<br/>
+12月、その間にある**重みの配布**を対象にした法案が、本書の記録の範囲で初めて出てきた。
+
+```mermaid
+flowchart TD
+    A["重みの手前：計算資源<br/>──────<br/>S. 6088（両院が可決）<br/>クラウド利用も許可制へ"] --> B["重みそのもの：配布<br/>──────<br/>TRACE Act（提出段階）<br/>ダウンロードに本人確認"]
+    B --> C["重みの先：調達<br/>──────<br/>下院報告書（提言段階）<br/>中国製の政府利用を禁止"]
+
+    style A fill:#5B8FA8,stroke:#8FB8CC,color:#0A0D10
+    style B fill:#FFFFFF,stroke:#2E4756,color:#0A0D10
+    style C fill:#1C2A33,stroke:#2E4756,color:#BFD9E6
+```
+
+### 手前：クラウド越しの計算資源
+
+両院を通過したS. 6088は、第6章の追記3で扱った蒸留の条項のほかに、計算資源の条項を持つ。<br/>
+懸念国に本社を置く企業などが、規制対象の半導体を使うとき、クラウドなどのネットワーク越しの利用にも許可を求める。<br/>
+商務省は、成立から60日以内に最終規則を出さなければならない。どの規模から対象になるかは、その規則で決まる。
+
+追記3が記録したのは、商務省の規則だった。**成立すれば、計算資源を許可制にする土台が、行政の規則から法律に移る。**
+
+中国の側にも動きがある。Moonshotは、12月22日に発表したKimi K3.2 Flashを、HuaweiのAscend 950DTやT-HeadのZhenwu M890などの半導体に合わせて最適化したと書いた。[当事者]の記述である。
+
+### 扉：重みをダウンロードするための本人確認
+
+2026年12月9日、米下院のゴットハイマー議員（民主党）とムーレナー議員（共和党）が、TRACE Act（H.R. 11301）を提出した。<br/>
+対象は、中国などの企業が開発したモデルのうち、商務省が定める規模以上のものや、商務省が指定したものなどである。
+
+* **ダウンロードする人**：氏名、国、所属、確認済みのメールアドレスと電話番号を登録する
+* **アップロードする人**：個人は政府発行の身分証、組織は設立の書類と実質的な所有者の確認がいる
+* **記録**：日時、IPアドレス、どのモデルかを残す
+* **罰則**：違反した配布サイトに、1件あたり最大5万ドル
+
+対象は、元のモデルだけではない。微調整、蒸留、量子化などで作られた**派生モデルも含まれる**。<br/>
+提出者の発表は、対象になる配布サイトの例として、Hugging FaceとGitHubを挙げた。米国の利用者に配るサイトであれば、米国の外にあっても対象になる。
+
+この法案は、ダウンロードを禁じてはいない。登録した人のアクセスを拒むことを認めるものではない、とも書かれている。<br/>
+それでも、成立すれば、オープンウェイトの意味は変わる。<br/>
+**誰でも名乗らずに持ち帰れることが、オープンウェイトの前提だった。この法案は、その前提に手をかけている。**
+
+ただし、現状は提出されただけである。委員会に付託されたまま、採決は行われていない。<br/>
+第119議会の任期は2027年1月3日に終わる。それまでに成立しなければ廃案となり、続けるには次の議会で出し直す必要がある。
+
+### 目論見書は、まだ見えない
+
+Moonshotの上場について、本書の調査では、12月27日までに目論見書の公開を確認できなかった。<br/>
+**追記2の判定は、変わらない。**
+
+### 三つの段階が、出そろった
+
+追記3で、国家の手は重みの手前と先に向かっていた。<br/>
+12月の法案で、残っていた真ん中が埋まった。<br/>
+**手前は両院を通り、真ん中は提出され、先は提言されている。進み方は違うが、三つの段階のすべてに、国家の手がかかり始めた。**
+
+本章は「開放が、国家の言葉になった日」を書いた。<br/>
+いま米国で書かれているのは、開放に条件をつける言葉である。
+
+※S. 6088とTRACE Actの記述は、いずれもCongress.govに掲載された法案の本文で確認した。大統領の対応は第6章の追記3に記した。Moonshotの上場は、香港取引所のサイトを直接確認したものではなく、検索で見つかった12月下旬までの情報に基づく。
+
 ### 参考文献
 
 1. CGTN「Full text: Xi's keynote speech at the 2026 WAIC opening ceremony」（2026年7月17日・**"encourage open source, openness, collaboration and sharing"**／今後5年で発展途上国へ**5,000のAI研修・セミナー機会**）
@@ -2598,6 +3040,18 @@ Qwenをもとにした派生モデルは、18万を超えるという。<br/>
     <https://finance.yahoo.com/technology/ai/articles/moonshot-ai-targets-hong-kong-121906680.html>
 16. TechFlow「Moonshot AI Unwinds Offshore Structure, Plans Hong Kong IPO in Early 2027」（2026年11月13日・WSJの報道として、海外持株構造の解消）
     <https://www.techflowpost.com/en-US/newsletter/144526>
+
+（2026年12月27日追記）<br/>
+17. U.S. Congress「S.6088 - Export Controls Modernization Act of 2026」（第2節 懸念国に本社を置く者などによる規制対象半導体の利用に許可を要求、ネットワーク越しの利用を含む／成立から60日以内に最終規則）
+    <https://www.congress.gov/bill/119th-congress/senate-bill/6088/text>
+18. U.S. Congress「H.R.11301 - TRACE Act」（2026年12月9日提出・下院エネルギー・商業委員会に付託／対象モデルのアップロードとダウンロードに登録を義務づけ／派生モデルを含む）
+    <https://www.congress.gov/bill/119th-congress/house-bill/11301/text>
+19. Office of Rep. Josh Gottheimer「Gottheimer, Moolenaar Introduce Bipartisan Legislation to Stop Cybercriminals from Using Open-Source AI Hacking Tools」（2026年12月9日・対象の例としてHugging FaceとGitHub）
+    <https://gottheimer.house.gov/posts/release-gottheimer-moolenaar-introduce-bipartisan-legislation-to-stop-cybercriminals-from-using-open-source-ai-hacking-tools>
+20. Moonshot AI「Kimi K3.2 Flash Tech Blog」（Huawei Ascend 950DT・T-Head Zhenwu M890などへの最適化）※[当事者]
+    <https://www.kimi.com/en/blog/kimi-k3-2-flash>
+21. Ismail Hakki Eren「Moonshot AI Reportedly Files for Hong Kong IPO, Eyes Early 2027」（2026年12月21日時点で、公開された目論見書も上場日もない）
+    <https://ismailhakkieren.com/en/blog/moonshot-ai-hong-kong-ipo-filing-2027>
 
 ※Moonshot・Zhipu・MiniMaxの資本構造（Alibaba/Tencent出資・評価額300億ドル・香港上場観測）は[報道]レベルの言及にとどまり、会社自身の一次文書での確証は本調査では得られなかった。中国政府の戦略ファンドの流入・意思決定への影響を示す財務証拠、およびオープンウェイトのグローバルサウスにおける実配備データ（国別利用比率・ソブリンAI採用件数）も発見できなかった。
 
@@ -2723,6 +3177,12 @@ Fable 5は3週間止まった。GPT-5.6は13日遅れた。Kimi K3は1日も止�
 > 8月1日の基準は、7月31日付・7ページの枠組みとして完成したと報じられた。だが本文は、10月30日に全面非開示とされた。<br/>
 > 8月2日、EU AI Actの執行権限は発効した。最初の情報提供要請の受け手は公表されていない。<br/>
 > 詳細は第7章の追記2に記した。
+
+> **追記（2026年12月27日）**<br/>
+> 12月、オープンウェイトの扉は、二つの向きに動いた。<br/>
+> 首位の一段下では、扉が軽くなった。H100が8基で動くと開発元が書いたモデルが、首位から6点差に来た（第3章の追記6）。<br/>
+> 一方で、扉の前に立つ者は増えた。条文の線は欧州にも引かれ、米国ではダウンロードに本人確認を求める法案が出た（第4章の追記6・第8章の追記4）。<br/>
+> **物理の壁が一段下で低くなった月に、制度と国家の壁は前に出た。**
 
 だが、更新されないものがある。<br/>
 **「誰が測ったのか」を問い続ける態度である。**
