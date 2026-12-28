@@ -139,6 +139,9 @@ The right-hand column of this table is an observation of Kimi K3. Since then, GL
 (Added on December 5, 2026)<br/>
 Since then, Kimi K3.1 Pro (released November 4, 2026; 2.8T; 1.56TB; Kimi K3.1-Pro License) and Amazon Ergo (released December 1, 2026; 1.1T; 626GB; Amazon Ergo Open-Weights License) have published their weights. See Addendum 5 to Chapter 3 and Addendum 5 to Chapter 4.
 
+(Added on December 27, 2026)<br/>
+Since then, Mistral 5 Flash (released December 17, 2026; 422B; about 258GB; Mistral 5 Ecosystem Open-Weight License) and GLM-5.4 (weights released December 23, 2026; 754B; about 780GB; GLM-5.4 License) have joined them. See Addendum 6 to Chapter 3 and Addendum 6 to Chapter 4.
+
 ## Who This Book Is For—and Its Map
 
 This book is written for three groups.
@@ -389,6 +392,52 @@ This book adopts neither answer. It adopts only numbers that carry a version and
 
 *The values in this addendum are those displayed on Artificial Analysis's leaderboard and model pages (accessed December 5, 2026). Kimi K3.1 Pro was shown at 46 at the v5 announcement (before its weights were released) and at 47 on the current v5.0.2. The Kimi K3 model page now displays its Intelligence Index as "N/A" on the current version.*
 
+## Addendum 4 (December 27, 2026): The Gap in Points Widened, While the Models Behind the Leader Closed In
+
+(Added on December 27, 2026)<br/>
+Addendum 3 put the gap at 18 points as of December 5, 2026.<br/>
+In the three weeks since, both the models and the ruler have moved.
+
+On December 18, Artificial Analysis revised the Intelligence Index to v5.1 (the details are in Addendum 3 to Chapter 2).<br/>
+In its announcement, the top open-weight model, Kimi K3.1 Pro, scored 43, 19 points behind the overall leader.<br/>
+Claude Opus 5.6 has since taken over as the top closed model. Here is the line-up again, as currently displayed (v5.1.1).
+
+| | Developer | Weights | Intelligence Index (v5.1.1) |
+|---|---|---|---|
+| Claude Opus 5.6 (Max) | Anthropic (U.S.) | Not released | 65 |
+| **Kimi K3.1 Pro (Max)** | **Moonshot AI (China)** | **Released (November 4)** | **43** |
+| DeepSeek V4.1 Flash 1214 (Max) | DeepSeek (China) | Released (December 14) | 40 |
+| **GLM-5.4 (Max)** | **Z.ai (China)** | **Released (December 23)** | **37** |
+| **Mistral 5 Flash (Max)** | **Mistral (France)** | **Released (December 17)** | **37** |
+| Amazon Ergo | Amazon (U.S.) | Released (December 1) | 35 |
+| Tencent Hy4 | Tencent (China) | Released | 32 |
+| Inkling 2 Small | Thinking Machines (U.S.) | Released | 28 |
+
+The gap between the top closed model and the top open-weight model is **22 points**.<br/>
+Because the index version differs from the 18 points in Addendum 3, this cannot be written as "four points wider in three weeks."
+
+What moved was the group behind the leader.<br/>
+Four models whose weights were released in December now line up between 35 and 40, three to eight points behind the open-weight leader.<br/>
+The top model from outside China is no longer Amazon Ergo of the United States but Mistral 5 Flash of France.
+
+### For Models You Can Keep at Hand, the Distance Was 11 Months
+
+On December 22, 2026, Epoch AI published a different distance.<br/>
+It measured how many months open-weight models under 40 billion parameters, small enough to fit on a laptop with 48GB of memory, trail the frontier.
+
+| What Epoch AI measured | Lag behind the frontier |
+|---|---|
+| The most capable open-weight models (published May 29, 2026) | 4 months on average |
+| Open-weight models that fit on a laptop (published December 22, 2026) | 11.2 months on average (90% confidence interval: 9.8 to 12.2 months) |
+
+The second distance is also growing. By Epoch AI's calculation, it went from 6.3 months in January 2024 to 16.2 months in December 2026.
+
+This chapter's proposition was that the gap stabilized at a level of a few months.<br/>
+That proposition holds for the most capable open-weight models. As Chapter 3 shows, those do not run on an individual's own machine.<br/>
+**For models that do run at hand, the distance is not a few months but about a year. And it is growing.**
+
+*The two lags use the same capability index (ECI) but differ in calculation method and period. No meaning should be attached to the seven-month difference between them. Artificial Analysis values are those displayed on the morning of December 28, 2026 (Japan time). Kimi K3.2 Flash (44) and MiniMax M4 (43) are not in the table because their weights have not been released (Addendum 6 to Chapter 4).*
+
 ### References
 
 1. Epoch AI, “Open-weight models lag state-of-the-art by around 3 months on average” (October 30, 2025; average 3.5-month lag / 7-point ECI gap from January 2023 to October 2025)
@@ -438,6 +487,17 @@ This book adopts neither answer. It adopts only numbers that carry a version and
     <https://artificialanalysis.ai/models/open-source>
 19. Nathan Lambert (Interconnects), "Artificial Analysis v5 and the benchmarker's dilemma" (October 28, 2026; the previous version flattered open-weight models too strongly / the gap is largest on science evaluations)
     <https://www.interconnects.ai/p/artificial-analysis-v5-and-the-benchmarkers>
+
+(Added on December 27, 2026)<br/>
+20. Artificial Analysis, "Announcing Artificial Analysis Intelligence Index v5.1" (December 18, 2026; Kimi K3.1 Pro 43, 19 points behind the leader, vs. 18 in v5.0.2)
+    <https://artificialanalysis.ai/articles/artificial-analysis-intelligence-index-v5-1>
+21. Artificial Analysis, "LLM Leaderboard," "Comparison of Open Source Models" (Intelligence Index v5.1.1: Claude Opus 5.6 (Max) 65 / Kimi K3.1 Pro 43 / DeepSeek V4.1 Flash 1214 (Max) 40 / GLM-5.4 (Max) 37 / Mistral 5 Flash (Max) 37 / Amazon Ergo 35 / Tencent Hy4 32 / Inkling 2 Small 28; accessed December 28, 2026)
+    <https://artificialanalysis.ai/leaderboards/models>
+    <https://artificialanalysis.ai/models/open-source>
+22. Artificial Analysis, "Mistral 5 Flash scores 40 on the Intelligence Index, the leading open weights model developed outside China" (December 17, 2026; value on v5.0.2)
+    <https://artificialanalysis.ai/articles/mistral-5-flash-and-nano>
+23. Epoch AI, "Laptop-sized open models match frontier 11 months later" (December 22, 2026; under 40 billion parameters / 11.2 months on average, 90% confidence interval 9.8 to 12.2 months / widening from 6.3 months in January 2024 to 16.2 months in December 2026)
+    <https://epoch.ai/data-insights/laptop-open-models-eci-gap>
 
 <br/>
 
@@ -627,6 +687,39 @@ This chapter's proposition still holds.<br/>
 **When citing a number, state not only who measured it but when, and on which version.**<br/>
 And when the version changes, some models stop being measured at all.
 
+## Addendum 3 (December 27, 2026): Three Numbers Vanished from a Three-Week-Old Table
+
+(Added on December 27, 2026)<br/>
+Addendum 2 recorded the numbers on v5.0.2.<br/>
+On December 18, 2026, Artificial Analysis announced v5.1, 52 days after it announced v5.
+
+The revision made the following changes:
+
+* **Replaced**: the physics evaluation, from CritPt v2 to FrontierPhysics
+* **Upgraded**: AutomationBench-AA to 1.5, and GDP.pdf to v1.1
+* **Weights**: the split among the four categories is unchanged. The evaluations that use private tests still add up to 60%
+
+According to the company, scores fell by about 3 points on average.<br/>
+The models are the same. What changed was the test.
+
+| | v5.0.2 (accessed December 5, 2026) | v5.1.1 (accessed December 28, 2026) |
+|---|---|---|
+| Kimi K3.1 Pro | 47 | 43 |
+| MiniMax M4 | 47 | 43 |
+| GLM-5.4 | 42 | 37 |
+| Amazon Ergo | 38 | 35 |
+| DeepSeek V4.1 Flash 1017 | 32 | 31 |
+| GLM-5.3 | 32 | **N/A** |
+| Muse Spark Open | 25 | **N/A** |
+| gpt-oss-120b | 4 | **N/A** |
+
+Addendum 2 wrote that Kimi K3, the starting point of this book, had lost its number.<br/>
+This time, three models from the December 5 tables lost theirs. For one of them, Muse Spark Open, little more than two months have passed since its weights were released.
+
+One practical caution follows.<br/>
+**A company that chose a model by its score may find, weeks later, that the score can no longer be looked up.**<br/>
+To keep a record of why a model was chosen, keep the version and the date along with the score.
+
 ### References
 
 1. Artificial Analysis, “Kimi K3 – Intelligence, Performance & Price Analysis” (Intelligence Index 57 / weights not publicly available)
@@ -667,6 +760,15 @@ And when the version changes, some models stop being measured at all.
     <https://artificialanalysis.ai/models/glm-5-3>
     <https://artificialanalysis.ai/models/muse-spark-open>
     <https://artificialanalysis.ai/models/kimi-k3>
+
+(Added on December 27, 2026)<br/>
+14. Artificial Analysis, "Announcing Artificial Analysis Intelligence Index v5.1" (December 18, 2026; CritPt v2 replaced by FrontierPhysics / AutomationBench-AA 1.5 / GDP.pdf v1.1 / scores about 3 points lower on average / category weights unchanged)
+    <https://artificialanalysis.ai/articles/artificial-analysis-intelligence-index-v5-1>
+15. Artificial Analysis, individual model pages (Intelligence Index v5.1.1: GLM-5.3, Muse Spark Open, and gpt-oss-120b show "N/A" / DeepSeek V4.1 Flash 1017 shows 31; accessed December 28, 2026)
+    <https://artificialanalysis.ai/models/glm-5-3>
+    <https://artificialanalysis.ai/models/muse-spark-open>
+    <https://artificialanalysis.ai/models/gpt-oss-120b>
+    <https://artificialanalysis.ai/models/deepseek-v4-1-flash-1017>
 
 <br/>
 
@@ -1063,6 +1165,61 @@ What could be confirmed is the distribution size only. Whether a model less than
 
 *The release date of the Kimi K3.1 Pro weights is based on Moonshot's announcement and reporting (AICoder, November 4, 2026). The first commit in the Hugging Face repository is dated November 2, 2026 (UTC), before the public release. The Amazon Ergo repository's creation time, per the Hugging Face API, is November 23, 2026 (UTC), also before the release date (December 1). All distribution sizes are the sums of safetensors sizes retrieved from the Hugging Face API on December 5, 2026.*
 
+## Addendum 6 (December 27, 2026): One Step Down, the Door Became One-Sixth as Heavy
+
+(Added on December 27, 2026)<br/>
+Addendum 5 wrote that the physical barrier did not come down at the top, but one step below.<br/>
+In December, three models released their weights at that lower step.
+
+* **DeepSeek V4.1 Flash 1214** (December 14): 552B, with a distribution size of about 510GB
+* **Mistral 5 Flash** (December 17, preview): 422B, with a distribution size of about 258GB
+* **GLM-5.4** (December 23): 754B, with a distribution size of about 780GB
+
+Here they are beside the leader, Kimi K3.1 Pro.
+
+| | Total parameters | Distribution size | Approximate memory needed to run (vLLM) | Intelligence Index (v5.1.1) |
+|---|---|---|---|---|
+| Kimi K3.1 Pro | 2.8T | about 1.56TB | 1,874GB | 43 |
+| Amazon Ergo | 1.1T | about 626GB | 980GB | 35 |
+| GLM-5.4 | 754B | about 780GB | 936GB | 37 |
+| DeepSeek V4.1 Flash 1214 | 552B | about 510GB | 614GB | 40 |
+| Mistral 5 Flash | 422B | about 258GB | 310GB | 37 |
+
+Mistral 5 Flash's distribution size is about one-sixth of Kimi K3.1 Pro's. The difference in score is 6 points.
+
+### The Developer Wrote That Eight Accelerators Are Enough
+
+Addendum 5 could not confirm official execution requirements for Kimi K3.1 Pro or Amazon Ergo.<br/>
+This time there is a statement from the developer. Mistral's official model card lists the required hardware as follows.
+
+> 8xH100, 4xH200, 2xB200 or 2xB300
+
+This chapter began with Moonshot's recommendation of 64 or more accelerators.<br/>
+Mistral 5 Flash needs eight H100s, or two B200s.<br/>
+Sixty-four was a recommended configuration and eight is a required one, so the two cannot simply be divided. Even so, the setting has changed.<br/>
+**What used to require a section of a data center now requires a single server.**
+
+### At the Same Weight, the Score Went Up
+
+GLM-5.4 has almost the same total parameter count as its predecessor, GLM-5.3 (754B and 753B).<br/>
+On the same version of the ruler (v5.0.2), GLM-5.3 scored 32 and GLM-5.4 scored 42.<br/>
+Z.ai attributes this to a structure that runs some of the layers twice (the Loop Transformer).
+
+Z.ai also wrote that GLM-5.4 reaches intelligence "comparable to 2T-3T parameter models." This is a statement by a [party-to-the-claim].<br/>
+In independent measurement, the 2.8T Kimi K3.1 Pro scored 43 and GLM-5.4 scored 37.<br/>
+**That it came closer has been measured. That it drew level has not.**
+
+### The Barrier Now Has Two Heights
+
+* Reaching the leader (43) still means holding 1.56TB
+* If 3 to 6 points below the leader is enough, 258 to 780GB will do
+
+This chapter wrote that openness does not mean the distribution of capability. For the leader, that has not changed.<br/>
+**One step down, however, the door has begun to open for companies that own a single server.**<br/>
+Whether they may walk through it commercially is decided by the license. That is the subject of Addendum 6 to the next chapter.
+
+*Distribution sizes are the sums of safetensors sizes returned by the Hugging Face API (retrieved December 28, 2026: GLM-5.4 780,238,652,828 bytes; DeepSeek V4.1 Flash 1214 510,296,712,944 bytes; Mistral 5 Flash 258,266,030,870 bytes). The memory figures are the minimums in the official recipes of the inference software vLLM, generally calculated as the size of the weights times 1.2. They are not figures published by the developers, and this book has not tested them on actual machines. The 552B for DeepSeek V4.1 Flash refers to the main model; Hugging Face metadata, which includes attached components, shows 763B.*
+
 ### References
 
 1. Moonshot AI, “Kimi K3 Tech Blog: Open Frontier Intelligence” (supernode with 64+ accelerators recommended / MXFP4 weights and MXFP8 activations / Stable LatentMoE with 16 of 896 experts active / API prices of $3 and $15, cached input $0.30)
@@ -1120,6 +1277,20 @@ What could be confirmed is the distribution size only. Whether a model less than
     <https://artificialanalysis.ai/models/amazon-ergo>
 23. AICoder, "Moonshot Releases Kimi K3.1 Pro Open Weights on Hugging Face" (November 4, 2026; the official account announced the weights at 16:00 UTC on November 4)
     <https://www.aicoder.com/news/news-20261104-kimi-k3-1-pro-open-weights-released-hugging-face-2-8t-mxfp4-license-20m-maas-clause>
+
+(Added on December 27, 2026)<br/>
+24. Z.ai, "zai-org/GLM-5.4," official Hugging Face repository (weights released December 23, 2026 / 753,985,860,610 parameters / 282 safetensors files totaling 780,238,652,828 bytes / MXFP8, with a BF16 version of about 1.51TB; retrieved December 28, 2026)
+    <https://huggingface.co/zai-org/GLM-5.4>
+25. Z.ai, "GLM-5.4: Toward Generalized Coding with Our First Loop Transformer" (November 23, 2026; "reaching intelligence levels comparable to 2T-3T parameter models") *[party-to-the-claim]*
+    <https://z.ai/blog/glm-5.4>
+26. Mistral AI, "mistralai/NemoChonk-Flash-422B-A24B-Preview," official Hugging Face model card (Mistral 5 Flash Preview / 422.1B total, 24.1B active / Required hardware: 8xH100, 4xH200, 2xB200 or 2xB300 / 13 safetensors files totaling 258,266,030,870 bytes; retrieved December 28, 2026)
+    <https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview>
+27. DeepSeek, "deepseek-ai/DeepSeek-V4.1-Flash-1214," official Hugging Face repository (released December 14, 2026 / 48 safetensors files totaling 510,296,712,944 bytes / MIT License; retrieved December 28, 2026)
+    <https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214>
+28. vLLM Project, official recipes (vram_minimum_gb: Kimi K3.1 Pro 1,874 / Amazon Ergo 980 / GLM-5.4 936 / DeepSeek V4.1 Flash 1214 614 / Mistral 5 Flash 310; retrieved December 28, 2026)
+    <https://github.com/vllm-project/vllm/tree/main/recipes/models>
+29. Artificial Analysis, "Comparison of Open Source Models" (Intelligence Index v5.1.1; accessed December 28, 2026)
+    <https://artificialanalysis.ai/models/open-source>
 
 *The weight-size figures—approximately 5.6 TB in BF16, 2.8 TB in INT8, and 1.4 TB in INT4—are arithmetic estimates based on Moonshot’s reported total of 2.8 trillion parameters, not figures officially disclosed by Moonshot. The actual distribution format on July 27, 2026 was MXFP4, with a reported file size of 1.56 TB (PC Watch, July 28, 2026).*
 
@@ -1545,6 +1716,95 @@ GLM-5.4 and MiniMax M4 have none of the four in place yet.
 
 *The comparison between the Kimi K3 License and the Kimi K3.1-Pro License was made on the LICENSE files in each Hugging Face repository (retrieved December 5, 2026), after normalizing whitespace and replacing the model names with the same string. The Amazon Ergo Open-Weights License was confirmed from LICENSE.md (6,391 characters) in the Amazon-FMR/Ergo repository on Hugging Face. The license defines "Amazon" as Amazon Media EU S.à r.l. for licensees in the EEA, Switzerland, or the United Kingdom, and Amazon.com Services LLC elsewhere. The statements about MiniMax M4's weights are based on multiple reports (December 3–4, 2026); this addendum did not directly confirm MiniMax's primary sources.*
 
+## Addendum 6 (December 27, 2026): Four Hours After the First Commit, a Number in the License Fell to One-Tenth
+
+(Added on December 27, 2026)<br/>
+Addendum 5 wrote that GLM-5.4 and MiniMax M4 had released neither weights nor a license.<br/>
+One of the two has now kept its promise.
+
+### The GLM-5.4 License: $10 Billion Became $1 Billion
+
+On December 23, 2026, Z.ai released the GLM-5.4 weights on Hugging Face, 30 days after announcing the model.<br/>
+The license is named the "GLM-5.4 License." A company that operates a Model as a Service business and whose total revenue, including affiliates, exceeds a set amount over twelve consecutive months must pass Z.AI's security review before any commercial use.<br/>
+The mechanism is the same as in the GLM-5.3 License. What differs is the amount.
+
+The repository's history holds two versions of the text.
+
+| Time (December 23, 2026, UTC) | Threshold in the license |
+|---|---|
+| 11:21 (initial commit) | $10 billion |
+| 15:32 (license updated) | **$1 billion** |
+
+The first version carried the same $10 billion as the GLM-5.3 License.<br/>
+**About four hours later, it was rewritten to one-tenth of that.**<br/>
+This book found no explanation of the reason. Whether an error was corrected or the terms were changed is unknown.
+
+This chapter began with Kimi K3, released without a license text.<br/>
+GLM-5.4 raises the next problem.<br/>
+**Even when a license exists, it can move. What must be checked is not only whether there is a license, but which day's license it is.**
+
+### Mistral 5: A License That Does Not Ask How Much You Earn
+
+The license for Mistral 5 Flash, released on December 17, is the "Mistral 5 Ecosystem Open-Weight License." It describes itself as a modified version of the MIT license.<br/>
+Section 2 requires a separate commercial license with Mistral from any company to which either of these applies:
+
+* It operates a Model as a Service business (**regardless of revenue**)
+* Its total revenue, including affiliates, exceeds $1 billion over twelve consecutive months (**regardless of purpose**)
+
+There are only two exceptions: temporary internal use for evaluation, and use through Mistral's official products.<br/>
+The Kimi K3 License exempted internal use from its conditions. Under the Mistral 5 license, a company with more than $1 billion in revenue needs an agreement even to use the model internally.
+
+Europe has joined China and the United States in drawing the line.<br/>
+**Release with thresholds is no longer the practice of any particular country.**
+
+### The Inverse Correlation Between Permissiveness and Capability Now Holds Only for the Leader
+
+| | License | When a separate agreement or review is required | Intelligence Index (v5.1.1) |
+|---|---|---|---|
+| Kimi K3.1 Pro | Kimi K3.1-Pro License | MaaS with total revenue above $20M | 43 |
+| **DeepSeek V4.1 Flash 1214** | **MIT** | **Never** | **40** |
+| GLM-5.4 | GLM-5.4 License | MaaS with total revenue above $1B (security review) | 37 |
+| Mistral 5 Flash | Mistral 5 Ecosystem Open-Weight License | All MaaS / any purpose with total revenue above $1B | 37 |
+| Amazon Ergo | Amazon Ergo Open-Weights License | MaaS with total revenue above $20M | 35 |
+
+*All revenue figures include affiliates and cover twelve consecutive months. MaaS stands for Model as a Service.*
+
+In Addendum 5, the top two both drew the $20 million line.<br/>
+This time, second place went to a model under MIT, with no conditions. It scores higher than three models that carry conditions.<br/>
+**"The more capable the model, the stricter the terms" now holds for only one model, the leader.**<br/>
+And its margin is just 3 points.
+
+### The Time Barrier: One Dissolved, One Added
+
+| | Announced | Weights released | Days taken |
+|---|---|---|---|
+| Kimi K3 | July 17 | July 27 | 10 days |
+| GLM-5.3 | August 14 | August 27 | 13 days |
+| Kimi K3.1 Pro | October 23 | November 4 | 12 days |
+| GLM-5.4 | November 23 | December 23 | **30 days** |
+| MiniMax M4 | December 3 | Not released | 24 days and counting |
+| Kimi K3.2 Flash | December 22 | Not released | 5 days and counting |
+
+MiniMax M4's GitHub page still says, "We will release the weights soon." There is no public repository on Hugging Face.<br/>
+For Kimi K3.2 Flash, announced on December 22, Moonshot writes that it will open the weights "in the coming weeks." There is no date and no license.
+
+Artificial Analysis displays Kimi K3.2 Flash at 44 and MiniMax M4 at 43.<br/>
+The top open-weight model that can be downloaded today is at 43.<br/>
+**Two models that match or exceed the leader have been promised as open, and still cannot be obtained.**
+
+### Of the Four, What Is Now in Place
+
+For GLM-5.4 and Mistral 5 Flash, here are this chapter's four conditions:
+
+* Distribution of weights: **in place** (GLM-5.4 about 780GB / Mistral 5 Flash about 258GB)
+* Resources to run them: for Mistral 5 Flash, **stated by the developer** (eight H100s). For GLM-5.4, no memory requirement stated by the developer could be confirmed
+* Conditions of use: **in place** (both license texts confirmed)
+* Materials to reproduce: not examined in this addendum
+
+MiniMax M4 and Kimi K3.2 Flash still have none of the four in place.
+
+*The two versions of the GLM-5.4 License were confirmed by comparing the LICENSE files in the Hugging Face commit history (cd20088 and e123c58). The only difference was the threshold amount, in English and in Chinese. The time of the initial commit is not necessarily the time the repository became publicly visible. For GLM-5.3, the weight release is counted from the earlier of the dates recorded in Addendum 3 (August 27–28). Elapsed days are as of December 27.*
+
 ### References
 
 1. Vals AI, “Kimi K3” (**License type: Proprietary — contact us to get access**)
@@ -1605,6 +1865,20 @@ GLM-5.4 and MiniMax M4 have none of the four in place yet.
     <https://www.vibeleaderboard.ai/articles/minimax-m4-release-20261203>
 25. Digital Applied, "MiniMax M4: Price, Benchmarks, Access and Open Weights" (as of December 4, 2026, no weights and no license file in the repository)
     <https://www.digitalapplied.com/blog/minimax-m4-price-benchmarks-access-open-weights>
+
+(Added on December 27, 2026)<br/>
+26. Z.ai, "GLM-5.4 License" (LICENSE in zai-org/GLM-5.4 on Hugging Face / initial commit (cd20088) $10 billion, updated version (e123c58) $1 billion / for Model as a Service businesses whose total revenue including affiliates exceeds the threshold over twelve consecutive months, Z.AI's security review before commercial use; retrieved December 28, 2026)
+    <https://huggingface.co/zai-org/GLM-5.4/blob/main/LICENSE>
+    <https://huggingface.co/zai-org/GLM-5.4/commits/main>
+27. Mistral AI, "Mistral 5 Ecosystem Open-Weight License" (LICENSE.md in mistralai/NemoChonk-Flash-422B-A24B-Preview on Hugging Face / Section 2: separate commercial license for Model as a Service operators, or for companies whose total revenue including affiliates exceeds $1 billion over twelve consecutive months / Section 3: exempts temporary internal use for evaluation and use through official products; retrieved December 28, 2026)
+    <https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview/blob/main/LICENSE.md>
+28. MiniMax, "MiniMax-M4," GitHub ("We will release the weights soon." / last updated December 4, 2026; retrieved December 28, 2026)
+    <https://github.com/MiniMax-AI/MiniMax-M4>
+29. Moonshot AI, "Kimi K3.2 Flash Tech Blog" ("We'll roll out API access and open the model weights in the coming weeks.")
+    <https://www.kimi.com/en/blog/kimi-k3-2-flash>
+30. Artificial Analysis, "Kimi K3.2 Flash," "MiniMax-M4" (both Proprietary model / Intelligence Index v5.1.1: Kimi K3.2 Flash 44 / MiniMax-M4 43; accessed December 28, 2026)
+    <https://artificialanalysis.ai/models/kimi-k3-2-flash>
+    <https://artificialanalysis.ai/models/minimax-m4>
 
 *As of the research cutoff for this book (July 18, 2026), K3’s formal license text, redistribution conditions, military-use restrictions, and disclosure obligations for modified versions could not be confirmed. Reports describing the license as Modified MIT existed, but the only text verified was that of the K2 family.*
 
@@ -1740,6 +2014,22 @@ What happens is not collapse.<br/>
 The next chapter enters the largest dispute created by that shift:<br/>
 **Was the performance of the Chinese models stolen?**
 
+## Addendum (December 27, 2026): The Toll Gate Was Written into the License
+
+(Added on December 27, 2026)<br/>
+This chapter cited Mistral as an example of a design that holds open and closed at the same time from the start.<br/>
+Distribute the weights to spread the name, and collect revenue on the company's own hosting. That is the structure.
+
+The license for Mistral 5, released on December 17, 2026, puts that structure into words.<br/>
+Section 2 requires a separate commercial license from any business that provides the model to others, regardless of revenue.<br/>
+Section 3 exempts use through Mistral's official products from that condition.
+
+In other words, anyone can download the weights. To build a business selling access to them, there is no way but an agreement with Mistral.<br/>
+**The weights are given away. The right to sell them is kept.**<br/>
+The structure this chapter read from prices has become the language of a license.
+
+*The license as a whole is described in Addendum 6 to Chapter 4. This book has not confirmed any figure showing how much the license has contributed to Mistral's revenue.*
+
 ### References
 
 1. Anthropic, “Anthropic raises $30 billion in Series G funding at $380 billion post-money valuation” (February 12, 2026; $14B run rate / Claude Code $2.5B run rate, more than half enterprise / growth led by enterprises and developers)
@@ -1758,6 +2048,10 @@ The next chapter enters the largest dispute created by that shift:<br/>
    <https://docs.mistral.ai/models/model-cards/mistral-medium-3-5-26-04>
 8. Mistral AI, “Medium is the new large.” (parallel operation of proprietary API and Le Chat Enterprise)
    <https://mistral.ai/news/mistral-medium-3/>
+
+(Added on December 27, 2026)<br/>
+9. Mistral AI, "Mistral 5 Ecosystem Open-Weight License" (Sections 2 and 3; retrieved December 28, 2026)
+   <https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview/blob/main/LICENSE.md>
 
 *Neither OpenAI nor Anthropic discloses a precise three-way split among API, subscription, and enterprise-contract revenue. No independent study found in this research directly measured what percentage of a price differential is justified by a “reliability premium.”*
 
@@ -2013,6 +2307,51 @@ This book still does not pass judgment.
 
 *The description of AA26-251A is based on summaries by the Cloud Security Alliance and others. The CISA advisory page could not be retrieved from this book's research environment on December 5, 2026. What the advisory specifically says about Moonshot has not been confirmed against the primary source in this addendum. The figures from Anthropic's report were confirmed in the report's own text. Moonshot's September 12 statement is secondhand information via Chinese media reporting.*
 
+## Addendum 3 (December 27, 2026): For the First Time, the Accusation Has a Procedure
+
+(Added on December 27, 2026)<br/>
+Addendum 2 closed by noting that the accusations were beginning to become the language of legislation.<br/>
+In a little over a month, that language passed Congress.
+
+The U.S. Senate on December 20, 2026, and the House on December 21 by a vote of 331 to 0, passed the Export Controls Modernization Act of 2026 (S. 6088).<br/>
+On December 27, President Trump said he would not sign it but would not stop it from becoming law. According to reporting, it is expected to become law without his signature on January 1, 2027.<br/>
+As of this addendum, it is not yet law.
+
+### The Procedure the Bill Sets Out
+
+The bill defines distillation with the term "model extraction attack."<br/>
+It means drawing out the capabilities of a closed-source model without authorization and on an industrial scale. Training that follows the terms of service is treated separately, as a legitimate research method.
+
+If the bill becomes law, it proceeds in this order.
+
+| Deadline (from enactment) | What happens |
+|---|---|
+| Within 90 days | The President determines who has conducted model extraction attacks, and **which models were derived from them** |
+| Within 210 days | The findings are reported to Congress |
+| Within 210 days | The Commerce Department decides whether to add the entities to its export control list (the Entity List) |
+| No deadline given | The Commerce Department compiles an "AI Model Extraction Attackers List" and publishes it on its website |
+
+The public list will carry not only companies but also **the names of models**.
+
+### Can the Evidentiary Wall Be Crossed?
+
+What this chapter has asked throughout is who did the verifying.<br/>
+The bill answers half of that question.
+
+**What moves forward.** Before listing anyone, the Commerce Department must notify the party, provide a summary of the evidence, and give it an opportunity to respond.<br/>
+Among the accusations this book has recorded, none has had a procedure in which the accused sees the evidence and answers it.
+
+**What does not change.** The one making the determination is the U.S. government. It already named six companies in September.<br/>
+Those it must consult include the owners of the models that claim to have been harmed. Confidential information they submit cannot be disclosed without their permission.<br/>
+**The side that made the accusation also makes the ruling. This is a procedure, not independent verification.**
+
+Of the four gaps checked in Addendum 2, (1) third-party verification and (2) a rebuttal backed by data were again not found in this round of research.
+
+If the list is published and summaries of the evidence are given, this chapter may for the first time be able to read what the accusations contain.<br/>
+This book will add to the record at that point. Until then, it does not pass judgment.
+
+*The description of the bill was confirmed in Section 6 of the text that passed both chambers (Enrolled Bill), as published on the Library of Congress's Congress.gov. The President's statement was confirmed through reporting and a repost of his own message.*
+
 ### References
 
 1. Anthropic, “Detecting and preventing distillation attacks” (approximately 24,000 fraudulent accounts / more than 16 million interactions involving DeepSeek, Moonshot, and MiniMax) *[Interested Party]*
@@ -2050,6 +2389,14 @@ This book still does not pass judgment.
     <https://www.pk-sharma.com/briefing/anthropic-says-moonshot-served-claude-as-kimi>
 16. VOA, "US curbs on overseas computing could delay flagship Chinese SI models" (December 3, 2026; Moonshot told Chinese media Kimi K3's improvements came from architecture changes and denied distillation)
     <https://www.voanews.com/a/us-curbs-on-overseas-computing-could-delay-flagship-chinese-si-models-20261203/8230914.html>
+
+(Added on December 27, 2026)<br/>
+17. U.S. Congress, "S.6088 - Export Controls Modernization Act of 2026" (Enrolled Bill; presented to the President December 21, 2026 / Section 6: definition of model extraction attack, determination within 90 days, report and Entity List decision within 210 days, publication of the AI Model Extraction Attackers List, notice and opportunity to respond before listing)
+    <https://www.congress.gov/bill/119th-congress/senate-bill/6088/text>
+18. CNBC, "Trump says he will let export-control bill become law without his signature" (December 27, 2026)
+    <https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html>
+19. Political.org, "Trump Won't Sign Chip Export Bill but Will Let It Become Law" (December 27, 2026; expected to become law on January 1, 2027)
+    <https://political.org/2026/12/27/trump-wont-sign-chip-export-bill-but-will-let-it-become-law/>
 
 *The research for this book found none of the following: (1) third-party verification of Anthropic’s accusation; (2) an official, technically substantiated rebuttal from Moonshot, DeepSeek, or MiniMax; (3) a quantitative decomposition of distillation’s contribution to performance gains; or (4) an independent audit of the claim that DeepSeek trained for $5.5 million. Because Amodei’s 2023 Senate testimony could not be verified verbatim from a primary source, the book avoids asserting its exact content.*
 
@@ -2270,6 +2617,32 @@ The August 2 enforcement powers took effect, but against whom they have been use
 
 *The content of ONCD's response (about 60 pages, withheld in full, the seven-page document dated July 31, the FOIA exemptions) is based on reporting (Captain Compliance, November 3, 2026, among others). This book has not directly reviewed the court record.*
 
+## Addendum 3 (December 27, 2026): The Inside and the Outside of Review Appeared in the Same Complaint
+
+(Added on December 27, 2026)<br/>
+Addendum 2 wrote that the seven-page document that placed open weights outside review had not had a single page published.<br/>
+This book's research found neither publication of the text nor a court ruling by December 27.
+
+Meanwhile, there was another development.<br/>
+On December 16, 2026, the attorneys general of four states—Rhode Island, Kentucky, New Mexico, and New Hampshire—sued AI companies in federal court.
+
+| Defendants | How they mainly release their models |
+|---|---|
+| OpenAI, Anthropic, Google, SpaceX | Mainly closed |
+| Meta, Alibaba | Both closed and open-weight |
+| DeepSeek, Moonshot AI, Z.ai | Open-weight |
+
+The states are asking for safety oversight by an independent body.<br/>
+According to reporting, they also seek a halt to the training and release of high-risk models until independent experts confirm that they are safe.<br/>
+OpenAI and Anthropic say they support stronger oversight but disagree with the claims in the suit.
+
+This chapter wrote that review applies only to closed models and that open weights sit outside it.<br/>
+**This lawsuit does not distinguish between the inside and the outside.**<br/>
+If it succeeds, the place called "outside" will itself become smaller.<br/>
+For now, though, a suit has only been filed. How far an order from a U.S. court would reach companies in China is also unknown.
+
+*The description of the lawsuit is based on reporting by CNBC and NPR. The complaint was not directly reviewed. The classification of release practices in the table is this book's own.*
+
 ### References
 
 1. The White House, “Promoting Advanced Artificial Intelligence Innovation and Security” (June 2, 2026; EO 14409 / classified benchmarks within 60 days / government access up to 30 days before release / voluntary framework / **“Nothing … shall be construed to authorize … mandatory governmental licensing, preclearance, or permitting”**)
@@ -2308,6 +2681,12 @@ The August 2 enforcement powers took effect, but against whom they have been use
     <https://captaincompliance.com/news/white-house-withholds-ai-model-vetting-framework-foia-lawsuit/>
 16. Matheson, "The European Commission's first use of AI Act enforcement powers" (September 25, 2026; the AI Office issued its first formal RFIs on August 29 / recipients not disclosed)
     <https://www.matheson.com/insights/the-european-commissions-first-use-of-ai-act-enforcement-powers/>
+
+(Added on December 27, 2026)<br/>
+17. CNBC, "Anthropic, OpenAI, Meta, SpaceX, Alphabet sued by four states over safety concerns" (December 16, 2026)
+    <https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html>
+18. NPR, "States sue OpenAI, Meta, Anthropic and Chinese AI giants over 'catastrophic' risks" (December 16, 2026)
+    <https://www.npr.org/2026/12/16/nx-s1-6080100/state-lawsuits-ai-safety-openai-anthropic>
 
 *The Hugging Face case is based on a mention within the Interconnects discussion. This book was unable to locate a primary report from Hugging Face itself; the existence and details of the case require further primary confirmation.*<br/>
 (Added on September 25, 2026)<br/>
@@ -2550,6 +2929,69 @@ What the state has begun to move is **compute**, which sits before the weights, 
 
 *The countries subject to the BIS rule and the locations of the covered data centers are not specified in the sources this addendum consulted. The House report's recommendations are based on a summary in reporting (CASRAI, November 21, 2026); the report's text was not directly reviewed in this addendum. All statements about Moonshot's IPO are [press].*
 
+## Addendum 4 (December 27, 2026): The Hand of the State Reached for the Weights Themselves
+
+(Added on December 27, 2026)<br/>
+Addendum 3 wrote that what the state had begun to move was compute, which sits before the weights, and procurement, which sits after them.<br/>
+It also recorded that no measure had stopped the distributed weights themselves.<br/>
+In December came the first bill in this book's records aimed at what lies between the two: **the distribution of weights**.
+
+```mermaid
+flowchart TD
+    A["Before the weights: compute<br/>──────<br/>S. 6088 (passed both chambers)<br/>Licenses even for use through the cloud"] --> B["The weights themselves: distribution<br/>──────<br/>TRACE Act (introduced)<br/>Identity registration to download"]
+    B --> C["After the weights: procurement<br/>──────<br/>House report (recommendation)<br/>Ban on Chinese models in federal systems"]
+
+    style A fill:#5B8FA8,stroke:#8FB8CC,color:#0A0D10
+    style B fill:#FFFFFF,stroke:#2E4756,color:#0A0D10
+    style C fill:#1C2A33,stroke:#2E4756,color:#BFD9E6
+```
+
+### Before: Compute Through the Cloud
+
+Besides the distillation provisions covered in Addendum 3 to Chapter 6, S. 6088, passed by both chambers, contains provisions on compute.<br/>
+When companies headquartered in countries of concern, among others, use controlled chips, a license is required even if the use is over a network, such as through a cloud service.<br/>
+The Commerce Department must issue final regulations within 60 days of enactment. Those regulations will set the scale at which the requirement applies.
+
+What Addendum 3 recorded was a Commerce Department rule. **If the bill becomes law, the basis for licensing compute moves from an agency rule to a statute.**
+
+There is movement on the Chinese side as well. Moonshot wrote that Kimi K3.2 Flash, announced on December 22, has been optimized for chips including Huawei's Ascend 950DT and T-Head's Zhenwu M890. This is a statement by a [party-to-the-claim].
+
+### The Door: Identity Registration to Download Weights
+
+On December 9, 2026, Representatives Gottheimer (Democrat) and Moolenaar (Republican) introduced the TRACE Act (H.R. 11301) in the House.<br/>
+It covers models developed by companies in China and other countries that are above a size to be set by the Commerce Department or are designated by it, among others.
+
+* **Those who download**: register their name, country, affiliation, and a verified email address and phone number
+* **Those who upload**: individuals need a government ID; organizations need formation documents and verification of their beneficial owners
+* **Records**: the date, time, IP address, and which model was transferred
+* **Penalties**: up to $50,000 per violation for a distribution site
+
+It reaches beyond the original models. **Derivatives** made by fine-tuning, distilling, or quantizing them are also covered.<br/>
+The sponsors' release names Hugging Face and GitHub as examples of the sites concerned. A site that serves users in the United States is covered even if it is based elsewhere.
+
+The bill does not ban downloads. It also states that it does not authorize denying access to a user who has registered as required.<br/>
+Even so, if it became law, the meaning of open weights would change.<br/>
+**That anyone could take the weights home without giving a name was a premise of open weights. This bill puts its hand on that premise.**
+
+For now, however, the bill has only been introduced. It has been referred to committee, and no vote has been held.<br/>
+The 119th Congress ends on January 3, 2027. If the bill is not enacted by then, it dies and would have to be reintroduced in the next Congress.
+
+### The Prospectus Is Still Not Visible
+
+On Moonshot's IPO, this book's research could not confirm the publication of a prospectus by December 27.<br/>
+**Addendum 2's judgment does not change.**
+
+### All Three Stages Are Now in View
+
+In Addendum 3, the hand of the state was reaching for what comes before and after the weights.<br/>
+December's bill filled in the middle that remained.<br/>
+**The stage before has passed both chambers, the middle has been introduced, and the stage after has been recommended. They are at different points, but the state has begun to lay its hand on all three.**
+
+This chapter wrote about the day openness became the language of the state.<br/>
+What is now being written in the United States is the language of attaching conditions to openness.
+
+*The descriptions of S. 6088 and the TRACE Act were both confirmed in the bill texts published on Congress.gov. The President's response is recorded in Addendum 3 to Chapter 6. The statement on Moonshot's IPO rests on information found by search up to late December; the Hong Kong exchange's site was not directly checked.*
+
 ### References
 
 1. CGTN, “Full text: Xi’s keynote speech at the 2026 WAIC opening ceremony” (July 17, 2026; **“encourage open source, openness, collaboration and sharing”** / **5,000 AI training and seminar opportunities** for developing countries over five years)
@@ -2591,6 +3033,18 @@ What the state has begun to move is **compute**, which sits before the weights, 
     <https://finance.yahoo.com/technology/ai/articles/moonshot-ai-targets-hong-kong-121906680.html>
 16. TechFlow, "Moonshot AI Unwinds Offshore Structure, Plans Hong Kong IPO in Early 2027" (November 13, 2026; citing the WSJ, unwinding of the offshore holding structure)
     <https://www.techflowpost.com/en-US/newsletter/144526>
+
+(Added on December 27, 2026)<br/>
+17. U.S. Congress, "S.6088 - Export Controls Modernization Act of 2026" (Section 2: license required for use of controlled chips by persons headquartered in countries of concern, among others, including use over a network / final regulations within 60 days of enactment)
+    <https://www.congress.gov/bill/119th-congress/senate-bill/6088/text>
+18. U.S. Congress, "H.R.11301 - TRACE Act" (introduced December 9, 2026; referred to the House Committee on Energy and Commerce / registration required to upload or download covered models / derivatives included)
+    <https://www.congress.gov/bill/119th-congress/house-bill/11301/text>
+19. Office of Rep. Josh Gottheimer, "Gottheimer, Moolenaar Introduce Bipartisan Legislation to Stop Cybercriminals from Using Open-Source AI Hacking Tools" (December 9, 2026; names Hugging Face and GitHub as examples)
+    <https://gottheimer.house.gov/posts/release-gottheimer-moolenaar-introduce-bipartisan-legislation-to-stop-cybercriminals-from-using-open-source-ai-hacking-tools>
+20. Moonshot AI, "Kimi K3.2 Flash Tech Blog" (optimization for chips including Huawei Ascend 950DT and T-Head Zhenwu M890) *[party-to-the-claim]*
+    <https://www.kimi.com/en/blog/kimi-k3-2-flash>
+21. Ismail Hakki Eren, "Moonshot AI Reportedly Files for Hong Kong IPO, Eyes Early 2027" (as of December 21, 2026, no public prospectus and no listing date)
+    <https://ismailhakkieren.com/en/blog/moonshot-ai-hong-kong-ipo-filing-2027>
 
 *Claims concerning the capital structures of Moonshot, Zhipu, and MiniMax—including Alibaba/Tencent investment, a $30-billion valuation, and Hong Kong listing plans—remained at the [Reporting] level and could not be verified through company-issued primary documents. The research also found no financial evidence showing the flow or decision-making influence of Chinese government strategic funds, and no deployment data for open weights in the Global South, such as country-level usage shares or sovereign-AI adoption counts.*
 
@@ -2715,6 +3169,12 @@ Six days later, three events were scheduled.
 > The August 1 criteria were reported to have been completed as a seven-page framework dated July 31. Its text, however, was withheld in full on October 30.<br/>
 > On August 2, the EU AI Act's enforcement powers took effect. The recipients of the first requests for information have not been named.<br/>
 > Details are in Addendum 2 to Chapter 7.
+
+> **Addendum (December 27, 2026)**<br/>
+> In December, the door to open weights moved in two directions.<br/>
+> One step below the leader, the door became lighter. A model whose developer says it runs on eight H100s came within 6 points of the leader (Addendum 6 to Chapter 3).<br/>
+> At the same time, more hands appeared in front of the door. Europe, too, drew a line in its license, and in the United States a bill was introduced to require identity registration for downloads (Addendum 6 to Chapter 4 and Addendum 4 to Chapter 8).<br/>
+> **In the month the physical barrier came down one step below the top, the barriers of institutions and the state stepped forward.**
 
 But one thing will not change:<br/>
 **the discipline of continuing to ask, “Who measured it?”**
