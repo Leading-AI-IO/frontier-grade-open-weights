@@ -13,66 +13,60 @@
 
 # Prologue: The Day Everyone Said It Had Opened
 
-July 17, 2026, Beijing.<br/>
-Chinese AI company Moonshot AI announced a new 2.8-trillion-parameter model, Kimi K3.<br/>
-It was the largest open-weight model in the world—at least among models whose trained parameters were to be released.<br/>
-Reuters reported that its performance was “approaching Anthropic’s state-of-the-art model, Fable.”
+July 17, 2026, Beijing. The Chinese AI company Moonshot AI unveiled a new model, Kimi K3.
 
-The market delivered its verdict that same day.<br/>
-A single sentence—that open weights had reached the frontier—shook assumptions worth hundreds of billions of dollars.<br/>
+It had 2.8 trillion parameters. Among open-weight models, the kind whose trained parameters are released, it was the largest in the world. Reuters reported that its performance was “approaching Anthropic’s state-of-the-art model, Fable.”
+
+The market gave its answer that same day. Open weights had reached the frontier. That one sentence shook assumptions worth hundreds of billions of dollars.
+
 But that day, there was another fact.
 
 **The weights had not been released.**
 
-At the time, independent evaluator Artificial Analysis labeled Kimi K3 **“weights not publicly available.”**<br/>
-Another independent evaluator, Vals AI, went further, listing the license type as **“Proprietary — contact us to get access.”**<br/>
-Moonshot’s own official blog promised only that the full weights would be released on **July 27, 2026**.
+At that point, the independent evaluator Artificial Analysis labeled Kimi K3 “weights not publicly available.” Vals AI, another independent evaluator, went as far as listing its license type as “Proprietary — contact us to get access.” What Moonshot promised on its official blog was a plan: the full weights would be released on July 27.
 
-The world’s largest open-weight model was not yet open on the day it was announced.<br/>
+On the day it was announced, the world’s largest open-weight model was not yet open.<br/>
 This book begins in that ten-day gap.
 
 ## The World’s Largest Open-Weight Model Reached the Frontier
 
-First, let us establish what actually happened.
+What really happened that day?
 
-According to measurements by the independent organization Artificial Analysis, Kimi K3 scored **57** on the Intelligence Index, ranking **4th out of 189 models**.<br/>
-The only models above it were Claude Fable 5 at 60 and GPT-5.6 Sol at 59.<br/>
-K3 landed at **roughly the same level** as GPT-5.5 and Claude Opus 4.8.<br/>
-On the Vals Index, produced by another independent evaluator, it scored **74.70% (±0.96)**, ranking **2nd out of 38 models**.<br/>
-And in Arena.ai’s Frontend Code Arena—a human blind-preference evaluation—**K3 surpassed Claude Fable 5 and took first place**.
+Artificial Analysis, an independent organization, measured Kimi K3’s Intelligence Index at 57. That put it 4th among 189 models, behind the likes of Claude Fable 5 (60) and GPT-5.6 Sol (59). K3 had drawn level with GPT-5.5 and Claude Opus 4.8.
+
+At Vals AI, also independent, it scored 74.70% (±0.96) on the Vals Index, 2nd among 38 models. And in Arena.ai’s Frontend Code Arena, where people pick the better result blind, it passed Claude Fable 5 to take first place.
 
 (Added on September 25, 2026)<br/>
-The figures “57” and “4th” above are the values shown on Artificial Analysis’s model page as of July 18, 2026.<br/>
-Artificial Analysis has since revised its Intelligence Index and recalculates previously published values under each new version, so the same page now shows Kimi K3 (max) at **44** (details in the addendum to Chapter 2).<br/>
-In addition, the article Artificial Analysis published on July 17 describes Kimi K3’s rank as “#3.” The discrepancy with the “4th” shown on the page this book consulted cannot be resolved, because the page as displayed at that time can no longer be checked.
+The “57” and “4th” are the values Artificial Analysis’s model page showed as of July 18, 2026. The company has since revised its Intelligence Index and recalculated past values under the new version, so the same page now shows Kimi K3 (max) at **44** (see the addendum to Chapter 2).<br/>
+The article it published on July 17 also puts Kimi K3 at “#3.” Why does that differ from the “4th” on the page this book consulted? The page as it stood then can no longer be checked, so the reason remains unknown.
 
-One point requires precision.<br/>
-Of the claims that K3 was “approaching Fable 5” or “substantially outperforming Opus 4.8 and GPT-5.6 Sol,”<br/>
-**independent organizations measured only the aggregate indices and arena rankings**.<br/>
-Moonshot’s own technical blog claimed that K3 outperformed Opus 4.8 and GPT-5.6 Sol on its internal coding benchmarks, including GPU-kernel optimization,<br/>
-while also assessing that **its overall performance remained below Claude Fable 5**.<br/>
-In other words, some of the areas in which the model was reported to have “surpassed” the frontier include areas where the company itself wrote that it had not.
+Here, though, precision matters.
 
-The boundary between self-reporting and independent measurement appears in an even more explicit form.<br/>
-On the DeepSWE Leaderboard, K3 is listed in third place with a score of 67.5%.<br/>
-But the same page states: **Verified 0 / Self-reported 9**.<br/>
-Zero verified entries. All nine listed entries are self-reported.
+“Approaching Fable 5.” “Substantially outperforming Opus 4.8 and GPT-5.6 Sol.” Of all the claims flying around, independent organizations had measured only two things: the overall indices and the arena ranking.
 
-Why insist on this distinction?<br/>
-Because in shocks of this kind, numbers take on lives of their own.<br/>
-The story that “a Chinese open model beat Claude” is simple and highly shareable.<br/>
-But the independent measurements show “fourth overall” and “first in a specific domain.”<br/>
-This book was written not to ride the wave of excitement, but to understand the **structure** of that excitement.<br/>
-That is why precision matters from the very first number.
+The wins over Opus 4.8 and GPT-5.6 Sol came on coding benchmarks Moonshot ran itself, GPU-kernel optimization among them. And in its own technical blog, Moonshot wrote that in overall performance, K3 falls short of Claude Fable 5.<br/>
+Some of what was reported as “surpassing” the frontier covered ground where the company itself had said it did not.
 
-And once we insist on precision, a more important fact emerges.<br/>
-**The conventional wisdom that “open weights lag by six months” was already dead.**<br/>
-According to the independent research organization Epoch AI, the capability gap between open and closed models averaged **3.5 months**—a seven-point ECI gap—from January 2023 through October 2025,<br/>
-and averaged **four months**—an eight-point ECI gap—from January 2026 through May 28.<br/>
-Kimi K3 was not a mutation. It was merely the endpoint of a distance that had been narrowing for three years.
+In one place, the line between self-reporting and independent measurement is even more glaring: the DeepSWE Leaderboard. K3 is listed there in third place, at 67.5%. The same page also states:
 
-But matching performance and having that performance placed in your hands are two different things.<br/>
-What happened on July 17, 2026 can be summarized in a single diagram.
+**Verified 0 / Self-reported 9**
+
+Zero verified. All nine entries on the board are self-reported.
+
+Why press the distinction this hard?<br/>
+Because in the middle of a shock like this, numbers take on a life of their own. “A Chinese open model beat Claude.” It is an easy story to grasp, and an easy one to spread. But what independent measurement showed was “fourth overall” and “first in a specific domain.”
+
+This book was not written to ride the excitement. It was written to understand how that excitement is built. That is why it wants to be accurate from the very first number.
+
+And once you try to see accurately, a more important fact comes to the surface.
+
+**The conventional wisdom that “open weights lag by six months” was already dead.**
+
+According to the independent research organization Epoch AI, the capability gap between open and closed models averaged 3.5 months (seven ECI points) from January 2023 through October 2025. From January through May 28, 2026, it averaged four months (eight ECI points).
+
+Kimi K3 was no mutation. It was where three years of steady closing had led.
+
+But matching the frontier and reaching people’s hands are not the same thing. Here is what happened on July 17, 2026, on a single page.
 
 ```mermaid
 graph LR
@@ -94,33 +88,34 @@ graph LR
     style G fill:#8FB8CC,stroke:#BFD9E6,color:#0A0D10
 ```
 
-The areas reached by independent measurement are brightly lit, while self-reporting and physical constraints remain dark.<br/>
-And every path converges on a single point.<br/>
-On the day it was announced, the only practical gateway to the world’s largest open-weight model was Moonshot’s API.
+Where independent measurement has reached, the picture is bright. Self-reporting and physical constraints stay in the dark. And every line meets at a single point.
+
+On the day it was announced, the only practical way in to the world’s largest open-weight model was Moonshot’s API.
 
 ## What This Book Means by “Privileged Open”
 
-So: can you actually run the model that matched the frontier?
+Could you run the model that matched the frontier?
 
-Moonshot writes in its official blog that inference efficiency benefits from a large high-bandwidth communication domain, and therefore **recommends deployment on a supernode with at least 64 accelerators**.<br/>
-The weights of a 2.8-trillion-parameter model require approximately 5.6 TB in BF16, 2.8 TB in INT8, and even 1.4 TB in INT4, based on simple arithmetic from the total parameter count.<br/>
-**Being able to download a model and being able to run it are different things.**<br/>
-For most users, the only realistic option is a hosted API—in other words, paying Moonshot.<br/>
-$3 per million input tokens and $15 per million output tokens. An open-weight model is being sold as a paid API.
+On its official blog, Moonshot recommends deploying it on a supernode of at least 64 accelerators, because inference becomes efficient only with a large high-bandwidth communication domain.
 
-This book captures that condition in a single phrase: **Privileged Open**.
+The weights are no ordinary size, either. Calculated from the total parameter count, 2.8 trillion parameters come to about 5.6 TB in BF16. In INT8 they are still about 2.8 TB, and in INT4 about 1.4 TB.
 
-Privileged Open describes a state in which **a model is indeed open in the sense that its weights are released,<br/>
-yet the ability to possess, run, and modify those weights remains concentrated among a limited set of actors**.<br/>
-No one owns it exclusively. But not everyone can use it.<br/>
-The release is real; access is an illusion.
+**Being able to download a model is not the same as being able to run it.**
 
-Why introduce “Privileged Open” instead of relying on the established term “open weight”?<br/>
-Because as long as the debate remains trapped in the binary of “open versus closed,”<br/>
-we will **permanently misidentify what actually moved**.<br/>
-What moved was not ownership of the model. What moved was the **location of scarcity**.<br/>
+For most users, the one realistic option left is a hosted API, which means paying Moonshot: $3 per million input tokens, $15 per million output tokens. An open-weight model is being sold as a paid API.
+
+This book has a name for that condition: **Privileged Open**.
+
+In the sense that the weights are released, it really is open. Yet the power to hold them, run them, and modify them stays concentrated in a few hands.<br/>
+No one has a monopoly on it. Even so, not everyone can use it. The release is real; access is an illusion.
+
+The term “open weight” already exists. Why give this another name?<br/>
+Because as long as we talk in terms of “open or closed,” we will go on misreading what actually moved.
+
+What moved was not ownership of the model. It was **where scarcity lies**.
+
 Intelligence is no longer scarce. So what is scarce now?<br/>
-The entire argument of this book is contained in that one question.
+Everything in this book is packed into that question.
 
 | | “Openness” in the conventional narrative | Privileged Open (this book’s observation) |
 |---|---|---|
@@ -131,44 +126,40 @@ The entire argument of this book is contained in that one question.
 | License | Equivalent to open source | K3’s formal license text remains unconfirmed |
 | Outcome | Democratization of intelligence | Reconcentration of intelligence |
 
-*This table reflects observations as of July 18, 2026. The weights were released on July 27, and the license text (Kimi K3 License) was disclosed at the same time. The execution requirements have not changed. See the addenda to Chapters 3 and 4.*
+*This table reflects observations as of July 18, 2026. The weights were released on July 27, and the license text (Kimi K3 License) was disclosed at the same time. What it takes to run the model has not changed. See the addenda to Chapters 3 and 4.*
 
 (Added on October 18, 2026)<br/>
-The right-hand column of this table is an observation of Kimi K3. Since then, GLM-5.3 (weights released August 27–28, 2026; 753B; GLM-5.3 License) and DeepSeek V4.1 Flash (released September 10, 2026; 552B; MIT License) have published their weights, and the combination of license text and storage size is no longer a single pattern. See Addendum 3 to Chapter 3 and Addendum 3 to Chapter 4.
+The right-hand column describes Kimi K3. Since then, GLM-5.3 (weights released August 27–28, 2026; 753B; GLM-5.3 License) and DeepSeek V4.1 Flash (released September 10, 2026; 552B; MIT License) have released their weights. There is no longer just one combination of license and size. See Addendum 3 to Chapter 3 and Addendum 3 to Chapter 4.
 
 (Added on December 5, 2026)<br/>
-Since then, Kimi K3.1 Pro (released November 4, 2026; 2.8T; 1.56TB; Kimi K3.1-Pro License) and Amazon Ergo (released December 1, 2026; 1.1T; 626GB; Amazon Ergo Open-Weights License) have published their weights. See Addendum 5 to Chapter 3 and Addendum 5 to Chapter 4.
+Kimi K3.1 Pro (released November 4, 2026; 2.8T; 1.56TB; Kimi K3.1-Pro License) and Amazon Ergo (released December 1, 2026; 1.1T; 626GB; Amazon Ergo Open-Weights License) have released their weights too. See Addendum 5 to Chapter 3 and Addendum 5 to Chapter 4.
 
 (Added on December 27, 2026)<br/>
-Since then, Mistral 5 Flash (released December 17, 2026; 422B; about 258GB; Mistral 5 Ecosystem Open-Weight License) and GLM-5.4 (weights released December 23, 2026; 754B; about 780GB; GLM-5.4 License) have joined them. See Addendum 6 to Chapter 3 and Addendum 6 to Chapter 4.
+Mistral 5 Flash (released December 17, 2026; 422B; about 258GB; Mistral 5 Ecosystem Open-Weight License) and GLM-5.4 (weights released December 23, 2026; 754B; about 780GB; GLM-5.4 License) have now joined them. See Addendum 6 to Chapter 3 and Addendum 6 to Chapter 4.
 
 ## Who This Book Is For—and Its Map
 
-This book is written for three groups.
+This book was written for three groups of people.
 
 * First, **executives and AI strategy leaders being asked, “A Chinese open model has arrived. Should we change our strategy?”**<br/>
-Some parts should change; others should not. The data draws that line clearly.
+Some parts should change, and some need not. The data draws that line clearly.
 
-* Second, **investors, business developers, and engineers staking capital or careers on the future of the AI-lab industry**.<br/>
-Neither “proprietary will collapse” nor “nothing will change” is supported by the data.
+* Second, **investors, business developers, and engineers who have staked capital or careers on where the AI-lab industry is heading**.<br/>
+The data supports neither “proprietary will collapse” nor “nothing will change.”
 
-* Third, **readers who want to understand AI regulation and geopolitics as structures rather than headlines**.<br/>
-The American frontier effectively passes through a pre-release review. And every review has an outside.
+* Third, **readers who want to grasp AI regulation and geopolitics as structures rather than headlines**.<br/>
+The American frontier passes through a de facto review before release. And every review has an outside.
 
-The map of the book is as follows.<br/>
-First, we establish the fact that the distance narrowed and then stabilized (Chapter 1).<br/>
-Next, we ask who measured that fact and confront the limits of measurement itself (Chapter 2).<br/>
-Then we dissect why release still does not mean transfer, through the **wall of physics** (Chapter 3) and the **wall of institutions** (Chapter 4).<br/>
-We then test, using primary revenue data, what AI labs are selling after intelligence itself ceases to be scarce (Chapter 5),<br/>
-and show that distillation—the central dispute—is blocked by a **wall of evidence** (Chapter 6).<br/>
-Finally, we examine what is happening outside the **wall of review** (Chapter 7),<br/>
-and move to the day openness became the language of the state, crossing the **wall of nations** (Chapter 8).
+Chapter 1 pins down the fact that the distance narrowed and then held steady. Chapter 2 asks who measured it, and runs into the limits of measurement itself.<br/>
+Why does a released model still not reach people’s hands? Chapter 3 finds the reason in the **wall of physics**, Chapter 4 in the **wall of institutions**.<br/>
+Now that intelligence is no longer scarce, what are AI labs selling? Chapter 5 goes after the answer in primary revenue data. Chapter 6 shows that distillation, the most contested issue of all, is blocked by a **wall of evidence**.<br/>
+Chapter 7 then steps outside the **wall of review**, and Chapter 8 arrives at the day openness became a language that crosses the **wall of nations**.
 
-The walls expand from matter to discourse, from individuals to states.<br/>
-Yet at every layer, the same proposition repeats itself.<br/>
-The frontier opened. But it did not become “open.”<br/>
-In a world where both statements are true at once, what is scarce—and who wins?<br/>
-We will answer, step by step, from primary data and structure.
+The walls spread from matter to discourse, from individuals to states. Yet at every layer, the same scene repeats.
+
+**The frontier opened. But it did not become “open.”**
+
+In a world where both are true at once, what is scarce, and who wins? Let us work it out step by step, from primary data and structure.
 
 ### References
 
@@ -196,53 +187,42 @@ We will answer, step by step, from primary data and structure.
 
 # Chapter 1: Six Months Had Become Three
 
-“Open weights have caught up with the frontier.” In July 2026, that sentence traveled around the world.<br/>
+“Open weights have caught up with the frontier.” In July 2026, that sentence raced around the world.
+
 But if they had caught up, how far behind had they been?
 
-Most people answer: six months.<br/>
-Open-weight models lag the proprietary frontier by about six months—an industry cliché.<br/>
-But who measured those six months?
+Most people will tell you six months. Open-weight models trail the proprietary frontier by about half a year; the industry repeats it like a catchphrase.<br/>
+So who measured those six months?
 
 ## No One Knows Where the Conventional Wisdom Came From
 
-In the research for this book, I could not identify a primary source for the figure “six months.”<br/>
-It circulates widely, appears in articles, and even serves as an assumption in investment decisions,<br/>
-yet it cannot be traced to an independent study using a rigorous methodology.
+I tried to trace the number to its source. It circulates widely, turns up in articles, and even underpins investment decisions. Yet however far I followed it, I never reached an independent study that had measured “six months” with a rigorous method.
 
-There are, however, organizations that **do measure the gap**.<br/>
-And their number is not six months.
+There are, however, organizations that do measure the gap. And their number is not six months.
 
-The independent research organization Epoch AI continuously measures the capability gap between open and closed models using its Epoch Capabilities Index (ECI).<br/>
-Its published figure as of October 30, 2025 was:<br/>
+The independent research organization Epoch AI tracks the capability gap between open and closed models with its Epoch Capabilities Index (ECI). The figure it published on October 30, 2025 was this:
+
 **From January 2023 through October 2025, the average lag was 3.5 months, with a seven-point ECI gap.**
 
-In its May 29, 2026 update, the figure became:<br/>
-**From January 1 through May 28, 2026, the average lag was four months, with an eight-point ECI gap.**<br/>
-Under a stricter criterion, six months.
+In the May 29, 2026 update, it became this:
 
-In other words, the conventional “six months” was the upper bound under the most conservative standard.<br/>
-The center of the empirical estimate is three to four months.<br/>
-**The distance had already narrowed long before Kimi K3 appeared.**
+**From January 1 through May 28, 2026, the average lag was four months, with an eight-point ECI gap.**
+
+Apply a stricter criterion and you get six months. The conventional figure, in other words, was the upper bound, the answer you reach by being as conservative as possible. The measurements themselves center on three to four months.
+
+**The distance had closed long before Kimi K3 appeared.**
 
 ## Measure the Same Phenomenon, Get an Answer Twice as Large
 
-There is another important fact.<br/>
-Depending on the evaluator, the answer differs by more than a factor of two.
+The story does not end there. Change who does the measuring, and the answer doubles.
 
-The UK AI Security Institute (AISI), in its July 2026 Frontier AI Trends Report, summarized the gap as follows:<br/>
-**Four months using Artificial Analysis’s Intelligence Index.<br/>
-Eight months using METR’s time-horizon tasks.**
+In its July 2026 Frontier AI Trends Report, the UK AI Security Institute (AISI) set two answers side by side. By Artificial Analysis’s Intelligence Index, four months. By METR’s time-horizon tasks, eight.
 
-Both are independent organizations. Both take measurement seriously.<br/>
-Yet **the answer doubles depending on how “capability” is defined**.
+Both are independent organizations. Both take measurement seriously. And still, **the answer doubles depending on what you choose to call capability.**
 
-Stanford HAI’s AI Index 2025 offers another perspective.<br/>
-In Chatbot Arena, the gap between open and closed models narrowed<br/>
-from 8.04% in January 2024 to 1.70% in February 2025.<br/>
-That is a score gap, not a time gap.
+Stanford HAI’s AI Index 2025 came at the gap from another angle. In Chatbot Arena, the difference between open and closed models shrank from 8.04% in January 2024 to 1.70% in February 2025. That is a gap in scores, not in time.
 
-Three independent organizations use three different metrics and produce three different numbers.<br/>
-But they agree on the direction: **the gap has narrowed from years to months.**
+Three independent organizations, three metrics, three numbers. On direction alone, they agree. **The gap has shrunk from years to months.**
 
 ```mermaid
 graph LR
@@ -264,67 +244,57 @@ graph LR
 
 ## Kimi K3 Is Only One Model in a Line
 
-The gap did not narrow because K3 was uniquely exceptional.<br/>
-In the first half of 2026, open-weight models claiming frontier-class performance appeared in succession.
+The distance did not close because K3 was special. In the first half of 2026, open-weight models claiming frontier-class performance were lining up one after another.
 
 * **DeepSeek V4 Pro**: 1.6 trillion parameters / 49B active / one-million-token context (April 2026)
-* **Meituan LongCat 2.0**: 1.6 trillion parameters / average 48B active / one-million-token context (June 30, 2026). Officially announced as having completed the entire training-to-inference pipeline on a domestic computing cluster
-* **MiniMax M3**: one-million-token context and native multimodality; self-described as “the first open-weight model with three frontier capabilities”
+* **Meituan LongCat 2.0**: 1.6 trillion parameters / average 48B active / one-million-token context (June 30, 2026). The company officially announced that it had completed the whole pipeline, from training to inference, on a domestic computing cluster
+* **MiniMax M3**: one-million-token context and native multimodality; calls itself “the first open-weight model with three frontier capabilities”
 * **GLM-5.2**: 81.0 on Terminal-Bench 2.1 and 62.1 on SWE-bench Pro
 
-Then Kimi K3 moved to the front of the line with 2.8 trillion parameters.<br/>
-Its architecture is Stable LatentMoE—an extremely sparse design in which only 16 of 896 experts are active.<br/>
-Out of 2.8 trillion total parameters, only 104B are active: roughly 3.7%.<br/>
-The design uses sparsity to combine vast knowledge capacity with efficient inference.
+At the head of that line stood Kimi K3, with 2.8 trillion parameters.
+
+Its architecture, Stable LatentMoE, is sparse in the extreme: of 896 experts, only 16 are active. Out of 2.8 trillion total parameters, just 104B do the work at any moment, roughly 3.7%. Sparsity is how the design holds vast knowledge and still runs inference efficiently.
 
 What about open weights from the United States?<br/>
-OpenAI’s gpt-oss-120b is released under Apache 2.0, a genuinely permissive license,<br/>
-but it has 117B parameters (5.1B active) and an Artificial Analysis Intelligence Index of 24.<br/>
-Meta’s Llama 4 Maverick has 402B parameters, 17B active, a one-million-token context window, and an Index of 14.
+OpenAI’s gpt-oss-120b comes under Apache 2.0, a genuinely permissive license. But it has 117B parameters (5.1B active) and an Artificial Analysis Intelligence Index of 24. Meta’s Llama 4 Maverick has 402B parameters, 17B active, a one-million-token context window, and an Index of 14.
 
-Place those scores against Kimi K3 at 57, Fable 5 at 60, and GPT-5.6 Sol at 59, and the landscape is unmistakable.<br/>
-**The issue is not that “the United States has no open-weight models.”<br/>
-It is that American open weights are no longer the protagonists of frontier-class open weights.**
+Kimi K3 is at 57, Fable 5 at 60, GPT-5.6 Sol at 59. Set them side by side and the landscape is unmistakable.
+
+**It is not that the United States has no open-weight models. It is that American open weights no longer play the lead at the frontier.**
 
 ## The Gap Narrowed—and Then Stabilized
 
-We can compress the facts so far into one proposition.
+Everything so far fits in one sentence.
 
 **The distance between open and closed models narrowed over three years, then stabilized at a scale of several months.**
 
-What is surprising is not that Kimi K3 arrived.<br/>
-What is surprising is that **the industry debated using the figure “six months” without anyone knowing the actual distance**.<br/>
-Conventional wisdom was replaced by measurement. And measurement produced a shorter number.
+That Kimi K3 reached the frontier is no surprise. The real surprise is that **people had been arguing over the figure “six months” while no one knew the actual distance**. Once it was measured, it turned out to be shorter than everyone said.
 
-But we should not stop here.<br/>
-Epoch AI, AISI, and Stanford HAI are all independent evaluators.<br/>
-So who measured the numbers circulating about Kimi K3 itself?
+But this is no place to stop.
 
-The next chapter asks that question.
+Epoch AI, AISI, and Stanford HAI all measured independently. What about the numbers flying around for Kimi K3 itself? Who measured those?<br/>
+The next chapter takes on that question.
 
 ## Addendum (September 25, 2026): The Gap as Described Before Congress
 
 (Added on September 25, 2026)<br/>
-In September 2026, Nathan Lambert of Interconnects briefed members and staff of the U.S. Congress on the state of open models and published his prepared remarks.<br/>
-By Lambert’s estimate, Chinese open-weight models are **about 2–5 months** behind the closed U.S. frontier, while U.S. open-weight models are **about 6–9 months** behind.<br/>
-He also notes that the gap is smallest in tasks with clear user demand, such as agentic coding, and larger in open-ended scientific tasks such as physics or biology.
+In September 2026, Nathan Lambert of Interconnects briefed members and staff of the U.S. Congress on the state of open models. His prepared remarks have been published.
 
-This is consistent with this chapter’s proposition: **the gap stabilized at a level of a few months.**<br/>
-It is, however, a researcher’s estimate, not continuous measurement of the kind Epoch AI performs.<br/>
-And the estimate brings another fact into view.<br/>
-**The open-weight models closest to the frontier are Chinese; U.S. open-weight models sit several months further away.**
+By Lambert’s estimate, Chinese open-weight models trail the closed U.S. frontier by **about 2–5 months**, and U.S. open-weight models by **about 6–9 months**. The gap is smallest where user demand is clear, as in agentic coding. In open-ended scientific tasks such as physics or biology, he says, it is larger.
+
+This is one researcher’s estimate, not continuous measurement of the kind Epoch AI performs. Even so, it lines up with this chapter’s finding that the gap stabilized at a level of a few months.
+
+And it throws light on something else.<br/>
+**The open-weight models closest to the frontier are Chinese. The American ones sit several months further away.**
 
 ## Addendum 2 (October 19, 2026): U.S. Open Weights Have Rejoined the Line
 
 (Added on October 19, 2026)<br/>
-This chapter wrote that "U.S. open-weight models are no longer the protagonists of frontier-grade open weights."<br/>
-The evidence was gpt-oss-120b at Index 24 and Llama 4 Maverick at Index 14—both July 2026 values on v4.1.
+American open weights no longer play the lead at the frontier. When this chapter said so, the evidence was gpt-oss-120b at Index 24 and Llama 4 Maverick at Index 14, both July 2026 values on v4.1.
 
-On October 15, 2026, Meta published the weights of Muse Spark Open on Hugging Face.<br/>
-In its official blog, Meta calls it "the most capable US open-weight model to date."<br/>
-According to the official model card, it has 816B total parameters, 42B active, a one-million-token context window, and is natively multimodal.
+Three months later, on October 15, Meta published the weights of Muse Spark Open on Hugging Face. Its official blog bills the model as "the most capable US open-weight model to date." According to the official model card, it has 816B total parameters, 42B active, a one-million-token context window, and native multimodality.
 
-Placed again on the same ruler—Artificial Analysis Intelligence Index v4.3.2:
+Put them all back on the same ruler, Artificial Analysis Intelligence Index v4.3.2.
 
 | | Developer | Intelligence Index (v4.3.2) |
 |---|---|---|
@@ -335,32 +305,28 @@ Placed again on the same ruler—Artificial Analysis Intelligence Index v4.3.2:
 | gpt-oss-120b (High) | OpenAI (U.S.) | 12 |
 | Llama 4 Maverick | Meta (U.S.) | 9 |
 
-The two U.S. models this chapter used as evidence now score 12 and 9 on the current version.<br/>
-Muse Spark Open scores 39. The gap to the highest Chinese score (GLM-5.3 at 45) is now **six points**.<br/>
-On the same version, the gap between gpt-oss-120b and GLM-5.3 is 33 points.
+The two U.S. models this chapter relied on manage only 12 and 9 on the current version. Then came Muse Spark Open, at 39. Where gpt-oss-120b sits 33 points behind GLM-5.3, the highest Chinese score at 45, Muse Spark Open has closed to within **six points**.
 
-On October 17, 2026, Lambert wrote that "in many ways, the gap between the best American and Chinese models has been reduced roughly by half."<br/>
-That is a researcher's assessment, not a measurement. This addendum treats only the figures in the table above as facts.
+On October 17, Lambert wrote that "in many ways, the gap between the best American and Chinese models has been reduced roughly by half." That is a researcher's assessment, not a measurement. The only facts claimed here are the figures in the table above.
 
-This chapter's proposition—**the gap stabilized at a level of a few months**—does not move with this addendum.<br/>
-What moved is the other fact that Addendum 1 brought into view.<br/>
-**U.S. open weights are still not the protagonists. But they have rejoined the line.**
+The finding that the gap stabilized at a few months still stands. What changed is the other fact, that the American models were far behind.
 
-Matching in performance and reaching people's hands are different matters.<br/>
-The execution requirements of Muse Spark Open are recorded in Addendum 4 to Chapter 3, and its conditions of use in Addendum 4 to Chapter 4.
+**U.S. open weights still do not play the lead. But they have rejoined the line.**
 
-*The figure of 39 for Muse Spark Open also appears in Meta's official model card. This addendum uses the value confirmed on Artificial Analysis's model page (accessed October 19, 2026). The current values for gpt-oss-120b and Llama 4 Maverick were confirmed on the same company's model pages on the same day. The values for GLM-5.3, Kimi K3, and DeepSeek V4.1 Flash are those in Addendum 3 to Chapter 3 (accessed October 18, 2026).
+Even so, matching in performance is not the same as reaching people's hands. What it takes to run Muse Spark Open is in Addendum 4 to Chapter 3, and the conditions for using it are in Addendum 4 to Chapter 4.
+
+*The figure of 39 for Muse Spark Open also appears in Meta's official model card. The value used here was confirmed on Artificial Analysis's model page (accessed October 19, 2026). The current values for gpt-oss-120b and Llama 4 Maverick were confirmed on the same company's model pages on the same day. The values for GLM-5.3, Kimi K3, and DeepSeek V4.1 Flash are those in Addendum 3 to Chapter 3 (accessed October 18, 2026).*
 
 ## Addendum 3 (December 5, 2026): When the Ruler Changed, the Gap Changed
 
 (Added on December 5, 2026)<br/>
-Addendum 2 put the gap between the best U.S. and Chinese open-weight models at 6 points on Artificial Analysis Intelligence Index v4.3.2.<br/>
-On October 27, 2026, Artificial Analysis revised the Intelligence Index to v5 (the details are in Addendum 2 to Chapter 2).<br/>
-In its announcement, the company wrote that the gap between the top closed model and the top open-weight model had **"widened from 3 points to 12."**<br/>
-According to the same announcement, among models whose weights had been released that day, the highest were DeepSeek V4.1 Flash 1017 (max) and GLM-5.3 (max) at 32, 26 points behind the leader, Claude Opus 5.5 (58).<br/>
-Kimi K3.1 Pro, listed as the top open-weight model, had not yet released its weights at that point.
+Addendum 2 put the gap between the best U.S. and Chinese open-weight models at 6 points on Artificial Analysis Intelligence Index v4.3.2.
 
-Here is the line-up again, as displayed on December 5, 2026 (v5.0.2).
+Then, on October 27, 2026, Artificial Analysis revised the Intelligence Index to v5 (the details are in Addendum 2 to Chapter 2). With that, the gap between the top closed model and the top open-weight model **"widened from 3 points to 12,"** as the company put it in its announcement.
+
+What is more, Kimi K3.1 Pro, listed as the top open-weight model, had not yet released its weights. Among models already released, the highest were DeepSeek V4.1 Flash 1017 (max) and GLM-5.3 (max) at 32, a full 26 points behind the leader, Claude Opus 5.5 (58).
+
+As displayed on December 5, 2026 (v5.0.2), the line-up looks like this.
 
 | | Developer | Weights | Intelligence Index (v5.0.2) |
 |---|---|---|---|
@@ -374,20 +340,16 @@ Here is the line-up again, as displayed on December 5, 2026 (v5.0.2).
 | Muse Spark Open (Xhigh) | Meta (U.S.) | Released | 25 |
 | gpt-oss-120b (High) | OpenAI (U.S.) | Released | 4 |
 
-The gap between the top closed model and the top open-weight model is **18 points**.<br/>
-The top U.S. open-weight model is no longer Muse Spark Open but Amazon Ergo, 9 points behind the top Chinese model.<br/>
-The "6 points" in Addendum 2 is a v4.3.2 value and cannot be compared with the "9 points" on v5.0.2.
+The gap between the top closed model and the top open-weight model is **18 points**. The top U.S. open-weight model is no longer Muse Spark Open but Amazon Ergo, 9 points behind the top Chinese model. The "6 points" in Addendum 2, though, is a v4.3.2 value. It cannot be compared with the "9 points" on v5.0.2.
 
-This chapter's proposition—**the gap stabilized at a level of a few months**—is a proposition about a gap measured in months.<br/>
-What v5 shows is a gap in points, not in months. This addendum neither confirms nor refutes the proposition.<br/>
-One fact remains, however. Before any model changed, a change of ruler alone widened the gap between the leaders from 3 points to 12.<br/>
-This chapter wrote, "Measure the same phenomenon, get an answer twice as large." Under v5, the answer was not twice as large but four times.
+So has the finding that the gap stabilized at a few months collapsed?<br/>
+This table cannot say either way. The chapter was talking about a distance measured in months. What v5 shows is a gap in points.
 
-On October 28, 2026, Lambert wrote of v5 that the previous version "was flattering the open weight models too strongly."<br/>
-In the same post, he also wrote that the idea of open models' demise "seems greatly exaggerated."<br/>
-Both are a researcher's assessments, not measurements.
+One fact remains all the same. The models had not changed. A change of ruler alone widened the gap between the leaders from 3 points to 12. "Measure the same phenomenon, get an answer twice as large," this chapter wrote. Under v5, it was not twice but four times.
 
-**Whether the gap narrowed or widened depends on which ruler you choose.**<br/>
+On October 28, 2026, Lambert wrote that the previous version "was flattering the open weight models too strongly." In the same post, he also wrote that the idea of open models' demise "seems greatly exaggerated." Both are a researcher's assessments, not measurements.
+
+**Did the gap narrow or widen? The answer depends on which ruler you choose.**<br/>
 This book adopts neither answer. It adopts only numbers that carry a version and a date.
 
 *The values in this addendum are those displayed on Artificial Analysis's leaderboard and model pages (accessed December 5, 2026). Kimi K3.1 Pro was shown at 46 at the v5 announcement (before its weights were released) and at 47 on the current v5.0.2. The Kimi K3 model page now displays its Intelligence Index as "N/A" on the current version.*
@@ -395,12 +357,9 @@ This book adopts neither answer. It adopts only numbers that carry a version and
 ## Addendum 4 (December 27, 2026): The Gap in Points Widened, While the Models Behind the Leader Closed In
 
 (Added on December 27, 2026)<br/>
-Addendum 3 put the gap at 18 points as of December 5, 2026.<br/>
-In the three weeks since, both the models and the ruler have moved.
+Addendum 3 put the gap at 18 points as of December 5. In just three weeks, both the models and the ruler have moved.
 
-On December 18, Artificial Analysis revised the Intelligence Index to v5.1 (the details are in Addendum 3 to Chapter 2).<br/>
-In its announcement, the top open-weight model, Kimi K3.1 Pro, scored 43, 19 points behind the overall leader.<br/>
-Claude Opus 5.6 has since taken over as the top closed model. Here is the line-up again, as currently displayed (v5.1.1).
+On December 18, Artificial Analysis revised the Intelligence Index to v5.1 (the details are in Addendum 3 to Chapter 2). At the time of the announcement, the top open-weight model, Kimi K3.1 Pro, stood at 43, 19 points behind the overall leader. Claude Opus 5.6 has since taken over as the top closed model. As currently displayed (v5.1.1), the line-up is this.
 
 | | Developer | Weights | Intelligence Index (v5.1.1) |
 |---|---|---|---|
@@ -413,27 +372,23 @@ Claude Opus 5.6 has since taken over as the top closed model. Here is the line-u
 | Tencent Hy4 | Tencent (China) | Released | 32 |
 | Inkling 2 Small | Thinking Machines (U.S.) | Released | 28 |
 
-The gap between the top closed model and the top open-weight model is **22 points**.<br/>
-Because the index version differs from the 18 points in Addendum 3, this cannot be written as "four points wider in three weeks."
+The gap between the top closed model and the top open-weight model is now **22 points**. But the index version is not the one behind the 18 points in Addendum 3, so this cannot be written as "four points wider in three weeks."
 
-What moved was the group behind the leader.<br/>
-Four models whose weights were released in December now line up between 35 and 40, three to eight points behind the open-weight leader.<br/>
-The top model from outside China is no longer Amazon Ergo of the United States but Mistral 5 Flash of France.
+The movement came below the leader. Four models whose weights were released in December now stand between 35 and 40, only three to eight points off the top open-weight model. The leader from outside China has changed too, from Amazon Ergo of the United States to Mistral 5 Flash of France.
 
 ### For Models You Can Keep at Hand, the Distance Was 11 Months
 
-On December 22, 2026, Epoch AI published a different distance.<br/>
-It measured how many months open-weight models under 40 billion parameters, small enough to fit on a laptop with 48GB of memory, trail the frontier.
+On December 22, 2026, Epoch AI published another distance. It took open-weight models under 40 billion parameters, small enough to fit on a laptop with 48GB of memory, and measured how many months they trail the frontier.
 
 | What Epoch AI measured | Lag behind the frontier |
 |---|---|
 | The most capable open-weight models (published May 29, 2026) | 4 months on average |
 | Open-weight models that fit on a laptop (published December 22, 2026) | 11.2 months on average (90% confidence interval: 9.8 to 12.2 months) |
 
-The second distance is also growing. By Epoch AI's calculation, it went from 6.3 months in January 2024 to 16.2 months in December 2026.
+And for the laptop-sized models, the distance keeps growing. By Epoch AI's calculation, a lag of 6.3 months in January 2024 had become 16.2 months by December 2026.
 
-This chapter's proposition was that the gap stabilized at a level of a few months.<br/>
-That proposition holds for the most capable open-weight models. As Chapter 3 shows, those do not run on an individual's own machine.<br/>
+The gap stabilized at a level of a few months. That finding holds for the most capable open-weight models, and as Chapter 3 shows, those do not run on an individual's own machine.
+
 **For models that do run at hand, the distance is not a few months but about a year. And it is growing.**
 
 *The two lags use the same capability index (ECI) but differ in calculation method and period. No meaning should be attached to the seven-month difference between them. Artificial Analysis values are those displayed on the morning of December 28, 2026 (Japan time). Kimi K3.2 Flash (44) and MiniMax M4 (43) are not in the table because their weights have not been released (Addendum 6 to Chapter 4).*
@@ -502,17 +457,18 @@ That proposition holds for the most capable open-weight models. As Chapter 3 sho
 <br/>
 
 ---
+
 # Chapter 2: Who Measured That Number?
 
-There are numbers now circulating worldwide about Kimi K3.<br/>
-Terminal-Bench 2.1. GPQA-Diamond. DeepSWE. An advantage in GPU-kernel optimization.<br/>
+Numbers about Kimi K3 are flying around the world. Terminal-Bench 2.1. GPQA-Diamond. DeepSWE. An advantage in GPU-kernel optimization.
+
 Who measured them?
 
-The answer is simple: **mostly Moonshot itself.**
+The answer is simple. **Mostly, Moonshot itself.**
 
 ## Five Categories Change the Landscape
 
-This book classifies every number and claim into five categories.
+This book sorts every number and claim into five categories.
 
 | Category | Definition | Examples |
 |---|---|---|
@@ -522,16 +478,16 @@ This book classifies every number and claim into five categories.
 | **[Reporting]** | News organizations reporting from primary materials and interviews | Reuters, Tom’s Hardware |
 | **[Discourse]** | Opinions and forecasts without primary data | Blogs, analyst essays |
 
-Once this classification is applied, the Kimi K3 landscape changes.
+Run Kimi K3 through this classification, and the landscape changes completely.
 
-Only four points can be confirmed through **[Independent Primary]** sources:
+Only four points can be confirmed through **[Independent Primary]** sources.
 
 * Artificial Analysis: Intelligence Index **57**, **4th of 189 models**; Fable 5 scored 60 and GPT-5.6 Sol scored 59
 * Vals AI: Vals Index **74.70% (±0.96)**, **2nd of 38 models**
 * Arena.ai (Frontend Code Arena): **1st place**, ahead of Fable 5
 * Artificial Analysis / Vals AI: **weights unreleased / license shown as Proprietary**
 
-Nearly everything else remains **[Interested Party]** reporting:
+Nearly everything else comes from an **[Interested Party]**.
 
 * 2.8 trillion parameters, 104B active, 16 of 896 experts active, Kimi Delta Attention
 * The claim that K3 outperformed Opus 4.8 and GPT-5.6 Sol on GPU-kernel optimization benchmarks
@@ -539,28 +495,24 @@ Nearly everything else remains **[Interested Party]** reporting:
 * The scheduled release of all weights on July 27
 * API pricing of $3/$15, with cached input at $0.30
 
-The most symbolic example is the DeepSWE Leaderboard.<br/>
-K3 is listed in third place with a score of 67.5%.<br/>
-But the same page says: **Verified 0 / Self-reported 9**.<br/>
-All nine listed entries are self-reported; none are verified.<br/>
-**Appearing on a leaderboard and being verified are different things.**
+Nothing captures this better than the DeepSWE Leaderboard. K3 is listed in third place, at 67.5%. But the same page says:
+
+**Verified 0 / Self-reported 9**
+
+All nine entries are self-reported. Verified: zero. Being on a leaderboard is one thing; being verified is another.
 
 ## The Company Itself Says It Did Not Surpass the Frontier
 
-Here, an intriguing reversal occurs.
+Here, an intriguing reversal takes place.
 
-Moonshot’s technical blog claims an advantage on internal benchmarks such as GPU-kernel optimization,<br/>
-but assesses that **K3’s overall performance remains below Claude Fable 5**.<br/>
-In other words, the strongest voices saying “K3 beat Fable 5” are not Moonshot’s.<br/>
-They belong to **the media and the discourse that followed**.
+Moonshot’s technical blog plays up its lead on internal benchmarks such as GPU-kernel optimization. In the same breath, it concedes that K3’s overall performance falls short of Claude Fable 5.
 
-Independent measurements support this distinction.<br/>
-Artificial Analysis and Vals AI position K3 as one of the strongest open-weight models in the world and close to the frontier,<br/>
-but not as a model that has surpassed the frontier overall.<br/>
-Its first-place finish in Frontend Code Arena is real, but it concerns **the specific task of building web interfaces**.
+“K3 beat Fable 5.” The voices saying so most loudly are not Moonshot’s. **They belong to the media, and to the talk that spread from there.**
 
-**A first-place result on one task was read as an overall reversal.**<br/>
-That was the largest misreading of July 2026.
+Independent measurements bear this out. The K3 that emerges from Artificial Analysis and Vals AI is one of the strongest open-weight models in the world, close to the frontier. It is not a model that has overtaken the frontier. Its first place in Frontend Code Arena is real, but that was on one specific task: building web interfaces.
+
+**A win on one task was read as a reversal across the board.**<br/>
+That was the greatest misreading of July 2026.
 
 ```mermaid
 graph TD
@@ -584,78 +536,61 @@ graph TD
 
 ## Do Not Call the Unverifiable “Verified”
 
-There is one more decisive fact.<br/>
-In the research for this book, **I found no report in which an independent third party deployed K3’s complete weights in its own environment<br/>
-and rigorously measured inference cost, effective VRAM consumption, and latency.**
+There is one more decisive fact.
 
-The reason is simple: **the weights had not yet been distributed.**<br/>
-Until their July 27 release, independent verification at the hardware layer was physically impossible.
+An independent third party deploys K3’s complete weights in its own environment, then rigorously measures inference cost, effective VRAM consumption, and latency. In the research for this book, **I did not find a single report like that.**
 
-That means every practical evaluation of K3 currently in circulation depends on either:<br/>
-(1) Moonshot’s own reporting, or (2) measurement through an API operated by Moonshot.
+The reason is simple: the weights had not yet been distributed. Until their release on July 27, independent verification at the hardware layer was physically impossible.
 
-**Measuring through an API is not measuring the model.<br/>
-It is measuring a composite of the model and the operations of the provider serving it.**
+So every practical evaluation of K3 now in circulation rests on one of two things: Moonshot’s own reporting, or measurement through an API that Moonshot operates.
 
-This is not a trivial distinction.<br/>
-Quantization settings, batching, routing, caching—outsiders cannot know what happens behind the API.<br/>
-Only when the weights are in hand does the measurement become a measurement of the model itself.
+**Measuring through an API is not measuring the model. It is measuring the model mixed with the operations of whoever serves it.**
+
+The difference is not trivial. Quantization settings, batching, routing, caching: outsiders have no way of knowing what goes on behind the API. Only with the weights in hand does it become a measurement of the model.
 
 ## Measurement Immaturity Is the Industry’s True Condition
 
-As Chapter 1 showed, different evaluators can measure the same phenomenon and produce answers that differ by a factor of two.<br/>
-As this chapter has shown, leaderboard placement does not imply verification.<br/>
-And the most basic form of verification—obtaining the weights and running them—has not yet been possible for anyone.
+Chapter 1 showed that evaluators measuring the same phenomenon can land on answers a factor of two apart. This chapter has shown that a place on a leaderboard does not mean anything has been verified. And the most basic verification of all, taking the weights and running them, is something no one has yet been able to do.
 
-**This industry still lacks the means to measure accurately what it has built.**
+**This industry still has no means of accurately measuring what it has built.**
 
-Yet the numbers move.<br/>
-Capital moves, strategy moves, and regulatory debate moves.<br/>
-Unverifiable numbers become assumptions without ever being verified.
+The numbers move all the same. Capital moves, strategy moves, the regulatory debate moves. Figures no one can verify harden into assumptions without ever being verified.
 
-That is why every chapter that follows makes the classification explicit.<br/>
-Who measured it? Does that person benefit if the number is large?<br/>
-**Continuing to ask those two questions is the only form of intellectual honesty currently available in this field.**
+That is why every chapter from here on makes the classification explicit. Who measured it? Does that person gain if the number is large?<br/>
+**To keep asking those two questions is the only honesty this field currently allows.**
 
-The next chapter directs that honesty toward the harshest fact of all:<br/>
-even if the weights are released on July 27, can you run them?
+The next chapter turns that honesty on the harshest fact of all. Suppose the weights are released on July 27. Can you run them?
 
 ## Addendum (September 25, 2026): The Ruler Was Rewritten
 
 (Added on September 25, 2026)<br/>
-This chapter stated that Kimi K3’s Intelligence Index score was 57.<br/>
-As of September 2026, the same Artificial Analysis page shows Kimi K3 (max) at **44**.<br/>
+This chapter gave Kimi K3’s Intelligence Index score as 57. Yet as of September 2026, the same Artificial Analysis page shows Kimi K3 (max) at **44**.
+
 Kimi K3 did not get weaker. **The ruler was rewritten.**
 
-Between July and September, Artificial Analysis revised its Intelligence Index four times.<br/>
-On August 6, v4.1.1 replaced the grader models, and Kimi K3’s score moved from 57 to 60.<br/>
-On September 4, v4.2 added work-like evaluations (AA-Briefcase, GDP.pdf) and removed the saturated GPQA Diamond.<br/>
-On September 7, v4.3 upgraded Terminal-Bench from 2.1 to 4.0 and replaced τ³-Banking with AutomationBench-AA.<br/>
-After v4.3.2 on September 19, the score currently displayed is 44.<br/>
-The share of the index weighted on private question sets rose from 20% in v4.1 to 45% in v4.3.
+Between July and September, Artificial Analysis revised its Intelligence Index no fewer than four times. On August 6, v4.1.1 replaced the grader models, and Kimi K3 went from 57 to 60. On September 4, v4.2 brought in work-like evaluations (AA-Briefcase, GDP.pdf) and dropped the saturated GPQA Diamond. On September 7, v4.3 moved Terminal-Bench from 2.1 to 4.0 and swapped τ³-Banking for AutomationBench-AA. After v4.3.2 on September 19, the score on display is 44. Along the way, the share of the index weighted on private question sets climbed from 20% in v4.1 to 45% in v4.3.
 
-The revisions lowered the top scores as well.<br/>
-Fable 5, at 60 in v4.1, stood at 50 in v4.3; GPT-5.6 Sol went from 59 to 47.<br/>
+K3 was not the only one to fall. The top scores all came down together. Fable 5, at 60 in v4.1, stood at 50 in v4.3. GPT-5.6 Sol went from 59 to 47.
+
 **57 and 44 cannot be compared. What can be compared is the gap within the same version.**<br/>
-In v4.1, Kimi K3 trailed Fable 5 by 3 points; in the v4.3 series, by 6.<br/>
-As the weight on private, work-like tasks increased, the gap widened.
+In v4.1, Kimi K3 trailed Fable 5 by 3 points. In the v4.3 series, it trails by 6. As the weight on private, work-like tasks grew, so did the gap.
 
-Moreover, each time it revises the index, Artificial Analysis recalculates previously published values under the new version.<br/>
-The page this book consulted in July now shows 44 at the same URL.<br/>
-**The number displayed is not the number measured on that day; it is the number re-measured with today’s ruler.**<br/>
-All Artificial Analysis values cited in this book—Kimi K3’s 57, gpt-oss-120b’s 24, Llama 4 Maverick’s 14, and the cost-per-task comparison—are v4.1 values as of July 2026. The four-month lag that AISI calculated on this index is likewise based on the version in use at that time.
+On top of that, with each revision Artificial Analysis recalculates even its previously published values. The page this book consulted in July now shows 44, at the very same URL.
 
-This chapter’s proposition holds here as well.<br/>
-**Even an index with the same name from the same organization becomes a different number when its version changes.**<br/>
-When citing a number, one must state not only who measured it, but also when, and under which version.
+**What you see is not the number measured on that day. It is the number re-measured with today’s ruler.**<br/>
+The Artificial Analysis values cited in this book, namely Kimi K3’s 57, gpt-oss-120b’s 24, Llama 4 Maverick’s 14, and the cost-per-task comparison, are all v4.1 values as of July 2026. The four-month lag that AISI calculated on this index also rests on the version in use at that time.
+
+Same organization, same index name, new version: a different number.<br/>
+**So when you cite a number, it is not enough to say who measured it. You must also say when, and under which version.**
 
 ## Addendum 2 (December 5, 2026): The Ruler Was Rewritten Once More
 
 (Added on December 5, 2026)<br/>
-Addendum 1 recorded that Artificial Analysis revised the Intelligence Index four times between July and September, raising the share of private test sets from 20% to 45%.<br/>
-On October 27, 2026, the company announced v5. **The ruler was rewritten once more.**
+Four revisions between July and September. The share of private test sets, up from 20% to 45%. That was Addendum 1.
 
-The revision made the following changes:
+On October 27, 2026, Artificial Analysis announced v5. **The ruler was rewritten once more.**
+
+These were the changes.
 
 * **Added**: FrontierCode 2.0 (Cognition's private real-world coding evaluation) and Terminal-Bench-Science (70 science tasks performed in a terminal)
 * **Replaced**: Humanity's Last Exam with HLE-Diamond; CritPt with CritPt v2, a private 40-question set
@@ -663,8 +598,7 @@ The revision made the following changes:
 * **Weighting**: four areas—knowledge work, coding, science, and general—at 25% each
 * **Private share**: about 60% of the index now uses private test sets or held-out answers
 
-The private share went from 20% in v4.1, to 45% in v4.3, to about 60%.<br/>
-The numbers for the same models moved again.
+From 20% in v4.1 and 45% in v4.3, the private share had reached about 60%. The numbers for the same models moved again.
 
 | | v4.3.2 (accessed October 18–19, 2026) | v5.0.2 (accessed December 5, 2026) |
 |---|---|---|
@@ -672,35 +606,31 @@ The numbers for the same models moved again.
 | Muse Spark Open (Xhigh) | 39 | 25 |
 | Kimi K3 (max) | 44 | **N/A** |
 
-The Kimi K3 model page now says the model is deprecated and recommends its successor, Kimi K3.1 Pro.<br/>
-Its Intelligence Index field reads "N/A."
+Open the Kimi K3 model page and you are told that the model is deprecated, and pointed to its successor, Kimi K3.1 Pro. The Intelligence Index field reads "N/A."
 
-In the Prologue, this book cited Kimi K3's score of 57. That 57 was displayed as 44 in September; today no number is displayed at all.<br/>
+The 57 cited in the Prologue became 44 in September. Now the number itself is gone.<br/>
 **Kimi K3, the starting point of this book, has no number on the current ruler.**
 
-Addendum 1 recorded that the revision from v4.1 to v4.3 widened the gap between Kimi K3 and Fable 5 from 3 points to 6.<br/>
-With the revision to v5, the company's announcement put the gap between the top closed and top open-weight models at 12 points, up from 3 (Addendum 3 to Chapter 1).<br/>
-Within this book's records, both revisions that raised the private share also widened the gap.<br/>
-This book has not established whether the two facts are causally linked, however. The private share was not the only thing the company changed in its revisions.
+When v4.1 gave way to v4.3, the gap between Kimi K3 and Fable 5 widened from 3 points to 6 (Addendum 1). When v5 arrived, the gap between the top closed and top open-weight models widened from 3 points to 12, by the company's own announcement (Addendum 3 to Chapter 1). Within this book's records, the private share rose in two revisions, and both times the gap grew.
 
-This chapter's proposition still holds.<br/>
+Whether one caused the other, this book has not established. The private share was not the only thing the company changed.
+
+What can be said has not changed.<br/>
 **When citing a number, state not only who measured it but when, and on which version.**<br/>
 And when the version changes, some models stop being measured at all.
 
 ## Addendum 3 (December 27, 2026): Three Numbers Vanished from a Three-Week-Old Table
 
 (Added on December 27, 2026)<br/>
-Addendum 2 recorded the numbers on v5.0.2.<br/>
-On December 18, 2026, Artificial Analysis announced v5.1, 52 days after it announced v5.
+The numbers in Addendum 2 were from v5.0.2. On December 18, 2026, just 52 days after announcing v5, Artificial Analysis announced v5.1.
 
-The revision made the following changes:
+These were the changes.
 
 * **Replaced**: the physics evaluation, from CritPt v2 to FrontierPhysics
 * **Upgraded**: AutomationBench-AA to 1.5, and GDP.pdf to v1.1
 * **Weights**: the split among the four categories is unchanged. The evaluations that use private tests still add up to 60%
 
-According to the company, scores fell by about 3 points on average.<br/>
-The models are the same. What changed was the test.
+According to the company, scores fell by about 3 points on average. The models were the same. What changed was the test.
 
 | | v5.0.2 (accessed December 5, 2026) | v5.1.1 (accessed December 28, 2026) |
 |---|---|---|
@@ -713,12 +643,11 @@ The models are the same. What changed was the test.
 | Muse Spark Open | 25 | **N/A** |
 | gpt-oss-120b | 4 | **N/A** |
 
-Addendum 2 wrote that Kimi K3, the starting point of this book, had lost its number.<br/>
-This time, three models from the December 5 tables lost theirs. For one of them, Muse Spark Open, little more than two months have passed since its weights were released.
+In Addendum 2, Kimi K3, the starting point of this book, lost its number. This time, three models from the December 5 tables lost theirs. For one of them, Muse Spark Open, little more than two months have passed since its weights were released.
 
-One practical caution follows.<br/>
-**A company that chose a model by its score may find, weeks later, that the score can no longer be looked up.**<br/>
-To keep a record of why a model was chosen, keep the version and the date along with the score.
+Anyone choosing models for real work can take a lesson from this.<br/>
+**A company that picked a model by its score may find, weeks later, that the score can no longer be looked up.**<br/>
+To keep a record of why you chose it, the score is not enough. Keep the version and the date as well.
 
 ### References
 
@@ -776,48 +705,35 @@ To keep a record of why a model was chosen, keep the version and the date along 
 
 # Chapter 3: The Open Door That Weighs 1.7 Terabytes
 
-The term “open weight” contains a promise:<br/>
-that anyone can download the model and run it in their own environment.<br/>
+The term “open weight” carries a promise. Anyone can download the model and run it in their own environment.
+
 That promise collapses in front of 2.8 trillion parameters.
 
 ## The Number 64
 
-Moonshot’s official blog states that inference efficiency benefits from a large high-bandwidth communication domain,<br/>
-and therefore **recommends deployment on a supernode composed of at least 64 accelerators**.
+Moonshot’s official blog recommends deploying the model on **a supernode of at least 64 accelerators**, because inference efficiency benefits from a large high-bandwidth communication domain.
 
-This is not a luxurious recommendation for users chasing maximum performance.<br/>
-It is **close to a practical minimum**.<br/>
-Moreover, Moonshot implemented quantization—MXFP4 weights and MXFP8 activations—from the SFT stage onward.<br/>
-In other words, **even after compression, the model still calls for 64 accelerators**.
+This is no luxury recommendation for people chasing peak performance. It is close to the practical minimum.<br/>
+Moonshot had built in quantization, MXFP4 weights and MXFP8 activations, from the SFT stage onward. **Already compressed, the model still calls for 64.**
 
-We can estimate the physical size of the weights arithmetically from the total parameter count.<br/>
-Approximately **5.6 TB** in BF16. **2.8 TB** even in INT8. About **1.4 TB** pushed to INT4.<br/>
-These are estimates derived from Moonshot’s reported total parameter count;<br/>
-the required configuration varies depending on how all MoE experts are stored and what quantization the official implementation supports.<br/>
-But one fact does not change.<br/>
-**This is not the kind of model that runs on a single consumer GPU.**
+Work out the size of the weights from the total parameter count. In BF16, about 5.6 TB. In INT8, still about 2.8 TB. Pushed all the way to INT4, about 1.4 TB.<br/>
+These are, of course, estimates based on the total Moonshot reported. The configuration you need depends on how the MoE experts are stored and which quantization the official implementation supports. One thing does not change.
 
-Then, on July 27, 2026, the weights were in fact released.<br/>
-The distribution format was MXFP4—the very quantization Moonshot had baked in from the training stage.<br/>
-The reported file size was **1.56 TB**.
+**This is not something that runs on a single consumer GPU.**
 
-MXFP4 costs roughly 4.25 bits per parameter once block scales are included,<br/>
-which puts 2.8 trillion parameters at about 1.49 TB. Allowing for embeddings and the vision encoder<br/>
-retained at higher precision, the measured 1.56 TB is arithmetically consistent.<br/>
-**It landed just above the ~1.4 TB this chapter had estimated for INT4.**
+Then, on July 27, 2026, the weights really were released. The format was MXFP4, the same quantization Moonshot had built in from the training stage. The reported file size was **1.56 TB**.
+
+MXFP4 takes roughly 4.25 bits per parameter, block scales included. For 2.8 trillion parameters, that comes to about 1.49 TB. Allow for the embeddings and the vision encoder staying at higher precision, and 1.56 TB is just what the arithmetic predicts. It landed right above the 1.4 TB or so this chapter had estimated for INT4.
 
 ## Sparsity Does Not Reduce the Storage Requirement
 
-One misconception must be resolved here.<br/>
-K3 activates only 16 of its 896 experts.<br/>
-Its active parameter count is 104B—roughly 3.7% of the total.<br/>
-It is natural to think: “Doesn’t that make it lightweight?”
+There is one misconception to clear up here.
 
-But sparsity reduces **computation**, not the **memory footprint**.<br/>
-Because the experts invoked depend on the input, **all 896 must remain available locally**.<br/>
-The computation is efficient. The storage requirement remains 1.4–5.6 TB.
+K3 puts only 16 of its 896 experts to work. Its active parameters come to 104B, a mere 3.7% or so of the total. Doesn’t that make it light? It is a natural thing to think.
 
-Sparsity makes inference cheaper. It does not make entry cheaper.
+But what sparsity cuts is **computation**, not the **memory footprint**. Which experts get called depends on the input, so all 896 have to be kept at hand. The computation is fast. The space it takes up is still 1.4–5.6 TB.
+
+**Sparsity makes inference cheaper. It does not make entry cheaper.**
 
 ```mermaid
 graph TD
@@ -839,30 +755,24 @@ graph TD
 
 ## A Proposition I Wrote Breaks Here
 
-On March 1, 2026, I published a book titled *The Edge of Intelligence*.<br/>
-Its central proposition was: **the marginal cost of on-device AI is zero.**<br/>
-A $20 monthly subscription becomes an optional luxury when equivalent AI runs free on your own device.<br/>
-Consumers therefore move irreversibly toward on-device AI.
+On March 1, 2026, I published a book called *The Edge of Intelligence*. At its core was this proposition:
 
-That proposition is **true for small models such as Nanbeige 4.1 3B**.<br/>
-For Kimi K3, it is **false**.
+**The marginal cost of on-device AI is zero.**
 
-Marginal cost falls to zero only when you can place the weights in your own environment.<br/>
-If you cannot, Moonshot sets the marginal cost.<br/>
-$3 per million input tokens and $15 per million output tokens—pricing in the GPT-5.6 Terra range, and **not cheap**.
+Next to AI that runs free on your own device, a $20 monthly subscription turns into a luxury you can do without. So consumers move to on-device AI and never go back. That is what I wrote.
 
-**Open weights are not monolithic.**<br/>
-They are stratified by executability: the higher the layer, the greater the capability and the fewer the actors able to reach it.<br/>
-In July 2026, it was the **highest layer** that reached the frontier.<br/>
-The layer being democratized and the layer reaching the frontier are not the same layer.
+For small models such as Nanbeige 4.1 3B, the proposition is true. For Kimi K3, it is false.
 
-I will break my own proposition myself.<br/>
-That, I believe, is the minimum discipline required when writing from primary information.
+Marginal cost drops to zero only when you can put the weights in your own environment. If you can’t, Moonshot decides what it is. $3 per million input tokens, $15 per million output tokens: that is GPT-5.6 Terra territory, and it is not cheap.
+
+**Open weights are not one single thing.**<br/>
+They split into layers according to who can run them. The higher the layer, the greater the capability and the fewer who can reach it. What drew level with the frontier in July 2026 was the **highest layer**. The layer being democratized and the layer reaching the frontier are not the same.
+
+If I wrote the proposition, I should be the one to break it. That, I believe, is the least one owes when writing from primary information.
 
 ## Where Is the “Cheap” Part?
 
-Looking across the full pricing landscape reveals another fact.<br/>
-Artificial Analysis’s cost-per-task comparison for July 2026 was as follows.
+Step back and look at prices as a whole, and another fact appears. Here is Artificial Analysis’s cost-per-task comparison for July 2026.
 
 | Model | Cost per task | Classification |
 |---|---:|---|
@@ -875,188 +785,148 @@ Artificial Analysis’s cost-per-task comparison for July 2026 was as follows.
 
 *The classification "open weights (planned)" reflects the state as of July 18, 2026. K3's weights were released on July 27.*
 
-K3 costs roughly one-third as much as Fable 5, but **23 times** as much as DeepSeek V4 Pro.<br/>
-“Open weight” does not mean “cheap.”<br/>
-**A frontier-class premium has emerged within open weights themselves.**
+K3 costs roughly a third of what Fable 5 does. Against DeepSeek V4 Pro, though, it costs **23 times** as much.
 
-This is the economic face of Privileged Open.<br/>
-A company promises to release the weights while selling practical access to their capability through a paid API.<br/>
-DeepSeek sells at $0.04; K3 sells at $0.94.<br/>
-Both call themselves “open weight.” **The same term conceals a 23-fold price difference.**
+“Open weight” does not mean “cheap.” **A frontier-class premium has emerged within open weights themselves.**
+
+This is the economic face of Privileged Open. A company declares it will release the weights, and sells practical access to what they can do through a paid API. DeepSeek sells at $0.04. K3 sells at $0.94. Both go by the name “open weight.” One term is hiding a 23-fold difference in price.
 
 ## Even When the Weights Are Released, They Are Not Immediately Usable
 
-The physical wall does not vanish the moment weights are published.<br/>
-**It persists afterward, in the form of time.**
+The physical wall does not vanish the moment the weights come out. **It turns into time, and lives on after release.**
 
-Until now, Chinese open-weight releases followed a pattern.<br/>
-When the RL run finished, weights appeared within hours—within a week at the latest.<br/>
-And the ecosystem knew immediately how to run them.<br/>
-Patches for inference engines were sometimes prepared days before release.
+Until now, Chinese open-weight models followed a pattern. Once the RL run finished, the weights appeared within hours, a week at the latest. The ecosystem knew right away how to run them. Sometimes the patches for inference engines were ready days before the release.
 
-With Kimi K3, that pattern is unlikely to hold.
+With Kimi K3, that pattern probably won’t hold.
 
-On Interconnects, Florian Brand puts it plainly.<br/>
-**Loading the weights alone requires a full node of B300s.**<br/>
-Getting the model into a fine-tunable state will take substantial engineering and time.
+On Interconnects, Florian Brand put it plainly. Just loading the weights takes a full node of B300s. Getting the model to a state where it can be fine-tuned will demand serious engineering, and time.
 
-Nathan Lambert reframes this as a question of the time gap.<br/>
-Closed labs complete this optimization behind the scenes before announcing a model.<br/>
-In doing so, they **manipulate the very interval that gets observed as a performance gap.**<br/>
-Open-weight advocates have long argued that the gap should be measured only from the moment a closed model becomes available.
+Nathan Lambert recasts this as a question of the time gap. Closed labs get this optimization done behind the scenes before they announce anything. In doing so, **they manipulate the very interval that gets observed as a performance gap.** Open-weight advocates have long argued that the gap can only be measured from the moment a closed model becomes available.
 
-Now the same dynamic has appeared on the open side.<br/>
-**Between the release of weights and their becoming usable, an interval on the order of a month can open up.**<br/>
-Kimi's inference API is already overwhelmed—demand has outrun supply, and it is failing.<br/>
-The model has been published, and it is not diffusing.
+Now the same dynamic has appeared on the open side. Between the release of the weights and the day they become usable, something like a month can open up. Kimi's inference API already cannot keep up with demand, and it is failing. The model has been published, and it is not spreading.
 
-Here lies the practical consequence of this book's proposition.<br/>
-**The date of publication and the date of arrival are different dates.**<br/>
-And what determines the interval between them is neither license nor politics, but **whether you own the hardware to run it.**
+In practical terms, it comes down to this.
 
-For an organization that can buy 64 accelerators, that interval is short.<br/>
-For one that cannot, it is, in practice, infinite.
+**The date of publication and the date of arrival are different dates.**
+
+What sets the interval between them is neither license nor politics. It is whether you own the hardware to run the model. For an organization that can buy 64 accelerators, the interval is short. For one that cannot, it is, in effect, infinite.
 
 ## The Open Door—and Its Weight
 
-On July 27, the weights may be released.<br/>
-The door will open. Everyone will be told they may enter.
+On July 27, the weights may be released. The door will open. Everyone will be told to come in.
 
-But beyond the door lies 1.4–5.6 terabytes of mass,<br/>
-64 accelerators, and the capital required to purchase them.<br/>
+But what waits on the other side is 1.4–5.6 terabytes of mass, 64 accelerators, and the capital it takes to buy them.<br/>
 **Release does not mean the distribution of capability.**
 
-The wall of physics is neither malice nor conspiracy.<br/>
-It simply exists. No one bars the way, yet almost no one can pass.<br/>
-This is the first face of Privileged Open.
+The wall of physics is not malice, and it is not a conspiracy. It is simply there. No one bars the way, and yet no one gets through. This is the first face of Privileged Open.
 
-The next chapter examines the second:<br/>
-even if the door opens, **no one yet knows the conditions under which they are allowed to enter**.
+The next chapter looks at the second. Suppose the door does open. **No one yet knows on what terms they are allowed to enter.**
 
 ## Addendum (July 28, 2026): The Door Opened
 
-This chapter was written on July 18, 2026.<br/>
-On July 27, Moonshot released the weights as promised.<br/>
-What follows records which of this chapter's predictions held, and which did not.
+This chapter was written on July 18, 2026. On July 27, Moonshot released the weights, as promised.
+
+Which of the chapter's predictions held, and which did not? Here is the record.
 
 ### What held, 1: The size
 
-The distribution format was MXFP4. The reported file size was **1.56 TB**.<br/>
-Of the three arithmetic estimates this chapter offered—approximately 5.6 TB in BF16, 2.8 TB in INT8, and 1.4 TB in INT4—<br/>
-**the measured value landed just above the INT4 figure.**<br/>
-The fact that quantization had been built in from the training stage shows up directly in the distribution size.
+The distribution format was MXFP4. The reported file size was **1.56 TB**.
+
+The chapter had offered three estimates: about 5.6 TB in BF16, 2.8 TB in INT8, and 1.4 TB in INT4. The real figure landed right above the one for INT4. The quantization woven in from the training stage showed up directly in the size of the distribution.
 
 ### What held, 2: The number 64
 
-Moonshot's recommended configuration did not change after the weights were released.<br/>
-A supernode of 64 or more high-bandwidth interconnected accelerators.<br/>
-**The weights were distributed, and the requirement to run them did not fall by a single bit.**
+Moonshot's recommended configuration did not change after the release. It is still a supernode of 64 or more accelerators with high-bandwidth interconnects.
+
+**The weights were handed out, and the requirement to run them did not drop by a single bit.**
 
 ### What held, 3: Release date and arrival date are different dates
 
-The download count displayed on the official Hugging Face model page is **2,850**.<br/>
-That is the figure for the largest open-weight model in the world, immediately after release.<br/>
-**The door opened. Fewer than three thousand passes have been recorded.**
+The download count on the official Hugging Face model page read **2,850**. That is the figure for the world's largest open-weight model, right after its release.
+
+**The door opened. It has been passed through fewer than three thousand times.**
 
 ### What was not predicted
 
-After the release, discrepancies appeared across the reporting.<br/>
-One technical outlet reported the download size as "approximately 594 GB" and the minimum configuration as "8× H100 80GB."<br/>
-But 594 GB corresponds to roughly 1.7 bits per parameter, which is impossible under MXFP4.<br/>
-And eight H100s total 640 GB of memory—**1.56 TB of weights will not fit at all.**
+After the release, news reports began to contradict one another.
 
-This is not anyone's negligence.<br/>
-**Those who lack the hardware to run a model also lack the means to judge whether it runs.**<br/>
-This chapter argued that release date and arrival date are different dates.<br/>
-What the release revealed was a fact one step earlier than that.<br/>
-**Those who cannot arrive misreport the very possibility of arrival.**
+One technical outlet gave the download size as "approximately 594 GB" and the minimum configuration as "8× H100 80GB." But 594 GB works out to roughly 1.7 bits per parameter, which cannot be MXFP4. And eight H100s add up to 640 GB of memory. **1.56 TB of weights will not fit in the first place.**
+
+No one was being negligent. Those without the hardware to run a model also lack any means of judging whether it will run.
+
+Release date and arrival date are different dates, this chapter wrote. What came to light after the release was a fact one step before that.<br/>
+**Those who cannot arrive will misreport even whether arrival is possible.**
 
 *The download count is the value displayed on the official Hugging Face page (Downloads last month), retrieved the day after the weights were released. The aggregation window should be interpreted with care.*
 
 
 ## Addendum 2 (August 17, 2026): The Height of the Wall Is Not Proportional to Scale
 
-This chapter argued the physical barrier on the premise of a single figure: 2.8 trillion parameters.<br/>
-On August 14, 2026, data emerged that counts against that premise.
+This chapter discussed the physical wall on the premise of one scale: 2.8 trillion parameters. On August 14, 2026, data arrived that shook that premise.
 
 ### Equivalent Performance at One-Quarter the Scale
 
-Z.ai announced GLM-5.3.<br/>
-Its official developer documentation positions the model this way:<br/>
-**its programming and agent capabilities are on par with Claude Fable 5.**
+Z.ai announced GLM-5.3. Its official developer documentation positions the model's programming and agent capabilities as on par with Claude Fable 5.
 
-The base model is identical to GLM-5.2. Z.ai states explicitly that every improvement comes from post-training.<br/>
-GLM-5.2 is roughly 744B—**about one-quarter of Kimi K3's 2.8 trillion parameters.**
+The base model is the same as GLM-5.2's. Every improvement, Z.ai states explicitly, came from post-training. And GLM-5.2 is roughly 744B, **about a quarter of Kimi K3's 2.8 trillion parameters.**
 
-This chapter described the number 64 as close to a minimum requirement.<br/>
-That judgment stands. Moonshot's recommended configuration has not moved since the weights were published.<br/>
-But the premise this chapter left implicit—**that frontier-grade performance requires frontier-grade mass**—<br/>
-now requires a qualification.
+This chapter called the number 64 close to a practical minimum. That judgment stands. Moonshot's recommended configuration has not moved since the weights came out.
+
+But without saying so, the chapter had rested on another premise: that frontier-grade performance takes frontier-grade mass. That one now needs a qualification.
 
 ### Where Did the Physical Barrier Go?
 
-That said, GLM-5.3's runtime requirements cannot currently be verified.<br/>
-**The weights have not been published.**
+What it takes to run GLM-5.3, however, cannot be verified for now. **The weights have not been published.**
 
-As of August 17, 2026, Z.ai's official developer documentation lists the API as "coming soon,"<br/>
-and the path to Hugging Face still reads "Coming Soon."<br/>
-Neither checkpoint sizes by quantization format nor a minimum GPU configuration exists officially.
+As of August 17, 2026, Z.ai's official developer documentation lists the API as "coming soon," and the path to Hugging Face still reads "Coming Soon." There are no official checkpoint sizes by quantization format, and no minimum GPU configuration.
 
-What can be said about GLM-5.3 today is therefore limited to two things:<br/>
-**the scale is smaller, and the performance is self-reported as high.**<br/>
-Whether the physical barrier has come down, **no one can yet measure.**
+Only two things can be said about GLM-5.3 today: it is smaller, and its performance is self-reported as high. Whether the physical barrier has come down, no one can yet measure.
 
-This chapter carries forward a discipline from Chapter 2.<br/>
-A self-reported benchmark is not an independent measurement.<br/>
-Every GLM-5.3 score was produced on Z.ai's own harness.
+It is worth recalling the discipline carried over from Chapter 2. A self-reported benchmark is not an independent measurement. Every GLM-5.3 score was produced on Z.ai's own harness.
 
 ### Modality: The Variable That Went Unnoticed
 
-The official documentation records GLM-5.3's input and output modalities as **Text / Text**.<br/>
-Kimi K3, by contrast, is listed on its official model card as **Text, Image**—natively multimodal.
+There is another difference that is easy to miss. The official documentation gives GLM-5.3's input and output modalities as **Text / Text**. Kimi K3's official model card says **Text, Image**. It is natively multimodal.
 
-Under the same phrase "frontier-grade," the kinds of information the models can handle differ.<br/>
-A comparison of scale does not capture that difference.<br/>
-**What drew level at one-quarter the size did so along a single axis: text.**
+Both go under the phrase "frontier-grade," yet they do not handle the same kinds of information. A comparison of scale alone will not show you that.
+
+**What drew level at a quarter of the size did so on a single axis: text.**
 
 *Z.ai has not published a parameter count specific to GLM-5.3. The only official statement is that it uses the same base model as GLM-5.2. Figures such as 743B, 744B, roughly 750B, and 753B are in circulation, but each derives from a different source within the GLM-5 family. The figure of roughly 744B used in this addendum is the published value for GLM-5.2.*
 
 ## Addendum 3 (October 18, 2026): The Height of the Wall Can Now Be Measured
 
 (Added on October 18, 2026)<br/>
-Addendum 2 wrote that only two things could be said about GLM-5.3: that it is smaller, and that its performance is self-reported as high.<br/>
-Both have since become measurable.
+Only two things could be said about GLM-5.3, Addendum 2 wrote: that it is smaller, and that its performance is self-reported as high.
+
+Both can now be measured.
 
 ### The Weights Came Out in Two Weeks
 
-On August 27–28, 2026, Z.ai published the GLM-5.3 weights on Hugging Face.<br/>
-The official model card lists a total of **753B** parameters. The figure of roughly 744B used in Addendum 2 was the published value for GLM-5.2; a figure specific to GLM-5.3 was confirmed here for the first time.<br/>
-The distribution consists of 141 safetensors shards, and the repository totals **756 GB**. The tensor types are a mix of BF16, F8_E4M3, and F32.
+On August 27–28, 2026, Z.ai published the GLM-5.3 weights on Hugging Face.
 
-Kimi K3: 2.8 trillion parameters, 1.56 TB in MXFP4.<br/>
-GLM-5.3: 753B parameters, 756 GB in mixed FP8.<br/>
-**One-quarter the scale, and roughly half the storage.**
+The official model card puts the total at **753B** parameters. The 744B or so used in Addendum 2 was the published value for GLM-5.2, so this was the first time a figure specific to GLM-5.3 was confirmed. The distribution comes in 141 safetensors shards, and the repository totals **756 GB**. The tensor types are a mix of BF16, F8_E4M3, and F32.
 
-The official model card gives no minimum GPU configuration.<br/>
-There is no official recommended configuration for GLM-5.3 equivalent to the "number 64" this chapter discussed.
+Kimi K3: 2.8 trillion parameters, 1.56 TB in MXFP4. GLM-5.3: 753B parameters, 756 GB in mixed FP8.<br/>
+**A quarter of the scale, and roughly half the storage you have to hold.**
+
+The official model card, though, says nothing about a minimum GPU configuration. GLM-5.3 has no official recommendation to set beside Kimi K3's 64.
 
 ### On the Same Ruler, One Point Apart
 
-The "self-reported" qualification that Chapter 2 placed is resolved here as well.<br/>
-Artificial Analysis's Intelligence Index (v4.3.2) shows GLM-5.3 (max) at **45** and Kimi K3 (max) at **44**.<br/>
-Under independent measurement, a model one-quarter the size has drawn level with the largest open-weight model, **one point apart.**
+The "self-reported" label, held in place by the discipline of Chapter 2, can now come off as well.
 
-The modality gap that Addendum 2 pointed out, however, remains.<br/>
-Artificial Analysis's figure is a text metric, and GLM-5.3's input is still text only.
+Artificial Analysis's Intelligence Index (v4.3.2) shows GLM-5.3 (max) at **45** and Kimi K3 (max) at **44**. Under independent measurement, a model a quarter of the size has drawn level with the largest open-weight model, **one point apart.**
+
+The modality gap noted in Addendum 2 remains, however. Artificial Analysis's figure is a text metric, and GLM-5.3 still takes only text as input.
 
 ### A Third Data Point: DeepSeek V4.1 Flash
 
-On September 10, 2026, DeepSeek published "DeepSeek-V4.1-Flash" on Hugging Face.<br/>
-According to the official model card, it is a multimodal Mixture-of-Experts model with a 552B backbone, activating 8B parameters per token during prefill and 16B during decode, with a one-million-token context. The license is MIT.<br/>
-On October 17, its successor, "DeepSeek-V4.1-Flash-1017," was published under the same MIT license.
+On September 10, 2026, DeepSeek published "DeepSeek-V4.1-Flash" on Hugging Face.
 
-On the same ruler, V4.1 Flash (max) scores **39**. It does not reach GLM-5.3's 45 or Kimi K3's 44.<br/>
-But placing the three side by side shows one trend.
+According to the official model card, it is a multimodal Mixture-of-Experts model with a 552B backbone. It activates 8B parameters per token during prefill and 16B during decode, has a one-million-token context, and comes under the MIT license. On October 17, its successor, "DeepSeek-V4.1-Flash-1017," followed under the same license.
+
+On the same ruler, V4.1 Flash (max) scores **39**, short of both GLM-5.3's 45 and Kimi K3's 44. But set the three side by side and a trend appears.
 
 | | Total parameters | Distribution size | Intelligence Index (v4.3.2) | License |
 |---|---|---|---|---|
@@ -1064,9 +934,9 @@ But placing the three side by side shows one trend.
 | GLM-5.3 | 753B | 756 GB (mixed FP8) | 45 | GLM-5.3 License |
 | DeepSeek V4.1 Flash | 552B | Unconfirmed | 39 | MIT |
 
-The implicit premise of this chapter—that frontier-grade performance requires frontier-grade mass—was qualified in Addendum 2.<br/>
-In Addendum 3, that qualification is backed by independent measurement.<br/>
-**The physical wall is not proportional to scale. But it has not disappeared.**<br/>
+Frontier-grade performance takes frontier-grade mass. Addendum 2 put a qualification on that premise, and independent measurement has now shown the qualification was right.
+
+**The physical wall is not proportional to scale. But it has not disappeared, either.**<br/>
 Neither 753B nor 552B is a number that runs locally.
 
 *Regarding the total parameter count of DeepSeek-V4.1-Flash, the body of the official model card states "552B backbone parameters," while the card's metadata displays "763B params." The body separately lists "Engram conditional memory (196B parameters)." No official explanation of the difference was found. This addendum adopts the 552B figure from the body, which Artificial Analysis also displays. The distribution size is marked "Unconfirmed" in the table because an official total could not be confirmed at the time of writing.*
@@ -1076,17 +946,16 @@ Neither 753B nor 552B is a number that runs locally.
 ## Addendum 4 (October 19, 2026): The Party Itself Wrote That It Runs on a Desktop
 
 (Added on October 19, 2026)<br/>
-Addendum 3 wrote of GLM-5.3 and DeepSeek V4.1 Flash: "Neither 753B nor 552B is a number that runs locally."<br/>
-On October 15, 2026, Meta wrote that an 816B model runs on a desktop.
+"Neither 753B nor 552B is a number that runs locally." So wrote Addendum 3 of GLM-5.3 and DeepSeek V4.1 Flash.
+
+Yet on October 15, 2026, Meta wrote of an 816B model that it runs on a desktop.
 
 ### A Fourth Data Point: Muse Spark Open
 
-The weights of Muse Spark Open are distributed on Hugging Face as 65 safetensors shards.<br/>
-The tensor types are BF16 and F32, and the safetensors total **about 1.64 TB** (1,644,333,393,864 bytes).<br/>
-Another door, close in weight to the "1.7 terabytes" in this chapter's title, has opened.
+The weights of Muse Spark Open are distributed on Hugging Face as 65 safetensors shards. The tensor types are BF16 and F32, and the total is **about 1.64 TB** (1,644,333,393,864 bytes). Another door has opened, close in weight to the "1.7 terabytes" in this chapter's title.
 
-Its total parameter count is about 30% of Kimi K3's. Yet its distribution size exceeds the 1.56 TB of Kimi K3, which was distributed in MXFP4.<br/>
-**Scale and file weight can invert, depending on the precision of distribution.**
+It has only about 30% of Kimi K3's total parameters. Even so, the distribution is larger than the 1.56 TB of Kimi K3, which shipped in MXFP4.<br/>
+**Depending on the precision of the distribution, scale and file weight can trade places.**
 
 | | Total parameters | Distribution size | Intelligence Index (v4.3.2) | License |
 |---|---|---|---|---|
@@ -1097,48 +966,39 @@ Its total parameter count is about 30% of Kimi K3's. Yet its distribution size e
 
 ### Execution Requirements Stated by the Party Itself
 
-The official model card states the memory required as "at least 700GB of VRAM for NVFP4 and 2TB for BF16."<br/>
-This is an explicit execution requirement from the party itself, the counterpart of the "number 64" this chapter discussed.
+The official model card states the memory required as "at least 700GB of VRAM for NVFP4 and 2TB for BF16." Here the party itself has spelled out the counterpart of Kimi K3's 64.
 
-Meta's official blog goes further.<br/>
-It says the model **runs on a desktop** using two Apple M5 Ultra Mac Studios and MLX—the first model in its class to do so.<br/>
-It explains that up to 512 GB of unified memory per Mac Studio, joined across two machines, can be treated as one terabyte in total.
+Meta's official blog goes further. With two Apple M5 Ultra Mac Studios and MLX, it says, the model **runs on a desktop**, the first in its class to do so. Each Mac Studio has up to 512 GB of unified memory; join two, it explains, and they can be treated as one terabyte.
 
-Here, one calculation does not add up.<br/>
-The distributed BF16 weights (about 1.64 TB) do not fit within the two machines' combined one terabyte.<br/>
-What fits is the roughly 700 GB class for NVFP4 indicated by the model card.<br/>
-Yet the weights distributed in this repository are BF16 and F32 only, and **the blog does not state at what precision the model is loaded onto the two machines.**
+But the sums don't work out. The distributed BF16 weights come to about 1.64 TB, which does not fit in the one terabyte the two machines share. What would fit is the 700 GB class the model card gives for NVFP4. Yet the only weights distributed in this repository are BF16 and F32. **At what precision the model is loaded onto the two machines, the blog does not say.**
 
-This addendum has not confirmed that the model runs on a desktop. It is recorded as a statement by the party itself.<br/>
-Against Addendum 3's "not a number that runs locally," the party itself has now issued a statement to the contrary.<br/>
+This book has not confirmed that the model runs on a desktop. It records the claim as a statement by the party itself. Addendum 3 said these were not numbers that run locally; the party has now written the opposite. That is where things stand.
+
 **It has been written that the wall came down. But the conditions for getting over it have not yet been written.**
 
-*Regarding the total parameter count of Muse Spark Open, the body of the official model card and Meta's official blog give 816B, while the Hugging Face metadata displays 822,036,529,664 (822B) (BF16 821,906,490,368; F32 130,039,296). No official explanation for the difference could be found. This addendum uses the body figure of 816B. The distribution size is the sum of the sizes of each safetensors file returned by the Hugging Face API (retrieved October 19, 2026).
+*Regarding the total parameter count of Muse Spark Open, the body of the official model card and Meta's official blog give 816B, while the Hugging Face metadata displays 822,036,529,664 (822B) (BF16 821,906,490,368; F32 130,039,296). No official explanation for the difference could be found. This addendum uses the body figure of 816B. The distribution size is the sum of the sizes of each safetensors file returned by the Hugging Face API (retrieved October 19, 2026).*
 
 ## Addendum 5 (December 5, 2026): The Weight of the Top Door Did Not Change
 
 (Added on December 5, 2026)<br/>
-Addendum 4 added Muse Spark Open as a fourth data point.<br/>
-Since then, a fifth and a sixth data point have published their weights.
+Addendum 4 added Muse Spark Open as a fourth data point. Since then, a fifth and a sixth have published their weights.
 
 ### A Fifth Data Point: Kimi K3.1 Pro
 
-On October 23, 2026, Moonshot AI launched Kimi K3.1 Pro in its own services and API.<br/>
-The weights were published on Hugging Face on November 4, as Moonshot had announced. Access is ungated; no application is required.<br/>
+On October 23, 2026, Moonshot AI launched Kimi K3.1 Pro in its own services and API. The weights followed on Hugging Face on November 4, as announced. Access is ungated, with no application required.
+
 According to the official model card, it is post-trained from Kimi K3, with 2.8 trillion total parameters, 104B active, and a context window of about 1.05 million tokens.
 
-By the values returned by the Hugging Face API, the safetensors are split into 96 files totaling 1,561,293,160,568 bytes—**about 1.56TB**.<br/>
-That is the same size as the 1.56TB of Kimi K3 recorded in Addendum 1.<br/>
+By the values the Hugging Face API returns, the safetensors are split into 96 files totaling 1,561,293,160,568 bytes, **about 1.56TB**. That is the same as the 1.56TB of Kimi K3 recorded in Addendum 1.<br/>
 **The weight of the top door did not change.**
 
-The weights came out 12 days after launch. For Kimi K3, it was 10 days.<br/>
-Addendum 1's "release date and arrival date are different dates" repeated itself with the successor model.
+From launch to the release of the weights took 12 days. For Kimi K3, it had been 10. "Release date and arrival date are different dates," said Addendum 1, and the successor model proved it again.
 
 ### A Sixth Data Point: Amazon Ergo
 
-On December 1, 2026, Amazon released Amazon Ergo.<br/>
-According to the official model card, it was developed by Amazon Frontier Model Research (FMR), with 1.1 trillion total parameters, 55B active, and a context window of 1 million tokens.<br/>
-It is distributed in three formats—MXFP4, MXFP8, and BF16. By the Hugging Face API's values, the MXFP4 repository is split into 65 files totaling 626,061,868,552 bytes—**about 626GB**.
+On December 1, 2026, Amazon released Amazon Ergo.
+
+According to the official model card, it was developed by Amazon Frontier Model Research (FMR), with 1.1 trillion total parameters, 55B active, and a context window of 1 million tokens. It comes in three formats: MXFP4, MXFP8, and BF16. By the Hugging Face API's values, the MXFP4 repository is split into 65 files totaling 626,061,868,552 bytes, **about 626GB**.
 
 | | Total parameters | Distribution size | Format | Intelligence Index (v5.0.2) |
 |---|---|---|---|---|
@@ -1147,35 +1007,33 @@ It is distributed in three formats—MXFP4, MXFP8, and BF16. By the Hugging Face
 | Muse Spark Open | 816B | about 1.64TB | BF16 | 25 |
 | GLM-5.3 | 753B | 756GB | BF16 / F8 | 32 |
 
-Amazon Ergo's distribution size is about 40% of Kimi K3.1 Pro's.<br/>
-Compared in the same MXFP4 format, it is 40% of the size and scores 38 against 47.
+Amazon Ergo's distribution is only about 40% the size of Kimi K3.1 Pro's. In the same MXFP4 format, it takes up 40% of the space and scores 38 against 47.
 
 ### The Physical Barrier Did Not Move at the Top
 
-Addendum 2 wrote that "the height of the wall is not proportional to scale," and Addendum 3 backed that with independent measurement.<br/>
-This addendum adds two facts:
+The height of the wall is not proportional to scale. Addendum 2 said so, and in Addendum 3 independent measurement backed it up. Now two more facts join them.
 
 * The top open-weight model held first place at an unchanged 1.56TB
 * One step below it, a U.S. model reached 38 at less than half the size
 
 **The physical barrier did not come down at the top. It came down one step below.**
 
-This addendum has not confirmed the official execution requirements of either model.<br/>
-What could be confirmed is the distribution size only. Whether a model less than half the size fits on a single machine remains a separate question.
+The official execution requirements of the two models could not be confirmed, only their distribution sizes. Being less than half the size does not mean a model fits on a single machine. That remains a separate question.
 
 *The release date of the Kimi K3.1 Pro weights is based on Moonshot's announcement and reporting (AICoder, November 4, 2026). The first commit in the Hugging Face repository is dated November 2, 2026 (UTC), before the public release. The Amazon Ergo repository's creation time, per the Hugging Face API, is November 23, 2026 (UTC), also before the release date (December 1). All distribution sizes are the sums of safetensors sizes retrieved from the Hugging Face API on December 5, 2026.*
 
 ## Addendum 6 (December 27, 2026): One Step Down, the Door Became One-Sixth as Heavy
 
 (Added on December 27, 2026)<br/>
-Addendum 5 wrote that the physical barrier did not come down at the top, but one step below.<br/>
+The physical barrier did not come down at the top, but one step below. That was where Addendum 5 left things.
+
 In December, three models released their weights at that lower step.
 
 * **DeepSeek V4.1 Flash 1214** (December 14): 552B, with a distribution size of about 510GB
 * **Mistral 5 Flash** (December 17, preview): 422B, with a distribution size of about 258GB
 * **GLM-5.4** (December 23): 754B, with a distribution size of about 780GB
 
-Here they are beside the leader, Kimi K3.1 Pro.
+Set them beside the leader, Kimi K3.1 Pro.
 
 | | Total parameters | Distribution size | Approximate memory needed to run (vLLM) | Intelligence Index (v5.1.1) |
 |---|---|---|---|---|
@@ -1185,28 +1043,25 @@ Here they are beside the leader, Kimi K3.1 Pro.
 | DeepSeek V4.1 Flash 1214 | 552B | about 510GB | 614GB | 40 |
 | Mistral 5 Flash | 422B | about 258GB | 310GB | 37 |
 
-Mistral 5 Flash's distribution size is about one-sixth of Kimi K3.1 Pro's. The difference in score is 6 points.
+Mistral 5 Flash's distribution is about one-sixth the size of Kimi K3.1 Pro's. The difference in score is 6 points.
 
 ### The Developer Wrote That Eight Accelerators Are Enough
 
-Addendum 5 could not confirm official execution requirements for Kimi K3.1 Pro or Amazon Ergo.<br/>
-This time there is a statement from the developer. Mistral's official model card lists the required hardware as follows.
+For Kimi K3.1 Pro and Amazon Ergo, Addendum 5 could not confirm official execution requirements. This time the developer has put them in writing. Mistral's official model card lists the required hardware as follows.
 
 > 8xH100, 4xH200, 2xB200 or 2xB300
 
-This chapter began with Moonshot's recommendation of 64 or more accelerators.<br/>
-Mistral 5 Flash needs eight H100s, or two B200s.<br/>
-Sixty-four was a recommended configuration and eight is a required one, so the two cannot simply be divided. Even so, the setting has changed.<br/>
-**What used to require a section of a data center now requires a single server.**
+This chapter began with Moonshot's recommendation of 64 or more accelerators. For Mistral 5 Flash, eight H100s will do, or two B200s.<br/>
+Sixty-four was a recommended configuration and eight is a required one, so you cannot simply divide one by the other. Even so, the setting has changed.
+
+**What used to take a section of a data center now takes a single server.**
 
 ### At the Same Weight, the Score Went Up
 
-GLM-5.4 has almost the same total parameter count as its predecessor, GLM-5.3 (754B and 753B).<br/>
-On the same version of the ruler (v5.0.2), GLM-5.3 scored 32 and GLM-5.4 scored 42.<br/>
-Z.ai attributes this to a structure that runs some of the layers twice (the Loop Transformer).
+GLM-5.4's total parameter count is almost identical to that of its predecessor, GLM-5.3 (754B and 753B). Yet on the same version of the ruler (v5.0.2), where GLM-5.3 scored 32, GLM-5.4 scored 42. Z.ai attributes this to a structure that runs some of the layers twice (the Loop Transformer).
 
-Z.ai also wrote that GLM-5.4 reaches intelligence "comparable to 2T-3T parameter models." This is a statement by a [party-to-the-claim].<br/>
-In independent measurement, the 2.8T Kimi K3.1 Pro scored 43 and GLM-5.4 scored 37.<br/>
+Z.ai also wrote that GLM-5.4 reaches intelligence "comparable to 2T-3T parameter models." This is a statement by a [party-to-the-claim]. In independent measurement, the 2.8T Kimi K3.1 Pro scored 43 and GLM-5.4 scored 37.
+
 **That it came closer has been measured. That it drew level has not.**
 
 ### The Barrier Now Has Two Heights
@@ -1214,9 +1069,10 @@ In independent measurement, the 2.8T Kimi K3.1 Pro scored 43 and GLM-5.4 scored 
 * Reaching the leader (43) still means holding 1.56TB
 * If 3 to 6 points below the leader is enough, 258 to 780GB will do
 
-This chapter wrote that openness does not mean the distribution of capability. For the leader, that has not changed.<br/>
-**One step down, however, the door has begun to open for companies that own a single server.**<br/>
-Whether they may walk through it commercially is decided by the license. That is the subject of Addendum 6 to the next chapter.
+"Release does not mean the distribution of capability." For the leader, that line of this chapter still holds.<br/>
+**One step down, though, the door has begun to open for companies that own a single server.**
+
+Whether they may walk through it commercially is for the license to decide. That is the subject of Addendum 6 to the next chapter.
 
 *Distribution sizes are the sums of safetensors sizes returned by the Hugging Face API (retrieved December 28, 2026: GLM-5.4 780,238,652,828 bytes; DeepSeek V4.1 Flash 1214 510,296,712,944 bytes; Mistral 5 Flash 258,266,030,870 bytes). The memory figures are the minimums in the official recipes of the inference software vLLM, generally calculated as the size of the weights times 1.2. They are not figures published by the developers, and this book has not tested them on actual machines. The 552B for DeepSeek V4.1 Flash refers to the main model; Hugging Face metadata, which includes attached components, shows 763B.*
 
@@ -1300,68 +1156,46 @@ Whether they may walk through it commercially is decided by the license. That is
 
 # Chapter 4: Release Without a License
 
-As of July 18, 2026, one thing about Kimi K3 could not be confirmed:<br/>
-**the conditions under which it could be used.**
+As of July 18, 2026, there was one thing about Kimi K3 that no one could confirm.
+
+**On what terms are you allowed to use it?**
 
 ## In Independent Evaluators’ Registries, It Was Proprietary
 
-Vals AI’s Kimi K3 page stated:<br/>
-**License type: Proprietary (contact us to get access).**
+The Kimi K3 page at Vals AI, an independent evaluator, read: “License type: Proprietary (contact us to get access).” Artificial Analysis displayed “weights not publicly available.”
 
-Artificial Analysis displayed: **weights not publicly available**.
+Two days after its announcement, the world’s largest open-weight model was still proprietary in the databases of independent evaluators. There is no irony in that. Third parties watching the state of distribution from outside had simply recorded it accurately.
 
-Two days after its announcement, the world’s largest open-weight model<br/>
-was still listed as proprietary in independent evaluators’ databases.<br/>
-This is not irony. It is **an accurate third-party record of the observed distribution state**.
+The order of independence needs to be clear. Moonshot’s announcement expressed an **intention** to make the model open. Vals AI and Artificial Analysis observed a **state**: not yet distributed.
 
-The hierarchy of independence must be made explicit.<br/>
-Moonshot’s announcement expressed an **intention** to make the model open.<br/>
-Vals AI and Artificial Analysis recorded the **state** that the model had not yet been distributed.<br/>
 **State is stronger than intention.**
 
 ## There Is Precedent, but No Text
 
-In the research for this book, **I could not locate the complete formal license for K3.**<br/>
-The redistribution conditions, whether military use was restricted, and whether modified versions had to be disclosed all remained unconfirmed.
+In the research for this book, I could not find the full text of K3’s formal license. The redistribution conditions, any restriction on military use, any duty to publish modified versions: all of it remained unconfirmed.
 
-The only text I found belonged to the previous generation.<br/>
-The Kimi K2 family uses a **Modified MIT** license.<br/>
-For commercial services with more than **100 million monthly active users or more than $20 million in monthly revenue**,<br/>
-the license triggers an obligation to display “Kimi K2 / K2.5” in the user interface.
+The only text I found belonged to the previous generation. The Kimi K2 family uses a Modified MIT license. Commercial services with **more than 100 million monthly active users or more than $20 million in monthly revenue** must display “Kimi K2 / K2.5” in the user interface.
 
-Some specialist media reported that K3 would use the same Modified MIT license.<br/>
-But that is an inference from precedent, not confirmation from the text.<br/>
-**The fact that K2 used Modified MIT does not guarantee that K3 does.**
+Some specialist media reported that K3 carries the same Modified MIT license. That is an inference from precedent, not confirmation from the text. K2 used Modified MIT, but that is no guarantee K3 does.
 
-Why does this matter?<br/>
-Because licensing directly determines how much power an open-weight model has to disrupt an industry.<br/>
-Is commercial use unrestricted? Is redistribution unrestricted? Is military use restricted? Must modifications be published?<br/>
-**Depending on the combination of those four conditions, the same weights become a completely different strategic asset.**
+Why does this matter? Because the license directly determines how much power an open-weight model has to break an industry. Is commercial use free? Is redistribution free? Is military use restricted? Must modified versions be published?
+
+**Depending on how those four combine, the same weights become an entirely different strategic asset.**
 
 ## “Open Weight” Is Not “Open Source”
 
-We must settle the definitions.
+It is time to pin down the words.
 
-**Open source** means the blueprint of software is released so that anyone can reproduce, modify, and redistribute it.<br/>
-**Open weight** means that **only the files containing trained parameters** are released.
+**Open source** means the blueprint of the software is public, and anyone can reproduce, modify, and redistribute it. **Open weight** means that **only** the files of trained parameters are public.
 
-Kimi K3 was scheduled to release the latter.<br/>
-The training pipeline would not be released.<br/>
-The complete source code for the architecture would not be released.<br/>
-**The training data itself would not be released.**
+What Kimi K3 is scheduled to release is the latter. Not the training pipeline. Not the complete source code of the architecture. Not the training data itself.
 
-There is no established academic or technical consensus that this qualifies as “open source.”<br/>
-Threshold clauses such as those in Modified MIT—100 million MAU or $20 million in monthly revenue—also depart from<br/>
-the Open Source Initiative’s definition, which requires unconditional redistribution and commercial use.
+There is no academic or technical consensus that this can be called “open source.” What is more, threshold clauses such as those in Modified MIT (100 million MAU or $20 million in monthly revenue) depart from the definition of the Open Source Initiative (OSI), which calls for unconditional redistribution and commercial use.
 
-Meta has a similar structure.<br/>
-The Llama 4 Community License contains a ceiling of **700 million MAU**.<br/>
-The genuinely permissive case is OpenAI’s gpt-oss-120b under Apache 2.0.<br/>
-**And gpt-oss-120b has an Intelligence Index of 24.**
+Meta is built the same way. The Llama 4 Community License has a ceiling of 700 million MAU. The genuinely permissive one is OpenAI’s gpt-oss-120b, under Apache 2.0. And its Intelligence Index is only 24.
 
 **Permissiveness and capability are now inversely correlated.**<br/>
-The model with the most open license is furthest from the frontier.<br/>
-The open-weight model closest to the frontier had not even disclosed its license.
+The model with the most open license is the furthest from the frontier. The open-weight model closest to the frontier has not even disclosed its license.
 
 ```mermaid
 graph LR
@@ -1388,136 +1222,102 @@ graph LR
 
 ## Within Six Days, the Factual Foundation Will Be Rewritten
 
-From July 18, 2026—the date this book was written—three events were scheduled within a span of only six days.
+This book is being written on July 18, 2026. Just ahead, in the space of only six days, three things happen in succession.
 
-* **July 27**: Moonshot’s promised release date for the full weights. Only then would independent third-party verification become possible
-* **August 1**: The 60-day deadline under U.S. Executive Order 14409, when agencies including the NSA were to define criteria for “covered frontier models”
-* **August 2**: Enforcement authority for the EU AI Act’s GPAI obligations was to take effect
+* **July 27**: Moonshot’s promised release date for the full weights. Only then does independent third-party verification become possible
+* **August 1**: The 60-day deadline under U.S. Executive Order 14409, when agencies including the NSA give concrete form to the criteria for “covered frontier models”
+* **August 2**: **Enforcement authority takes effect** for the EU AI Act’s GPAI obligations
 
-This book was therefore written **immediately before the structure became fixed**.<br/>
-That is not a weakness.<br/>
-There is value in stating now what will and will not become settled six days later.<br/>
-Written after the fact, it becomes commentary. Written before the fact, it becomes a testable prediction.
+This book, in other words, is **describing the structure just before the structure is fixed.**
 
-The prediction of this book is:<br/>
-**Even if the weights are released on July 27, Privileged Open will not disappear.**<br/>
-The 64-accelerator requirement will remain. The 1.4–5.6 TB mass will remain.<br/>
-And if the license contains threshold clauses, the largest commercial uses will carry the most conditions.<br/>
-**What disappears is unverifiability—not inaccessibility.**
+That is not a weakness. What will those six days settle, and what will they leave unsettled? The point is to put it into words now. Written afterward, it would be commentary. Written beforehand, it is a prediction that can be tested.
+
+Here is the prediction.
+
+**Even if the weights are released on July 27, Privileged Open will not go away.**
+
+The 64-accelerator requirement will remain. So will the 1.4–5.6 TB of mass. If the license contains threshold clauses, the larger the commercial use, the more conditions it will carry. The only problem that goes away is not being able to verify. The problem of not being able to reach it stays.
 
 ## No One Locked the Door. Yet No One Can Enter
 
-The wall of physics (Chapter 3) and the wall of institutions (this chapter) express the same point from different angles.
+The wall of physics in Chapter 3, and the wall of institutions in this one. The two walls say the same thing from different angles.
 
-**Openness is not a declaration or an intention. It is a state.**<br/>
-And openness as a state requires not only distributed weights,<br/>
-but also the resources to execute them, the conditions under which they may be used, and the materials required to reproduce them.<br/>
-At that moment, Kimi K3 possessed none of the four. **They were only promised.**
+**Openness is not a declaration or an intention. It is a state.**
 
-The next chapter changes perspective.<br/>
-Suppose everything is provided: the weights are distributed, the conditions are clear, and someone can run the model.<br/>
-Then **what do AI labs sell in order to survive?**
+For openness as a state, handing out the weights is not enough. It takes the resources to run them, the terms on which they may be used, and the materials to reproduce them. Right now, Kimi K3 has none of the four. All it has is a schedule.
+
+The next chapter changes the point of view. Suppose everything were in place. The weights are out, the terms are clear, and someone can run the model.<br/>
+**What, then, do AI labs sell to stay alive?**
 
 ## Addendum (July 28, 2026): The Text Existed
 
-This chapter is titled "Release Without a License."<br/>
-As of July 18, 2026, K3's formal license text could not be found.<br/>
+This chapter is titled "Release Without a License." As of July 18, 2026, the full text of K3's formal license could not be found.
+
 On July 27, the text was published. **The title of this chapter no longer holds.**
 
 ### What held, 1: The threshold clauses were there
 
-This chapter predicted that "if the license contains threshold clauses, the larger the commercial use, the more conditions attach."<br/>
-The published text contains two thresholds.
+If the license contains threshold clauses, this chapter predicted, the larger the commercial use, the more conditions it will carry. The published text turned out to contain two thresholds.
 
 * For businesses offering the model as **Model as a Service**, where total revenue including affiliates exceeds **$20 million** over twelve consecutive months, a separate agreement with Moonshot AI is required before commercial use
 * For commercial products or services exceeding **100 million** monthly active users, or **$20 million** in monthly revenue, the UI must display "Kimi K3" prominently
 
-**These are the same levels as the K2 family (100M MAU / $20M monthly revenue).**<br/>
-The text was new; the thresholds did not move.
+These are the same levels as the K2 family (100M MAU / $20M monthly revenue). **The text was new. The thresholds had not moved.**
 
 ### What held, 2: It was not Modified MIT
 
-This chapter wrote: "Some specialist outlets report that K3 carries the same Modified MIT license. But that is an inference from precedent, not a verification of the text."
+Some specialist media had reported that K3 carried the same Modified MIT license. This chapter called that an inference from precedent, not confirmation from the text.
 
-The name of the published license is **Kimi K3 License**.<br/>
-The official Hugging Face model card states that both the code repository and the model weights are released under it.<br/>
-**It is not Modified MIT.**<br/>
-The construction resembles MIT, but the name and the conditions are different.
+The published license is named the **Kimi K3 License**. The official Hugging Face model card states that both the code repository and the weights fall under it. It is not Modified MIT. It is built along similar lines to MIT, but the name and the conditions are its own.
 
-The inference from precedent did not hold.<br/>
-**This chapter's decision to write "the precedent exists, but the text does not" and refuse the inference proved correct.**
+The inference from precedent was wrong. This chapter had written "there is precedent, but no text" and declined to infer. That decision turned out to be right.
 
 ### What remained
 
-This chapter argued that openness is not a declaration or an intention but a state,<br/>
-and that openness as a state requires four things: distributed weights, the resources to execute them,<br/>
-the conditions under which they may be used, and the materials required to reproduce them.
+Openness is not a declaration or an intention but a state. And openness as a state takes four things: distributed weights, the resources to run them, the terms on which they may be used, and the materials to reproduce them. That was how this chapter laid it out.
 
-On July 27, **two** of the four arrived.<br/>
-The weights were distributed. The conditions were stated.<br/>
-But **the resources required remain 64 accelerators**,<br/>
-and **the training data and training code are still not public.**
+On July 27, **two** of the four arrived. The weights were distributed. The terms were stated. But it still takes 64 accelerators to run the model, and the training data and training code are still not public.
 
-No one has locked the door. The conditions are posted on it.<br/>
-Even so, those who can enter remain few.
+No one has locked the door. The terms are posted on it.<br/>
+Even so, few can enter.
 
 
 ## Addendum 2 (August 17, 2026): Binding by Time, Without Issuing a Text
 
-This chapter was titled "Release Without a License."<br/>
-On July 27, Kimi K3's license text was published, and the title no longer held.<br/>
-Three weeks later, **a case emerged in which the title holds again—in a different sense.**
+When Kimi K3's license text was published on July 27, this chapter's title, "Release Without a License," ceased to hold.
+
+Three weeks later, **a case appeared that brought the title back to life, in a different sense.**
 
 ### What Was Released Was Not a Model but a Schedule
 
-On August 14, 2026, Z.ai announced GLM-5.3.<br/>
-From that day it was available to every GLM Coding Plan user.<br/>
-But **the weights have not been published, and no license text exists.**
+On August 14, 2026, Z.ai announced GLM-5.3. From that day, every GLM Coding Plan user could use it.
 
-What Z.ai names as the condition for release is neither a text nor a date.<br/>
-It is **the completion of safety evaluation and hardening.**
+But the weights have not been published. No license text exists.
 
-The previous generation, GLM-5.2, was published under the MIT License, with no threshold clauses.<br/>
-But **Z.ai has never stated that GLM-5.3 will carry the same license.**<br/>
-A sentence this chapter wrote in July applies again, unchanged:<br/>
-**there is precedent, but there is no text.**
+What Z.ai names as the condition for release is neither a text nor a date. It is **the completion of safety evaluation and hardening.**
+
+The previous generation, GLM-5.2, was published under the MIT License, with no threshold clauses. Yet Z.ai has never once said that GLM-5.3 will carry the same license. What this chapter wrote in July applies again, word for word.<br/>
+**There is precedent, but no text.**
 
 ### The Reason Changed
 
-Kimi K3's period of non-release lasted ten days. No reason was given.<br/>
-GLM-5.3 is different. Z.ai has stated its reason explicitly.
+Kimi K3's weights were withheld for ten days. No reason was given.
 
-The official documentation records that GLM-5.3 scores 84.5% on CyberGym<br/>
-and that its ExploitBench score more than doubled, from 24.4% to 54.4%.<br/>
-The company has stated that it chose a staged release because of **dual-use risk**.<br/>
-Selected security partners evaluate the model first in controlled settings;<br/>
-broader API access and the weights follow.
+GLM-5.3 is different. Z.ai has stated its reason plainly. According to the official documentation, GLM-5.3 scored 84.5% on CyberGym, and its ExploitBench score more than doubled, from 24.4% to 54.4%. Citing **dual-use risk**, the company chose a staged release. First, selected security partners evaluate the model in controlled settings. Broader API access and the weights come after that.
 
-**This is a different form from the textual restriction this chapter examined.**<br/>
-Kimi K3 published first, then bound users through its license text.<br/>
-GLM-5.3 partitions the release itself by time, before any text is issued.
+This is not the same as restricting use through a license. Kimi K3 published first, then bound its users with the text. GLM-5.3 is rationing the release itself by time, before any text is issued.
 
-A threshold clause binds only large commercial users.<br/>
-Staging the release date **makes every user wait equally.**
+A threshold clause binds only large commercial users. Staging the release **makes every user wait equally.**
 
 ### The Second Form of Privileged Open
 
-This chapter wrote that openness is neither a declaration nor an intention, but a state.<br/>
-Four things are required for openness as a state: distributed weights, the resources to run them,<br/>
-the conditions under which they may be used, and the materials to reproduce them.
+Distributed weights, the resources to run them, the terms on which they may be used, the materials to reproduce them. Of these four requirements for openness as a state, the number GLM-5.3 has in place as of August 17, 2026 is **zero.**
 
-For GLM-5.3, as of August 17, 2026, the number of these that are in place is **zero.**<br/>
-The weights are unpublished. The runtime requirements are unknown. The conditions are undisclosed.<br/>
-Neither training data nor training code is public.<br/>
-What is available is access through a paid plan.
+The weights are unpublished. The runtime requirements are unknown. The terms are undisclosed. Neither the training data nor the training code is out. All you can get is access through a paid plan.
 
-Kimi K3 was in a state of "published, yet unreachable."<br/>
-GLM-5.3 is in a state of "announced as forthcoming, but not yet published."<br/>
-**The same word denotes two different states.**
+Kimi K3 was "published, yet unreachable." GLM-5.3 is "announced as forthcoming, but not yet published." **The same word is pointing at two different states.**
 
-And Z.ai's stated reason connects to the argument of Chapter 7.<br/>
-Withholding a release on grounds of safety is a form of review.<br/>
-What differs is that the party conducting it is not a regulator but **the entity that built the model.**
+And the reason Z.ai gave leads to the argument of Chapter 7. Holding back a release on grounds of safety is a form of review. The difference is that the reviewer is not a regulator. It is **the very party that built the model.**
 
 *As of August 17, 2026, neither a license name nor license text has been published for GLM-5.3. Z.ai's official developer documentation contains no statement regarding the license. Some third-party sites present descriptions that presuppose an MIT License, but each is an inference from precedent within the GLM-5 family rather than a verification of GLM-5.3's text.*
 
@@ -1526,50 +1326,42 @@ What differs is that the party conducting it is not a regulator but **the entity
 ## Addendum 3 (October 18, 2026): The Text Came Out. It Was Not MIT
 
 (Added on October 18, 2026)<br/>
-Addendum 2 wrote that "Z.ai has never stated that GLM-5.3 will adopt the same license."<br/>
-On August 27–28, 2026, the text came out together with the weights. Its name is the "GLM-5.3 License." **It is not MIT.**<br/>
-The "approximately two weeks after launch" that Addendum 2 held as reported information also turned out as reported.
+Z.ai has never once said that GLM-5.3 will carry the same license. So wrote Addendum 2.
+
+On August 27–28, 2026, the text came out together with the weights. Its name is the "GLM-5.3 License." **It was not MIT.**<br/>
+The release timing of "approximately two weeks after launch," which Addendum 2 had set aside as reported information, also turned out as reported.
 
 ### The Threshold Rose 500-Fold
 
-The GLM-5.3 License permits use, copying, modification, distribution, sublicensing, and sale.<br/>
-Exactly one condition is added.<br/>
-Anyone operating a "Model as a Service"—providing third parties with access to inference or fine-tuning that gives them meaningful control over inputs, parameters, or training data—<br/>
-**whose aggregate revenue, together with its affiliates, exceeds US$10 billion in any twelve consecutive months must pass Z.AI's security review before commercial use.**<br/>
-The scope and method of that review are determined by Z.AI.
+The GLM-5.3 License permits use, copying, modification, distribution, sublicensing, and sale. It adds exactly one condition.
 
-The Kimi K3 License required an individual agreement at US$20 million in annual revenue from a Model-as-a-Service business.<br/>
-The GLM-5.3 License's threshold is 500 times that.<br/>
-There is no MAU clause, and the attribution obligation is limited to the ordinary copyright notice.
+"Model as a Service" is the license's term for providing third parties with access to inference or fine-tuning that gives them meaningful control over inputs, parameters, or training data. Anyone who operates such a service, and **whose aggregate revenue, together with its affiliates, exceeds US$10 billion in any twelve consecutive months, must pass Z.AI's security review before commercial use.** Z.AI determines the scope and method of that review.
 
-**The text binds a narrower set of parties. But the manner of binding has changed.**<br/>
-What the Kimi K3 text demanded was a contract.<br/>
-What the GLM-5.3 text demands is **a review conducted by the entity that built the model.**
+The Kimi K3 License asked for an individual agreement starting at US$20 million in annual revenue from a Model-as-a-Service business. The GLM-5.3 License's threshold is 500 times that. There is no MAU clause, and attribution goes no further than the ordinary copyright notice.
 
-Addendum 2 described the decision to delay release on safety grounds as "review by the party itself."<br/>
-That review remained inside the license text after release.<br/>
-The wall of time dissolved, and the review moved into the text.
+Fewer parties are bound. But they are bound in a different way. What the Kimi K3 text demanded was a contract. What the GLM-5.3 text demands is **a review by the very party that built the model.**
+
+Addendum 2 described delaying release on safety grounds as review by the party itself. That review lived on after the release, inside the license text.<br/>
+**The wall of time dissolved, and the review moved into the text.**
 
 ### Of the Four, What Is Now in Place
 
-Four things are required for openness as a state: distributed weights, the resources to run them, the conditions under which they may be used, and the materials to reproduce them.<br/>
-What stood at zero on August 17 stands as follows on October 18.
+Of the four things openness as a state requires, GLM-5.3 had none on August 17. By October 18, this is where they stand.
 
 * Distributed weights: **in place** (Hugging Face, 753B, 756 GB)
 * Resources to run them: **now measurable.** No official minimum configuration is given
 * Conditions of use: **in place** (GLM-5.3 License)
 * Materials to reproduce: no release of training data could be confirmed
 
-GLM-5.3 has converged on the same state as Kimi K3: published, with limited reach.<br/>
-The second form returned to the first form in two weeks.
+Published, with limited reach. GLM-5.3 has settled into the same state as Kimi K3. The second form took two weeks to return to the first.
 
 ### Release Without Restriction Also Exists
 
-In the same period, DeepSeek published V4.1 Flash (September 10) and V4.1-Flash-1017 (October 17) under the MIT License.<br/>
-No threshold clause. No review clause.<br/>
-The inverse of this chapter's title, "Release Without a License"—**release under a license without restriction**—emerged from the same country within the same two months.
+Over the same stretch, DeepSeek published V4.1 Flash (September 10) and V4.1-Flash-1017 (October 17) under the MIT License. No threshold clause. No review clause.
 
-Placing the three side by side:
+This chapter is called "Release Without a License." Its inverse, **release under a license without restriction**, came out of the same China within the same two months.
+
+Here are the three side by side.
 
 | | From announcement to confirmed text | Text | Threshold |
 |---|---|---|---|
@@ -1577,35 +1369,31 @@ Placing the three side by side:
 | GLM-5.3 | About two weeks (with the weights, August 27–28) | GLM-5.3 License | MaaS aggregate revenue US$10B (security review) |
 | DeepSeek V4.1 Flash | 0 days (with the weights, September 10) | MIT | None |
 
-**"Chinese open weights" cannot be described by a single condition.**<br/>
-Privileged Open is not an attribute of a country; it is an individual state determined by license text and storage size.<br/>
-The sentence this chapter wrote in July holds across all three cases.<br/>
-Openness is neither a declaration nor an intention, but a state.
+**"Chinese open weights" cannot be spoken of as one thing.**<br/>
+Privileged Open is not an attribute of a country. It is an individual state, determined by license text and storage size.
+
+The sentence this chapter wrote in July still holds after three cases. Openness is neither a declaration nor an intention, but a state.
 
 *The text of the GLM-5.3 License was verified from the LICENSE file (4.26 kB) in the Hugging Face repository. This addendum's summary is limited to the revenue threshold (US$10 billion, twelve consecutive months), the party conducting the security review (Z.AI), and the definition of Model as a Service (which excludes embedded end-user features and simple request relaying). Conditions on redistribution and whether the text must be inherited by derivative models were not examined in this addendum.*
 
 ## Addendum 4 (October 19, 2026): A U.S. License Drew the Same Line as Kimi K3
 
 (Added on October 19, 2026)<br/>
-This chapter cited the 700 million MAU ceiling in Meta's Llama 4 Community License as an example of openness with a threshold.<br/>
+As an example of openness with a threshold, this chapter cited Meta's Llama 4 Community License, with its ceiling of 700 million MAU.
+
 On October 15, 2026, Meta released Muse Spark Open together with a new license text, the "Muse Model License."<br/>
-**The MAU clause is gone. What replaced it is a revenue line.**
+**The MAU clause is gone. In its place is a revenue line.**
 
 ### The Line Sits in the Same Place as Kimi K3's
 
-Section 3 of the license provides as follows.<br/>
-If the licensee or any of its affiliates runs a business that provides third parties with access to AI models via an API or similar interface, where the third party receives the models' outputs—"Model as a Service"—<br/>
-**and the aggregate gross revenue of the licensee and its affiliates exceeds US$20 million during any consecutive twelve-month period,** the licensee must notify Meta and enter into a separate written agreement before offering Muse Spark Open in that business.<br/>
+Section 3 of the license defines "Model as a Service" as a business in which the licensee or any of its affiliates provides third parties with access to AI models via an API or similar interface, where the third party receives the models' outputs. If the licensee runs such a business **and the aggregate gross revenue of the licensee and its affiliates exceeds US$20 million during any consecutive twelve-month period,** it must notify Meta and enter into a separate written agreement before offering Muse Spark Open in that business.<br/>
 The section does not apply to internal use, research, commercial activity that is not Model as a Service, or use as a component powering features of the licensee's own product.
 
-The Kimi K3 License, recorded in Addendum 1 to this chapter, required a separate agreement with Moonshot AI for businesses offering the model as Model as a Service whose total revenue including affiliates exceeds $20 million over twelve consecutive months.<br/>
-**The amount, the period, and the business form covered are the same.**<br/>
-Measured against the GLM-5.3 License threshold (US$10 billion), it is one five-hundredth.
+Recall the Kimi K3 License, recorded in Addendum 1. A business offering the model as Model as a Service, with total revenue including affiliates above $20 million over twelve consecutive months, needs a separate agreement with Moonshot AI.
 
-This chapter has followed threshold clauses through the license texts of Chinese open weights.<br/>
-The license of the most capable U.S. open-weight model has drawn the same line as one of them.<br/>
-Addendum 3 wrote that "Privileged Open is not an attribute of a country; it is an individual state determined by license text and storage size."<br/>
-**That sentence has held for a U.S. license as well.**
+**The amount, the period, and the type of business covered are the same.** Next to the GLM-5.3 License threshold (US$10 billion), it is one five-hundredth.
+
+This chapter had been following threshold clauses through the license texts of Chinese open weights. Now the license of the most capable U.S. open-weight model has drawn the same line as one of them. "Privileged Open is not an attribute of a country." That sentence from Addendum 3 has held for a U.S. license as well.
 
 ### Attribution and Derivatives Reach Further
 
@@ -1615,12 +1403,11 @@ The threshold sits in the same place, but the conditions reach further.
 * **Derivatives:** The license defines "Derivatives" as any AI model created, trained, modified (including fine-tuned), **distilled**, or otherwise improved using the Software **or any outputs or results thereof.** Meta claims no ownership of outputs, but a model built from them falls inside the license as a derivative
 * **Usage policy:** The Usage Policy (Exhibit A) is incorporated into the license, and compliance with it is a condition
 
-Distillation, which Chapter 6 discussed, appears here not as an accusation but as a defined term in a license.
+Distillation, the subject of Chapter 6, shows up here not as an accusation but as a defined term in a license.
 
 ### The Inverse Correlation Now Holds Only at the Top
 
-This chapter's diagram showed that "permissiveness and capability are inversely correlated." Its values were all July 2026 values on v4.1.<br/>
-Placed again on the current ruler (v4.3.2):
+This chapter's diagram drew an inverse correlation between permissiveness and capability. All of its values were July 2026 values on v4.1. On the current ruler (v4.3.2), the picture looks like this.
 
 | | License | Threshold / conditions | Intelligence Index (v4.3.2) |
 |---|---|---|---|
@@ -1630,8 +1417,8 @@ Placed again on the current ruler (v4.3.2):
 | Kimi K3 | Kimi K3 License | MaaS revenue $20M (12 months) / attribution at 100M MAU or $20M monthly revenue | 44 |
 | GLM-5.3 | GLM-5.3 License | MaaS aggregate revenue $10B (security review) | 45 |
 
-The top two, 44 and 45, both carry threshold clauses.<br/>
-But at 39, an MIT license and a threshold license now sit tied.<br/>
+The top two, 44 and 45, both carry threshold clauses. But at 39, an MIT license and a threshold license sit tied.
+
 **The inverse correlation between permissiveness and capability now holds only at the top.**
 
 ### Of the Four, What Is Now in Place
@@ -1641,31 +1428,28 @@ But at 39, an MIT license and a threshold license now sit tied.<br/>
 * Conditions of use: **in place** (Muse Model License)
 * Materials to reproduce: not examined in this addendum
 
-*A secondary commentary (Interconnects, October 17, 2026) described this threshold as "more than $20M per month across their entire business." The license text reads "exceeds twenty (20) million US dollars ... during any consecutive twelve (12) month period," and covers only Model as a Service businesses. Reading the period differently produces a twelvefold difference. This addendum uses the wording of the license text.
+*A secondary commentary (Interconnects, October 17, 2026) described this threshold as "more than $20M per month across their entire business." The license text reads "exceeds twenty (20) million US dollars ... during any consecutive twelve (12) month period," and covers only Model as a Service businesses. Reading the period differently produces a twelvefold difference. This addendum uses the wording of the license text.*
 
 ## Addendum 5 (December 5, 2026): A Third License Joins the Line, and the Time Barrier Returns
 
 (Added on December 5, 2026)<br/>
-Addendum 4 wrote that the Muse Model License drew a line at the same amount and over the same period as the Kimi K3 License.<br/>
-A third license has now joined that line. And the time barrier, which disappeared once in Addendum 3, has returned at two labs.
+The Muse Model License drew its line at the same amount and over the same period as the Kimi K3 License. On that line, seen in Addendum 4, a third license now stands.
+
+And the time barrier, which vanished once in Addendum 3, is back at two labs.
 
 ### The Kimi K3.1-Pro License: Word for Word the Same
 
-The license for Kimi K3.1 Pro is named the "Kimi K3.1-Pro License."<br/>
-Comparing the two LICENSE files on Hugging Face, **the text is word for word identical to the Kimi K3 License**, except for the model name.<br/>
-The $20 million total-revenue threshold for Model as a Service (twelve consecutive months) and the attribution requirement at 100 million monthly active users or $20 million in monthly revenue remain unchanged.<br/>
-Section 4 of both licenses exempts internal use and **use accessed through Moonshot AI's official products or certified inference partners** from both conditions.
+The license for Kimi K3.1 Pro is named the "Kimi K3.1-Pro License." Set the two LICENSE files on Hugging Face side by side and, apart from the model name, **the text is word for word identical to the Kimi K3 License**.
+
+The $20 million total-revenue line for Model as a Service (twelve consecutive months) is still there. So is the attribution requirement at 100 million monthly active users or $20 million in monthly revenue. Section 4 of both licenses exempts internal use and **use accessed through Moonshot AI's official products or certified inference partners** from both conditions.
 
 ### The Amazon Ergo Open-Weights License: A Third License on the Same Line
 
-Section 3 of the Amazon Ergo license provides as follows.<br/>
-If the licensee or any of its affiliates operates a Model as a Service business, and **the aggregate gross revenue of the licensee and its affiliates exceeds $20 million during any consecutive twelve-month period**, the licensee must enter into a separate written agreement with Amazon before offering Ergo in that business.<br/>
-The section does not apply to internal use, research, commercial activity that is not part of a Model as a Service business, or use of the model to power features of the licensee's own product.
+Section 3 of the Amazon Ergo license provides as follows. If the licensee or any of its affiliates operates a Model as a Service business, and **the aggregate gross revenue of the licensee and its affiliates exceeds $20 million during any consecutive twelve-month period**, the licensee must enter into a separate written agreement with Amazon before offering Ergo in that business. The section does not apply to internal use, research, commercial activity that is not part of a Model as a Service business, or use of the model to power features of the licensee's own product.
 
-**The amount, the period, and the type of business covered are the same as for Kimi K3 and Muse Spark Open.**<br/>
-One Chinese company and two U.S. companies have drawn the same line.
+The amount, the period, and the type of business covered are the same as for Kimi K3 and Muse Spark Open. **One Chinese company and two U.S. companies have drawn the same line.**
 
-There are also differences:
+There are differences, too.
 
 * **Attribution**: within the text this addendum read, there is no requirement to display the model name
 * **Prohibition**: Section 4 prohibits attempts to use Ergo to reverse engineer or reconstruct its training data
@@ -1673,18 +1457,15 @@ There are also differences:
 
 ### The Time Barrier Has Returned
 
-Addendum 3 recorded that GLM-5.3 released its weights in about two weeks, and that "the second form reverted to the first form in two weeks."<br/>
-Since then, two labs have launched flagship models without releasing their weights.
+GLM-5.3 released its weights in about two weeks, and the second form returned to the first. That was the record in Addendum 3. Since then, two labs have sent flagship models out into the world without their weights.
 
 * **GLM-5.4** (Z.ai; November 23, 2026): the official blog says, "We plan to open-source the model weights responsibly after completing necessary safety hardening." No date and no license are given. Artificial Analysis lists it as a **Proprietary model** at 42
 * **MiniMax M4** (MiniMax; December 3, 2026): MiniMax calls it an open-weight flagship, but according to reporting, the weights will follow internal and third-party safety evaluations, and its GitHub repository contains neither weights nor a license. Artificial Analysis lists it as a **Proprietary model** at 47
 
-MiniMax M4's 47 ties Kimi K3.1 Pro's 47, the top open-weight score.<br/>
-But only one of the two can be downloaded today.<br/>
-**At the same score, one is recorded as "open" and the other as "proprietary."**
+MiniMax M4's 47 ties the top open-weight score, Kimi K3.1 Pro's 47. Yet only one of the two can be downloaded today.<br/>
+**The scores are the same, and one is on record as "open," the other as "proprietary."**
 
-Addendum 2 wrote of GLM-5.3 that "what was released was not a model but a schedule."<br/>
-What GLM-5.4 and MiniMax M4 released is also a schedule. This time, the schedule has no date.
+"What was released was not a model but a schedule." What Addendum 2 wrote of GLM-5.3 applies to GLM-5.4 and MiniMax M4 as well. And this time, the schedule has no date.
 
 ### The Inverse Correlation Still Holds Only at the Top
 
@@ -1699,63 +1480,62 @@ Here is Addendum 4's table again, on the current ruler (v5.0.2).
 | Amazon Ergo | Amazon Ergo Open-Weights License | MaaS total revenue $20M (12 months) / acceptable use policy | 38 |
 | Kimi K3.1 Pro | Kimi K3.1-Pro License | MaaS total revenue $20M (12 months) / attribution at 100M MAU or $20M monthly revenue | 47 |
 
-The top two, 47 and 38, both carry licenses that draw the $20 million line.<br/>
-At 32, MIT and a threshold license are tied again.<br/>
-**Addendum 4's conclusion did not move when the ruler changed.**
+The top two, 47 and 38, both carry licenses that draw the $20 million line. At 32, MIT and a threshold license are tied once again.
+
+**The ruler changed. Addendum 4's conclusion did not.**
 
 ### Of the Four, What Is Now in Place
 
-For Kimi K3.1 Pro and Amazon Ergo, here are this chapter's four conditions:
+Here are the four conditions for Kimi K3.1 Pro and Amazon Ergo.
 
 * Distribution of weights: **in place** (Kimi K3.1 Pro about 1.56TB / Amazon Ergo about 626GB; Addendum 5 to Chapter 3)
 * Resources to run them: official requirements not confirmed in this addendum
 * Conditions of use: **in place** (both license texts confirmed)
 * Materials to reproduce: not examined in this addendum
 
-GLM-5.4 and MiniMax M4 have none of the four in place yet.
+GLM-5.4 and MiniMax M4 do not yet have a single one of the four.
 
 *The comparison between the Kimi K3 License and the Kimi K3.1-Pro License was made on the LICENSE files in each Hugging Face repository (retrieved December 5, 2026), after normalizing whitespace and replacing the model names with the same string. The Amazon Ergo Open-Weights License was confirmed from LICENSE.md (6,391 characters) in the Amazon-FMR/Ergo repository on Hugging Face. The license defines "Amazon" as Amazon Media EU S.à r.l. for licensees in the EEA, Switzerland, or the United Kingdom, and Amazon.com Services LLC elsewhere. The statements about MiniMax M4's weights are based on multiple reports (December 3–4, 2026); this addendum did not directly confirm MiniMax's primary sources.*
 
 ## Addendum 6 (December 27, 2026): Four Hours After the First Commit, a Number in the License Fell to One-Tenth
 
 (Added on December 27, 2026)<br/>
-Addendum 5 wrote that GLM-5.4 and MiniMax M4 had released neither weights nor a license.<br/>
+GLM-5.4 and MiniMax M4 had released neither weights nor a license. That was where Addendum 5 left them.
+
 One of the two has now kept its promise.
 
 ### The GLM-5.4 License: $10 Billion Became $1 Billion
 
-On December 23, 2026, Z.ai released the GLM-5.4 weights on Hugging Face, 30 days after announcing the model.<br/>
-The license is named the "GLM-5.4 License." A company that operates a Model as a Service business and whose total revenue, including affiliates, exceeds a set amount over twelve consecutive months must pass Z.AI's security review before any commercial use.<br/>
-The mechanism is the same as in the GLM-5.3 License. What differs is the amount.
+On December 23, 2026, 30 days after announcing the model, Z.ai released the GLM-5.4 weights on Hugging Face.
 
-The repository's history holds two versions of the text.
+The license is named the "GLM-5.4 License." A company that operates a Model as a Service business, and whose total revenue, including affiliates, exceeds a set amount over twelve consecutive months, must pass Z.AI's security review before any commercial use. The mechanism is the same as in the GLM-5.3 License. What differed was the amount.
+
+Follow the repository's history, and two versions of the text are still there.
 
 | Time (December 23, 2026, UTC) | Threshold in the license |
 |---|---|
 | 11:21 (initial commit) | $10 billion |
 | 15:32 (license updated) | **$1 billion** |
 
-The first version carried the same $10 billion as the GLM-5.3 License.<br/>
-**About four hours later, it was rewritten to one-tenth of that.**<br/>
-This book found no explanation of the reason. Whether an error was corrected or the terms were changed is unknown.
+The first version carried the same $10 billion as the GLM-5.3 License. **About four hours later, it had been rewritten to one-tenth of that.**
 
-This chapter began with Kimi K3, released without a license text.<br/>
-GLM-5.4 raises the next problem.<br/>
-**Even when a license exists, it can move. What must be checked is not only whether there is a license, but which day's license it is.**
+Why? I found no explanation. Whether an error was corrected or the terms were changed is unknown.
+
+This chapter began with Kimi K3, released without a license text. GLM-5.4 confronts us with the next problem.<br/>
+**Even when there is a license, it can move. It is not enough to check that one exists. You have to check which day's license it is.**
 
 ### Mistral 5: A License That Does Not Ask How Much You Earn
 
-The license for Mistral 5 Flash, released on December 17, is the "Mistral 5 Ecosystem Open-Weight License." It describes itself as a modified version of the MIT license.<br/>
-Section 2 requires a separate commercial license with Mistral from any company to which either of these applies:
+The license for Mistral 5 Flash, released on December 17, is the "Mistral 5 Ecosystem Open-Weight License." It describes itself as a modified version of the MIT license.
+
+Section 2 requires a separate commercial license with Mistral from any company to which either of these applies.
 
 * It operates a Model as a Service business (**regardless of revenue**)
 * Its total revenue, including affiliates, exceeds $1 billion over twelve consecutive months (**regardless of purpose**)
 
-There are only two exceptions: temporary internal use for evaluation, and use through Mistral's official products.<br/>
-The Kimi K3 License exempted internal use from its conditions. Under the Mistral 5 license, a company with more than $1 billion in revenue needs an agreement even to use the model internally.
+There are only two exceptions: temporary internal use for evaluation, and use through Mistral's official products. The Kimi K3 License exempted internal use from its conditions. Under the Mistral 5 license, a company with more than $1 billion in revenue needs an agreement even to use the model internally.
 
-Europe has joined China and the United States in drawing the line.<br/>
-**Release with thresholds is no longer the practice of any particular country.**
+Europe has joined China and the United States in drawing the line. **Release with thresholds is no longer the practice of any particular country.**
 
 ### The Inverse Correlation Between Permissiveness and Capability Now Holds Only for the Leader
 
@@ -1769,10 +1549,9 @@ Europe has joined China and the United States in drawing the line.<br/>
 
 *All revenue figures include affiliates and cover twelve consecutive months. MaaS stands for Model as a Service.*
 
-In Addendum 5, the top two both drew the $20 million line.<br/>
-This time, second place went to a model under MIT, with no conditions. It scores higher than three models that carry conditions.<br/>
-**"The more capable the model, the stricter the terms" now holds for only one model, the leader.**<br/>
-And its margin is just 3 points.
+In Addendum 5, the top two both drew the $20 million line. This time, second place went to a model under MIT, with no conditions at all. It scores higher than three models that carry them.
+
+**"The more capable the model, the stricter the terms" now holds for only one model, the leader.** And its margin is just 3 points.
 
 ### The Time Barrier: One Dissolved, One Added
 
@@ -1786,22 +1565,22 @@ And its margin is just 3 points.
 | Kimi K3.2 Flash | December 22 | Not released | 5 days and counting |
 
 MiniMax M4's GitHub page still says, "We will release the weights soon." There is no public repository on Hugging Face.<br/>
-For Kimi K3.2 Flash, announced on December 22, Moonshot writes that it will open the weights "in the coming weeks." There is no date and no license.
+Kimi K3.2 Flash, announced on December 22, is no different. Moonshot writes that it will open the weights "in the coming weeks." There is no date and no license.
 
-Artificial Analysis displays Kimi K3.2 Flash at 44 and MiniMax M4 at 43.<br/>
-The top open-weight model that can be downloaded today is at 43.<br/>
+Artificial Analysis displays Kimi K3.2 Flash at 44 and MiniMax M4 at 43. The top open-weight model you can actually download today is at 43.
+
 **Two models that match or exceed the leader have been promised as open, and still cannot be obtained.**
 
 ### Of the Four, What Is Now in Place
 
-For GLM-5.4 and Mistral 5 Flash, here are this chapter's four conditions:
+Here are the four conditions for GLM-5.4 and Mistral 5 Flash.
 
 * Distribution of weights: **in place** (GLM-5.4 about 780GB / Mistral 5 Flash about 258GB)
 * Resources to run them: for Mistral 5 Flash, **stated by the developer** (eight H100s). For GLM-5.4, no memory requirement stated by the developer could be confirmed
 * Conditions of use: **in place** (both license texts confirmed)
 * Materials to reproduce: not examined in this addendum
 
-MiniMax M4 and Kimi K3.2 Flash still have none of the four in place.
+MiniMax M4 and Kimi K3.2 Flash still do not have a single one of the four.
 
 *The two versions of the GLM-5.4 License were confirmed by comparing the LICENSE files in the Hugging Face commit history (cd20088 and e123c58). The only difference was the threshold amount, in English and in Chinese. The time of the initial commit is not necessarily the time the repository became publicly visible. For GLM-5.3, the weight release is counted from the earlier of the dates recorded in Addendum 3 (August 27–28). Elapsed days are as of December 27.*
 
@@ -1885,74 +1664,55 @@ MiniMax M4 and Kimi K3.2 Flash still have none of the four in place.
 <br/>
 
 ---
+
 # Chapter 5: The Day Intelligence Stopped Being the Product
 
-The performance premium collapsed.<br/>
-Open weights came within a few months of the frontier.<br/>
-According to Epoch AI, inference prices are falling at a pace of **9-fold to 900-fold per year, with a median annual decline of 50-fold**.
+The performance premium has collapsed. Open weights have closed to within a few months of the frontier. Inference prices, by Epoch AI’s estimate, keep falling at **9-fold to 900-fold per year, with a median of 50-fold**.
 
 So are proprietary AI labs finished?
 
-**The data does not support that conclusion.**
+**The data does not support it.**
 
 ## $47 Billion Is Not Payment for Intelligence
 
-Anthropic’s official disclosures, arranged chronologically, tell the story.
+Follow Anthropic’s official disclosures in order.
 
 * **February 12, 2026**: Raised $30 billion in a Series G at a post-money valuation of $380 billion. **Run-rate revenue: $14 billion.** The company explicitly identified “enterprises and developers” as the main growth drivers
 * **The same day**: **Claude Code alone reached a $2.5 billion run rate**, with **more than half coming from enterprise customers**
 * **April 16, 2026**: Revenue rose from approximately $9 billion at the end of 2025 to **more than $30 billion**. The number of customers spending more than $1 million annually increased from over 500 to **more than 1,000**
 * **May 28, 2026**: Raised $65 billion in a Series H at a post-money valuation of $965 billion. **Run-rate revenue surpassed $47 billion**
 
-OpenAI disclosed a similar structure on March 31, 2026.<br/>
-**Monthly revenue of $2 billion. Nine hundred million weekly active users. More than 50 million subscribers.<br/>
-And enterprise revenue exceeding 40% of the total.**<br/>
-The company officially stated that its enterprise business was expected to match its consumer business by the end of 2026.
+OpenAI revealed a similar structure on March 31, 2026. Monthly revenue of $2 billion. Nine hundred million weekly active users. More than 50 million subscribers. And **enterprise revenue above 40% of the total**. The company officially stated that it expects its enterprise business to draw level with its consumer business by the end of 2026.
 
-All of these are [Interested Party] disclosures.<br/>
-They are not audited financial statements verified by an independent third party.<br/>
-But at least one conclusion can be drawn securely from these primary sources.
+All of these are [Interested Party] disclosures. They are not financial statements audited by a third party. Even so, there is at least one thing these primary sources make certain.
 
-**The center of AI-lab revenue is no longer “access to the smartest model.”**<br/>
-Enterprise deployment. Developer workflows. Cloud delivery. Sales and integration support.<br/>
-The fact that Claude Code became an independent $2.5-billion revenue pillar, with more than half coming from enterprise contracts,<br/>
-shows that **what is being sold is not intelligence itself, but the machinery that embeds intelligence into work**.
+**The center of AI-lab revenue is no longer “access to the smartest model.”**
+
+Enterprise deployment. Developer workflows. Cloud delivery. Sales and integration support. That is where the money comes from. Claude Code has grown into a $2.5-billion revenue pillar of its own, more than half of it from enterprise contracts. What is selling is not intelligence. It is **the machinery that embeds intelligence into work**.
 
 ## Enterprise Customers Still Choose Closed Models
 
-According to a Menlo Ventures report dated December 9, 2025,<br/>
-enterprise LLM spending was divided as follows: **Anthropic 40%, OpenAI 27%, Google 21%, and open-source models 11%**.
+According to a Menlo Ventures report dated December 9, 2025, enterprise LLM spending breaks down as **Anthropic 40%, OpenAI 27%, Google 21%, and open-source models 11%**.
 
-Precision matters here.<br/>
-**Menlo is a venture-capital firm and therefore a [Stakeholder].**<br/>
-A market estimate published by an actor with investments in AI companies must not be treated as independent primary evidence.
+Precision matters here. Menlo is a venture-capital firm, which makes it a [Stakeholder]. A market estimate from someone with money in AI companies must not be treated as independent primary evidence.
 
-Even so, the figure is consistent with the primary disclosures from OpenAI and Anthropic.<br/>
-Enterprise revenue is growing, the number of large enterprise customers has doubled, and businesses are paying for Claude Code.<br/>
-Against that background, a world in which **89% of enterprise spending flows to closed providers** is internally coherent.
+Still, the figure fits with what OpenAI and Anthropic have disclosed themselves. Enterprise revenue is growing, the number of large enterprise customers has doubled, and businesses are paying for Claude Code. Behind all that, **89% of enterprise spending goes to the closed side**. The picture holds together.
 
-Menlo also addresses why.<br/>
-In domains such as IT and data science, **reliability and deep integrations matter more than speed**.
+Why do they choose closed? Menlo’s report touches on that as well. In fields such as IT and data science, it says, reliability and deep integrations matter more than speed.
 
-That suggests the basis of the premium may have shifted<br/>
-from “it is the smartest” to “it is easier to deploy internally, more dependable, and able to withstand audit.”
+The premium may no longer rest on “it is the smartest.” In all likelihood, it now rests on “it is easy to deploy in-house, you can rely on it, and it stands up to an audit.”
 
 ## But the “Reliability Premium” Has Never Been Measured
 
-Here the book must stop and draw a line.
+Here, we have to stop.
 
-**What percentage of a price differential is justified, on average, by “reliability,” “safety certification,” and “integration support”?<br/>
-In the research for this book, I found no independent study that directly measured it.**
+“Reliability.” “Safety certification.” “Integration support.” On average, what percentage of a price difference do they justify? **In the research for this book, I found no independent study that had measured it directly.**
 
-What exists are market estimates from [Stakeholders] and self-reported claims from [Interested Parties].<br/>
-The “reliability premium” is one of the most frequently invoked—and **least measured**—concepts in the industry.
+All we have are market estimates from [Stakeholders] and self-reporting by [Interested Parties]. The “reliability premium” is one of the most talked-about concepts in the industry, and one of the least measured.
 
-The same is true of causality.<br/>
-The fall in inference prices is real (Epoch AI, [Independent Primary]).<br/>
-The intensification of competition is also real.<br/>
-But **no independent study has isolated the direct effect of Kimi K3 or DeepSeek on OpenAI’s or Anthropic’s pricing**.<br/>
-We can say that prices fell and competition intensified.<br/>
-We must also say that **the causal decomposition remains unresolved**.
+The same goes for cause and effect. Inference prices have fallen; that is a fact (Epoch AI, [Independent Primary]). Competition has intensified; that is a fact too. But no study has independently established that the arrival of Kimi K3 or DeepSeek directly pushed down what OpenAI or Anthropic charges.
+
+Prices fell. Competition is fierce. And **what contributed how much has yet to be worked out.** That is as far as anyone can go.
 
 ```mermaid
 graph LR
@@ -1970,62 +1730,48 @@ graph LR
     style F fill:#8FB8CC,stroke:#BFD9E6,color:#0A0D10
 ```
 
-The whitest node in the diagram is the one with the weakest empirical foundation.<br/>
-**The proposition on which the industry relies most heavily is the one measured least.**
+The whitest node in the diagram marks the spot where the evidence is thinnest.<br/>
+**What this industry leans on most is what it has measured least.**
 
 ## Open—and Still Sold at a Premium
 
-There is another revealing intersection.
+There is another intriguing crossover.
 
-Kimi K3 is sold at $3 for input and $15 for output—**pricing in the Claude Sonnet range**.<br/>
-DeepSeek V4 Pro, by contrast, is priced at $0.435 for input and $0.87 for output—**roughly one-seventh to one-seventeenth as much**.<br/>
-Both describe themselves as open weight.
+Kimi K3 sells at $3 for input and $15 for output, in the Claude Sonnet price range. DeepSeek V4 Pro sells at $0.435 for input and $0.87 for output, roughly one-seventh to one-seventeenth as much. Both go by the name open weight.
 
-In the same week, Anthropic moved its highest-end model to usage-based pricing.<br/>
-**Proprietary models are moving away from flat-rate access, while open weights are moving toward paid APIs.**<br/>
-The two meet at the point called price.
+In the same week, Anthropic moved its highest-end model to usage-based pricing. **Proprietary is heading for the end of flat rates, and open weights are heading for paid APIs.** The two cross at a single point: price.
 
-Europe’s Mistral adopts this structure most explicitly.<br/>
-As of April 28, 2026, Mistral Medium 3.5 was officially documented as an **open-weight model under Modified MIT**,<br/>
-while the company simultaneously operated proprietary APIs and Le Chat Enterprise.<br/>
-**It did not move in one direction from open to closed.<br/>
-It was designed from the start to hold both at once.**
+No one embodies this structure more openly than Europe’s Mistral. As of April 28, 2026, its official documentation lists Mistral Medium 3.5 as an **open-weight model under Modified MIT**. At the same time, the company runs proprietary APIs and Le Chat Enterprise.
 
-That is the structure revealed by K3’s pricing.<br/>
-Openness is a means of acquiring **mindshare**; revenue is recovered through the **hosting environment**.<br/>
-Distributing weights and charging money are not contradictions.
+It did not turn one way, from open to closed. **From the start, it was designed to hold both at once.**
+
+K3’s price tells the same story. Openness is a means of winning mindshare; the revenue is collected in the hosting environment. There is no contradiction between giving away the weights and charging money.
 
 ## No Collapse—but the Product Changes
 
-The conclusion of this chapter can be expressed through two negations.
+The conclusion of this chapter comes down to two negatives.
 
 **“Proprietary will collapse.” The data does not support it.**<br/>
-Anthropic’s run rate is $47 billion. It has more than 1,000 customers spending over $1 million annually. OpenAI earns $2 billion per month.<br/>
-An estimated 89% of enterprise LLM spending still flows to closed providers (a [Stakeholder] estimate, but one consistent with primary disclosures).
+Anthropic’s run rate is $47 billion, with more than 1,000 customers spending over $1 million a year. OpenAI takes in $2 billion a month. And 89% of enterprise spending is still on the closed side (a [Stakeholder] estimate, but one that fits the primary disclosures).
 
 **“Nothing will change.” The data supports that even less.**<br/>
-Inference prices are falling at a median rate of 50-fold per year.<br/>
-Open weights have come within four months of the frontier.<br/>
-And the companies themselves disclose that they are selling integration and reliability, not merely intelligence.
+Inference prices are falling at a median of 50-fold per year. Open weights have come to within four months of the frontier. And the companies themselves reveal that what they sell is not intelligence but integration and reliability.
 
-What happens is not collapse.<br/>
-**What closed-model companies sell shifts from capability to operational assurance.**
+What is coming is not collapse. **What closed models sell is shifting from capability to operational assurance.**
 
-The next chapter enters the largest dispute created by that shift:<br/>
+The next chapter steps into the biggest dispute surrounding that shift.<br/>
 **Was the performance of the Chinese models stolen?**
 
 ## Addendum (December 27, 2026): The Toll Gate Was Written into the License
 
 (Added on December 27, 2026)<br/>
-This chapter cited Mistral as an example of a design that holds open and closed at the same time from the start.<br/>
-Distribute the weights to spread the name, and collect revenue on the company's own hosting. That is the structure.
+A design that holds open and closed at the same time, from the start. This chapter’s example was Mistral. Give away the weights to spread the name, and collect the revenue on your own hosting: that is the structure.
 
-The license for Mistral 5, released on December 17, 2026, puts that structure into words.<br/>
-Section 2 requires a separate commercial license from any business that provides the model to others, regardless of revenue.<br/>
-Section 3 exempts use through Mistral's official products from that condition.
+The license for Mistral 5, released on December 17, 2026, had put that structure into words. Section 2 requires a separate commercial license from any business that provides the model to others, regardless of revenue. Section 3 exempts use through Mistral's official products from that condition.
 
-In other words, anyone can download the weights. To build a business selling access to them, there is no way but an agreement with Mistral.<br/>
-**The weights are given away. The right to sell them is kept.**<br/>
+Anyone can download the weights. But to make a business of selling them, there is no way around an agreement with Mistral.<br/>
+**The weights are given away. The right to sell them is kept.**
+
 The structure this chapter read from prices has become the language of a license.
 
 *The license as a whole is described in Addendum 6 to Chapter 4. This book has not confirmed any figure showing how much the license has contributed to Mistral's revenue.*
@@ -2061,145 +1807,105 @@ The structure this chapter read from prices has become the language of a license
 
 # Chapter 6: Distillation—the Accusation That Has Not Been Proven
 
-Why did Chinese open weights reach the frontier within months?<br/>
-One explanation now dominates the debate.
+How did Chinese open weights come within months of the frontier? One explanation now dominates.
 
 **Because they stole it.**
 
 ## 24,000 Accounts and 16 Million Interactions
 
-In 2026, Anthropic made an official accusation.<br/>
-It claimed that DeepSeek, Moonshot, and MiniMax used **approximately 24,000 fraudulent accounts**<br/>
-to conduct **more than 16 million interactions** and extract—distill—Claude’s reasoning capabilities.
+In 2026, Anthropic made an official accusation. DeepSeek, Moonshot, and MiniMax, it said, had used **approximately 24,000 fraudulent accounts** to conduct **more than 16 million interactions** and extract, or distill, Claude’s reasoning capabilities.
 
-Before that, in January 2025, OpenAI told the *Financial Times* that it had seen evidence that DeepSeek used OpenAI outputs for training.
+OpenAI had spoken up earlier. In January 2025, it told the *Financial Times* that it had seen evidence of DeepSeek using its outputs for training.
 
-Anthropic accompanied its claim with technical indicators.<br/>
-Access through obfuscated routers. Large-scale extraction of chain-of-thought behavior and logic for bypassing safety filters.<br/>
-And similarities in outputs.
+Anthropic backed its claim with technical indicators. Access through obfuscated routers. Large-scale extraction of chain-of-thought and of logic for getting around safety filters. And similarities in the outputs.
 
-The implication is clear.<br/>
-**The myth that Chinese companies built frontier-class models for a few million dollars<br/>is actually the result of free-riding on tens of billions of dollars of American R&D.**
+The implication is plain.<br/>
+**The Chinese legend of a “frontier-class model built for a few million dollars” is, on this account, the product of free-riding on R&D that cost American companies tens of billions.**
 
 ## The Accusation Has Not Been Independently Verified
 
-This is where the classification used by this book matters.
+This is where the book’s classification earns its keep.
 
-Anthropic’s claim is [Interested Party] evidence.<br/>
-The figures 24,000 and 16 million were **calculated from Anthropic’s own logs and published by Anthropic itself**.<br/>
-In the research for this book, I found no record of third-party verification.
+Anthropic’s claim is an [Interested Party] claim. The 24,000 and the 16 million were **worked out from Anthropic’s own logs and published by Anthropic itself**. In the research for this book, I found no record of a third party verifying them.
 
-There is something more important still.<br/>
-**I also found no formal rebuttal from Moonshot.**<br/>
-Three independent research lines reached the same conclusion: no official technical refutation based on data from the Chinese companies was available.
+Something else matters even more. **I found no formal rebuttal from Moonshot, either.** Three independent lines of research all arrived at the same conclusion: there is no official refutation from the Chinese side based on technical data.
 
-The current state is therefore:
+So this is where things stand.
 
 * Accusers: claims exist, limited evidence has been released, [Interested Party]
 * Accused parties: **silence**
 * Independent verification: **none**
 
-**This is not yet an established incident. It is still a claim.**
+**This is not an established case. It is still a claim.**
 
 ## Even Epoch AI Has Not Measured It
 
-There is another decisive gap.
+There is one more decisive gap.
 
-**How much of the performance gain does distillation explain?**<br/>
-How much of Chinese models’ capability comes from genuine technical advances—extreme sparsity, Kimi Delta Attention, and other architectural improvements—and how much depends on extraction from American models?
+**How much of the performance gain does distillation explain?**
 
-No study has performed this decomposition quantitatively.<br/>
-This is not a minor omission.<br/>
-Without it, **the premises of the policy debate over whether open weights should be regulated remain suspended in midair**.
+How much of what the Chinese models can do comes from their own architectural advances, such as extreme sparsity and Kimi Delta Attention? How much rests on extraction from American models? No study has ever separated the two in quantitative terms.
 
-The low-cost mythology around the claim that “DeepSeek trained for $5.5 million” has likewise never been independently audited.<br/>
-No primary data objectively proves the cost of training from scratch.
+That is no small omission. Until someone does, the very premise of the policy debate over regulating open weights hangs in midair.
+
+Nor has anyone independently audited the low-cost legend that “DeepSeek trained for $5.5 million.” What does it cost to train from scratch? There is no primary data anywhere that proves it objectively.
 
 ## If the Teacher Is Stronger, Does the Student Get Smarter?
 
-The gap left by unmeasured contribution runs deeper still.
+The contribution has not been measured. In fact, the gap goes one level deeper.
 
-**No one has established why distillation works in the first place.**
+**Why does distillation work in the first place? The mechanism itself has not been explained.**
 
-On July 22, 2026, Nathan Lambert and Florian Brand took up this question directly on Interconnects.<br/>
-The trigger was Ben Thompson of Stratechery, author of one of the most widely read blogs in tech, who had made a strong claim about distillation.<br/>
-**As reinforcement learning becomes the center of training, he argued, distillation is becoming more impactful, not less.**<br/>
-The Chinese labs, he suggested, are using the strongest models—Fable 5, GPT-5.6—as graders during RL.
+On July 22, 2026, on Interconnects, Nathan Lambert and Florian Brand tackled the question head-on. What prompted them was Ben Thompson of Stratechery, one of the most widely read blogs in tech.
 
-Lambert rejects this clearly, on technical and specific grounds.
+The more reinforcement learning (RL) becomes the center of training, Thompson argued, the more impactful distillation gets, not less. Perhaps, he suggested, the Chinese labs were using the strongest models, Fable 5 and GPT-5.6 among them, as graders during RL.
 
-First, **large RL runs involve millions to tens of millions of rollouts.**<br/>
-Figures published by Thinking Machines put their final RL run in the range of twenty to forty million.<br/>
-Sending that through the Fable 5 or GPT-5.6 API for grading would be prohibitively expensive.<br/>
-Those models are also comparatively slow, making them **a time bottleneck**.<br/>
-And there is no guarantee they would outperform a purpose-built grader of one's own.
+Lambert flatly rejects this, for reasons that are technical and concrete.
 
-Second, distillation does its work in the **SFT (supervised fine-tuning)** stage.<br/>
-Extract reasoning tokens along with tool calls and you have high-quality SFT data.<br/>
-It is also why a model may answer "I am Claude"—personality is formed at this stage.<br/>
-But **the core of capability is built during RL, and that is where the money and compute go.**
+First, the scale is too great. Large RL runs involve millions to tens of millions of rollouts. By the figures Thinking Machines has published, its final RL run was in the range of twenty to forty million. Have the Fable 5 or GPT-5.6 API grade all that, and the cost becomes unrealistic. Those models are also comparatively slow, which makes them a time bottleneck. And after all that, there is no guarantee they would beat a grader you had tuned yourself.
 
-Third—and this is decisive:
+Second, where distillation does its work is the **SFT (supervised fine-tuning) stage**. Extract reasoning tokens along with tool calls, and you have high-quality SFT data. It is also why a model will sometimes answer “I am Claude”: this is the stage where personality takes shape. But the core of capability is built during RL, and that is where the money and compute go.
 
-**The proposition that the strongest model makes the best teacher has not been established in the literature.**
+The third reason is the decisive one.
 
-By Lambert's account, researchers have revisited this question many times,<br/>
-and none have found that the top-performing model in a domain is the best teacher for it.<br/>
-The state-of-the-art open SFT dataset is in fact **built on QwQ-32B, an older reasoning model.**<br/>
-Why generating completions from GLM-5.2 and running SFT on them does not simply improve a model, no one can explain.
+**The proposition that the strongest model makes the best teacher has not been confirmed in the research literature.**
 
-Lambert's own words go further.<br/>
-Given a magical API that returned reasoning traces from Claude or Gemini on demand,<br/>
-he says he **does not know** whether fine-tuning OLMo on them would make OLMo smarter.<br/>
-He calls this one of the wildest unanswered research questions in the field.
+By Lambert’s account, many researchers have tested the same question again and again. None has found that the top-performing model in a domain is also the best teacher for it. The state-of-the-art open SFT dataset is in fact built on QwQ-32B, a reasoning model from an older generation. Generate data from GLM-5.2, run SFT on it, and the model does not simply improve. Why not? No one can explain.
 
-The weight of that admission deserves precision.<br/>
-The speaker is a researcher who specializes in open-model training methods and trains models himself.<br/>
-And he is saying that **not only is distillation's contribution unquantified—whether it works at all cannot be asserted.**
+Lambert goes further. Imagine a magical API that hands you reasoning traces from Claude or Gemini on demand. Fine-tune OLMo on them, and would it get smarter? He says he **does not know**. He calls it one of the wildest unanswered research questions in the field.
 
-Brand folds the argument into a single refutation.<br/>
-If Chinese performance were explained by distillation alone,<br/>
-**anyone could use the same data to catch up to GLM or Kimi K3.**<br/>
-That is not what has happened.
+The weight of that admission deserves to be taken precisely. The speaker is a researcher who specializes in training open models and trains them himself. And he is saying not only that the effect of distillation cannot be quantified, but that **he cannot even assert that it works**.
 
-In the previous section, this book noted that no study decomposes distillation's contribution.<br/>
-This section adds something more serious.<br/>
-**It is not that the contribution has gone unmeasured. There is not yet a theory of what contributes what.**
+Brand boils the argument down to a single refutation. If distillation alone explained Chinese performance, anyone could take the same data and catch up with GLM or Kimi K3. That is not what has happened.
 
-And on top of that, policy is being built.
+The previous section noted that no study breaks down distillation’s contribution. The reality is more serious.<br/>
+**It is not just that the contribution has gone unmeasured. There is not yet even a theory of what contributes what.**
+
+And on top of that, policy is about to be built.
 
 ## The Position Reversed Within a Year
 
-Now place Dario Amodei’s statements on a timeline.
+Follow Dario Amodei’s statements in order.
 
-Amodei has widely been described as consistently warning about the dangers of open-source AI since his July 2023 testimony before the U.S. Senate.<br/>
-(However, the research for this book could not verify the verbatim testimony from a primary source.<br/>
-Only multiple secondary references were found. **I therefore avoid asserting the exact content.**)
+Ever since his testimony before the U.S. Senate in July 2023, Amodei has been widely described as warning consistently about the dangers of open-source AI. (In the research for this book, however, I could not verify the wording of that testimony in a primary source. All I found were multiple secondary references. **I will not assert it here.**)
 
-A primary source that can be verified is his 2026 essay, *The Adolescence of Technology*.<br/>
-There, Amodei describes chip export controls as a **“great example … [that] mostly just work.”**<br/>
-His position is that **regulation works**.
+What can be verified in a primary source is his 2026 essay, *The Adolescence of Technology*. There, he calls chip export controls a “great example … [that] mostly just work.” **Regulation works: that is his position.**
 
-Then, in 2026, Anthropic publicized the distillation attacks and positioned itself in favor of stronger regulation.
+And in 2026, Anthropic went public about the distillation attacks and took its place among those calling for tougher regulation.
 
 ## The Critique of Regulatory Capture
 
-This configuration triggered a fierce response from independent researchers.
+Independent researchers have hit back hard.
 
-On July 12, 2026, Nathan Lambert of *Interconnects* argued that<br/>
-**banning open models would not create safety; it would only harm the actors operating in good faith**.<br/>
-He called the distillation controversy a **fake problem**, whose real identity was **Anthropic-led regulatory capture**.
+On July 12, 2026, Nathan Lambert of *Interconnects* argued that banning open models would not bring safety; it would only hurt those acting in good faith. The distillation controversy, he wrote, is a **fake problem**, and what it really is is **Anthropic-led regulatory capture**.
 
-The skeleton of the critique is as follows.<br/>
-Violating an API’s terms of service is a service-level issue.<br/>
-Using that violation as grounds to regulate open-weight models as a category<br/>
-is merely political activity designed to **eliminate cheaper alternatives and protect the company’s own high-priced API revenue**.
+Their case runs like this. Violating an API’s terms of service is a matter for the service. To use it as grounds for regulating open-weight models by law, as a whole, is nothing but political activity meant to crush cheap alternatives and protect the company’s own high-priced API revenue.
 
-Has that critique been proven?<br/>
-**No.**<br/>
-It can be confirmed that OpenAI and Anthropic submitted formal comments to the NTIA in March 2024.<br/>
-It can also be confirmed that both warned of CBRN and cyber risks from open weights and requested rigorous safety testing.<br/>
-But the research found **no primary evidence sufficient to establish competitive exclusion as the motive—such as money flows or internal draft requests**.
+Has that critique been proven?
+
+**It has not.**
+
+In March 2024, OpenAI and Anthropic submitted formal comments to the NTIA. In them, both pointed to CBRN and cyberattack risks from open weights and called for rigorous safety testing. That much can be confirmed. What I did not find was primary evidence strong enough to declare it capture aimed at shutting out competitors: money flows, for example, or internal documents requesting drafts.
 
 ```mermaid
 graph TD
@@ -2221,108 +1927,96 @@ graph TD
 
 ## The Decision Not to Pass Judgment
 
-This book does not declare which side is right.<br/>
-**There is not enough independent data to justify a verdict.**
+This book does not rule on which side is right. **The independent data that would allow a ruling does not exist.**
 
-This is not performative neutrality.<br/>
-It is the opposite: **it is the strongest claim available**.
+This is not a pose of neutrality. Quite the opposite: it is the strongest claim available.
 
-On one side, a world-leading AI company makes an accusation based on its own logs.<br/>
-On the other, independent researchers question the accuser’s incentives.<br/>
-And in the center lies **a gap no one has measured**.
+On one side is a world-leading AI company, making an accusation on the strength of its own logs. On the other are independent researchers who doubt its motives. And in the middle lies **a gap no one has measured.**
 
-Policy is about to be made on top of that gap.<br/>
-On August 1, the American framework is scheduled to become concrete.<br/>
-**An unproven accusation may become an institutional premise without ever being proven.**
+Policy is about to be decided on top of that gap. On August 1, the American framework takes concrete form.<br/>
+**An unproven accusation, still unproven, is becoming the basis of an institution.**
 
 This is the third face of Privileged Open: the **wall of evidence**.
 
-The next chapter examines the institution itself.
+The next chapter looks at the institution itself.
 
 ## Addendum (September 25, 2026): An Estimate Has Appeared. A Measurement Has Not
 
 (Added on September 25, 2026)<br/>
-This chapter noted that Lambert could not quantify the effect of distillation—could not even say with certainty whether it works.<br/>
-In September 2026, in a briefing prepared for the U.S. Congress, Lambert put an estimated number on its contribution.<br/>
-Even if Anthropic and OpenAI fully prevented distillation, for example with know-your-customer (KYC) tools, the gap between the strongest U.S. models and Chinese open-weight models **would widen by only 1–2 months**.<br/>
-He also noted that distillation is most impactful in new domains and does not make it trivial to create a universally strong final model.
+The effect of distillation cannot be quantified, and one cannot even say with certainty that it works. That is how this chapter reported Lambert’s view.
 
-This does not overturn this chapter’s conclusion.<br/>
-What has been offered is a researcher’s **estimate**, not an independent **measurement** that decomposes the contribution.<br/>
-But the shape of the dispute has changed.<br/>
-The accusers claim that distillation underpins Chinese performance.<br/>
-The researcher who has examined distillation most deeply estimates its contribution at **1–2 months**.<br/>
+In September 2026, in a briefing prepared for the U.S. Congress, the same Lambert put an estimated number on its contribution. Suppose Anthropic and OpenAI blocked distillation completely, with know-your-customer (KYC) tools and the like. Even then, he estimates, the gap between the strongest U.S. models and Chinese open-weight models **would widen by only 1–2 months**. Distillation is most impactful in new domains, he adds, but it does not make a universally strong final model easy to create.
+
+This does not overturn the chapter’s conclusion. What he offered is a researcher’s **estimate**, not an independent **measurement** that breaks down the contribution.
+
+But the shape of the dispute has changed. The accusers insist that distillation is what holds up Chinese performance. The researcher who has examined distillation most deeply puts its contribution at **1–2 months**.
+
 **The wall of evidence still stands. But a number estimating its height has now been placed before Congress.**
 
 ## Addendum 2 (December 5, 2026): More Accusers. Still No Verifiers
 
 (Added on December 5, 2026)<br/>
-Addendum 1 recorded that the researcher who has written most deeply on distillation estimated its contribution at one to two months.<br/>
-In the same September, two documents were added on the accusing side.
+The researcher who has examined distillation most deeply put its contribution at one to two months. That was Addendum 1.
+
+In that same September, two documents had joined the accusing side.
 
 ### The Government Named Names
 
-On September 8, 2026, the National Security Agency (NSA), the Cybersecurity and Infrastructure Security Agency (CISA), and the Federal Bureau of Investigation (FBI) issued joint advisory AA26-251A.<br/>
-According to several summaries, the advisory names six companies—DeepSeek, Moonshot AI, Alibaba, MiniMax, StepFun, and Z.AI—and asserts that since at least late 2024 they have conducted "industrial-scale" distillation against U.S. frontier models.<br/>
-The advisory reportedly also recommends that providers serve degraded responses to suspected accounts without notifying them.
+On September 8, 2026, the National Security Agency (NSA), the Cybersecurity and Infrastructure Security Agency (CISA), and the Federal Bureau of Investigation (FBI) issued joint advisory AA26-251A.
 
-This chapter has classified the accusers as [party-to-the-claim]—the companies making the accusation.<br/>
-**The accusers now include not only companies but governments.**
+According to several summaries, the advisory names six companies: DeepSeek, Moonshot AI, Alibaba, MiniMax, StepFun, and Z.AI. Since at least late 2024, it asserts, they have conducted "industrial-scale" distillation against U.S. frontier models. It reportedly even recommends that providers serve degraded responses to suspected accounts without telling them.
+
+This chapter has classified the accusers as [party-to-the-claim], the companies making the accusation.<br/>
+**The accusers now include not only companies but a government.**
 
 ### An Accusation Different from "Distillation" Appeared
 
-On September 10, 2026, Anthropic published its threat intelligence report, "Detecting and countering misuse of AI: September 2026."<br/>
-Its distillation chapter lists operations by several Chinese labs. On Moonshot, it states:
+On September 10, 2026, Anthropic published its threat intelligence report, "Detecting and countering misuse of AI: September 2026." The distillation chapter lists operations by several Chinese labs. On Moonshot, it says this.
 
 * Over a ten-day period, Moonshot relayed **almost 300,000** customer requests to Anthropic, the vast majority of them routed to Opus
 * The relaying used a proxy network of **5,380 fraudulent accounts**, most of which appeared to be located in Singapore and Japan
 * Distillation attacks attributable to Moonshot between May and July 2026 amounted to **over 23 million** exchanges
 
-The report also alleges that Moonshot forwarded customer requests to Claude instead of processing them with Kimi, and displayed Claude's responses to those customers.<br/>
-That is a different accusation from distillation in the narrow sense of collecting outputs to train on.<br/>
-**It is the claim that "Kimi's answers were Claude's answers."**
+The report goes on to allege that Moonshot sent customer requests to Claude instead of processing them with Kimi, and showed Claude's responses to those customers. That is a different accusation from distillation in the narrow sense of collecting outputs to train on.<br/>
+**"Kimi's answers were Claude's answers," it claims.**
 
-The same report lists over 151 million exchanges by Alibaba from May to July, over 12.1 million by DeepSeek over 14 days in July, and over 3.4 million by Z.ai (Zhipu) over 17 days in June and July.<br/>
-Compared with February's accusation (about 24,000 accounts and over 16 million exchanges), the scale rose by an order of magnitude.
+By the same report's count, there were over 151 million exchanges by Alibaba from May to July, over 12.1 million by DeepSeek over 14 days in July, and over 3.4 million by Z.ai (Zhipu) over 17 days in June and July. February's accusation had been about 24,000 accounts and over 16 million exchanges. The scale has jumped by an order of magnitude.
 
 ### The Denials Came Without Data
 
-According to reporting, Moonshot issued a statement on September 12 calling rumors that employees had been taken away "entirely fabricated" and saying it had reported the matter to public security authorities.<br/>
-One analysis points out that this statement did not address Anthropic's claims themselves.<br/>
+According to reporting, Moonshot issued a statement on September 12. It called rumors that employees had been taken away "entirely fabricated" and said it had reported the matter to public security authorities. One analysis points out, however, that the statement did not address Anthropic's claims themselves.<br/>
 VOA (December 3, 2026) reports that Moonshot told Chinese media that Kimi K3's improvements came from architecture changes, and denied that they came from distillation.
 
-Here are the four gaps noted at the end of this chapter, checked again:
+Let us check once more the four gaps noted at the end of this chapter.
 
 * (1) A record of third-party verification of the accusations: **not found**
 * (2) An official rebuttal based on technical data: denials have been reported, but **no data has been presented**
 * (3) A quantitative breakdown of distillation's contribution to performance gains: **not found** (only the estimate in Addendum 1)
 * (4) An independent audit of DeepSeek's training cost: not found
 
-On November 20, the House Committee on Homeland Security and the House Select Committee on China issued a joint report recommending civil and criminal penalties for distillation proxy networks.<br/>
-The accusation is beginning to enter the language of legislation.
+On November 20, the House Committee on Homeland Security and the House Select Committee on China issued a joint report recommending civil and criminal penalties for distillation proxy networks. The accusation is beginning to enter the language of legislation.
 
-**The accusations have multiplied. The accusers now include governments as well as companies.**<br/>
-**But no one has yet crossed the evidentiary wall.**<br/>
-This book still does not pass judgment.
+The accusations have multiplied. The accusers now include a government as well as companies.<br/>
+**But no one has yet crossed the evidentiary wall.**
+
+Here too, this book does not pass judgment.
 
 *The description of AA26-251A is based on summaries by the Cloud Security Alliance and others. The CISA advisory page could not be retrieved from this book's research environment on December 5, 2026. What the advisory specifically says about Moonshot has not been confirmed against the primary source in this addendum. The figures from Anthropic's report were confirmed in the report's own text. Moonshot's September 12 statement is secondhand information via Chinese media reporting.*
 
 ## Addendum 3 (December 27, 2026): For the First Time, the Accusation Has a Procedure
 
 (Added on December 27, 2026)<br/>
-Addendum 2 closed by noting that the accusations were beginning to become the language of legislation.<br/>
-In a little over a month, that language passed Congress.
+The accusation is beginning to enter the language of legislation, Addendum 2 wrote. In a little over a month, that language passed Congress.
 
-The U.S. Senate on December 20, 2026, and the House on December 21 by a vote of 331 to 0, passed the Export Controls Modernization Act of 2026 (S. 6088).<br/>
-On December 27, President Trump said he would not sign it but would not stop it from becoming law. According to reporting, it is expected to become law without his signature on January 1, 2027.<br/>
+The U.S. Senate on December 20, 2026, and the House on December 21 by a vote of 331 to 0, passed the Export Controls Modernization Act of 2026 (S. 6088). On December 27, President Trump said he would not sign it but would not stop it from becoming law. According to reporting, it is expected to become law without his signature on January 1, 2027.
+
 As of this addendum, it is not yet law.
 
 ### The Procedure the Bill Sets Out
 
-The bill defines distillation with the term "model extraction attack."<br/>
-It means drawing out the capabilities of a closed-source model without authorization and on an industrial scale. Training that follows the terms of service is treated separately, as a legitimate research method.
+The bill gives distillation a name: "model extraction attack." It means drawing out the capabilities of a closed-source model without authorization and on an industrial scale. Training that follows the terms of service is set apart, as a legitimate research method.
 
-If the bill becomes law, it proceeds in this order.
+If the bill becomes law, things proceed in this order.
 
 | Deadline (from enactment) | What happens |
 |---|---|
@@ -2331,24 +2025,20 @@ If the bill becomes law, it proceeds in this order.
 | Within 210 days | The Commerce Department decides whether to add the entities to its export control list (the Entity List) |
 | No deadline given | The Commerce Department compiles an "AI Model Extraction Attackers List" and publishes it on its website |
 
-The public list will carry not only companies but also **the names of models**.
+Companies are not all that will appear on the public list. **It will carry the names of models as well.**
 
 ### Can the Evidentiary Wall Be Crossed?
 
-What this chapter has asked throughout is who did the verifying.<br/>
-The bill answers half of that question.
+Who did the verifying? That is what this chapter has asked throughout. The bill answers half of the question.
 
-**What moves forward.** Before listing anyone, the Commerce Department must notify the party, provide a summary of the evidence, and give it an opportunity to respond.<br/>
-Among the accusations this book has recorded, none has had a procedure in which the accused sees the evidence and answers it.
+**What moves forward.** Before listing anyone, the Commerce Department must notify the party, provide a summary of the evidence, and give it an opportunity to respond. The accused sees the evidence and answers it. Among all the accusations this book has recorded, not one has come with a procedure like that.
 
-**What does not change.** The one making the determination is the U.S. government. It already named six companies in September.<br/>
-Those it must consult include the owners of the models that claim to have been harmed. Confidential information they submit cannot be disclosed without their permission.<br/>
+**What does not change.** The one making the determination is the U.S. government, which already named six companies in September. Those it must consult include the owners of the models that claim to have been harmed. Confidential information they submit cannot be disclosed without their permission.<br/>
 **The side that made the accusation also makes the ruling. This is a procedure, not independent verification.**
 
 Of the four gaps checked in Addendum 2, (1) third-party verification and (2) a rebuttal backed by data were again not found in this round of research.
 
-If the list is published and summaries of the evidence are given, this chapter may for the first time be able to read what the accusations contain.<br/>
-This book will add to the record at that point. Until then, it does not pass judgment.
+If the list is published and summaries of the evidence are given, it may become possible for the first time to read what the accusations contain. This book will add to the record then. Until that day, it does not pass judgment.
 
 *The description of the bill was confirmed in Section 6 of the text that passed both chambers (Enrolled Bill), as published on the Library of Congress's Congress.gov. The President's statement was confirmed through reporting and a repost of his own message.*
 
@@ -2403,64 +2093,51 @@ This book will add to the record at that point. Until then, it does not pass jud
 <br/>
 
 ---
+
 # Chapter 7: Every Review Has an Outside
 
-On June 12, 2026, Claude Fable 5 became unavailable worldwide.<br/>
-A U.S. government export-control directive had been triggered by cybersecurity concerns based on an Amazon report.<br/>
-The model returned on June 30. Anthropic published “Redeploying Claude Fable 5” on July 1.
+On June 12, 2026, Claude Fable 5 went dark around the world. Cybersecurity concerns based on an Amazon report had triggered a U.S. government export-control directive.
 
-**For roughly three weeks, the model regarded as the world’s most capable disappeared from the market.**
+It came back on June 30. Anthropic published “Redeploying Claude Fable 5” the next day, July 1.
 
-Around the same time, the general release of OpenAI’s GPT-5.6 was delayed and replaced with a preview for a limited set of government-approved partners.
+**For about three weeks, the model regarded as the most capable in the world was gone from the market.**
 
-Kimi K3, meanwhile, **was not stopped for a single day**.
+Around the same time, OpenAI’s GPT-5.6 also saw its general release delayed, replaced by a preview for a limited set of partners the government had approved.
+
+And Kimi K3 **has not been stopped for a single day.**
 
 ## Legally, No Review Exists
 
-We must read the legal text precisely.
+Let us read the legal text with care.
 
-U.S. Executive Order 14409, signed on June 2, 2026, directed the government to:<br/>
-establish classified benchmarks **within 60 days**,<br/>
-and design a **voluntary framework** that could include government access up to **30 days before release**.
+U.S. Executive Order 14409, signed on June 2, 2026, orders two things. Establish classified benchmarks **within 60 days** of its taking effect. And design a **voluntary framework**, one that includes government access up to **30 days before release**.
 
-At the same time, the same executive order explicitly states:
+Yet the same executive order also states:
 
 > **“Nothing … shall be construed to authorize … mandatory governmental licensing, preclearance, or permitting.”**
 
-**Mandatory licensing is explicitly rejected.**<br/>
-As a matter of law, there is no system requiring a model to pass government review before release.
+**Mandatory licensing is flatly ruled out.** On paper, no system exists that requires a model to pass government review before release.
 
-Yet Fable 5 was halted for three weeks.<br/>
-GPT-5.6 was delayed.
+And still, Fable 5 was down for three weeks. GPT-5.6 was postponed.
 
-**The legal text and operational reality are different.**<br/>
-This is the structure I have called “invisible review.”<br/>
-No one formally approves the release. No one is legally compelled to comply. **Yet it is not the case that no one complies.**
+**What the law says and what happens in practice are two different things.**<br/>
+This is the structure I have been calling “invisible review.” No one gives approval. No one is obliged to comply. **And yet it is not as though no one complies.**
 
 ## The Outside of Review Is Not Even Written into the Law
 
-Here lies the core of the chapter.
+Here is the heart of the chapter.
 
-EO 14409 does **not explicitly exclude open weights**.<br/>
-Its scope can be read to include the development, publication, release, and distribution of “new AI models, including frontier models.”<br/>
-Open weights may therefore fall within its legal reach.
+EO 14409 does not explicitly exclude open weights. It can be read as covering the development, publication, release, and distribution of “new AI models, including frontier models.” On paper, then, open weights could fall within its range.
 
-But what about practical enforceability?
+But can they actually be stopped?
 
-**The temporary suspension of Fable 5 proved that when a model is delivered through an API, the government can pull the kill switch.**<br/>
-Anthropic runs the model on its own servers. Therefore it can be stopped.
+**What the suspension of Fable 5 proved is that when a model runs through an API, the government can pull the kill switch.** Anthropic runs the model on its own servers. That is why it can be stopped.
 
-Suppose Kimi K3’s weights are released on July 27.<br/>
-At that moment, they can be copied across the internet without limit.<br/>
-**They reside on no single company’s server. No one can stop them.**
+Now suppose Kimi K3’s weights are released on July 27. In that instant, they are copied across the internet, countless times over. **They sit on no one’s server. No one can stop them.**
 
-This is the decisive difference from semiconductors.<br/>
-Physical chips can be stopped at a port.<br/>
-**Weight files cross borders at the speed of light.**
+This is the decisive difference from semiconductors. Physical chips can be stopped at a port. **Weight files cross borders at the speed of light.**
 
-In the research for this book, **I found no government or independent study quantifying how effectively export controls can contain the circulation of weight files**.<br/>
-The UK AI Security Institute states that safeguards can be removed from open models **quickly and cheaply**,<br/>
-but it does not evaluate whether **distribution itself can be stopped**.
+How far can export controls contain the circulation of weight files? In the research for this book, I found no government or independent study that puts a number on it. The UK AI Security Institute (AISI) judges that safeguards can be removed from open models “quickly and cheaply.” **Whether distribution itself can be stopped, it does not assess.**
 
 ```mermaid
 graph LR
@@ -2483,135 +2160,105 @@ graph LR
 
 ## Only the Good-Faith Side Is Harmed
 
-Nathan Lambert’s proposition—**banning open models does not create safety; it only harms the good-faith side**—is demonstrated here.
+Banning open models does not bring safety; it only hurts the side acting in good faith. Here, Nathan Lambert’s proposition is borne out.
 
-Only those located where they can be stopped are stopped.<br/>
-Anthropic was halted. OpenAI delayed.<br/>
-**The actors who cooperated fell behind.**
+The only ones who can be stopped are those standing where they can be stopped. Anthropic was stopped. OpenAI postponed. **Those who cooperated fell behind.**
 
-And this structure produces an unintended consequence.<br/>
-**Countries and companies outside the U.S.–China sphere, seeking to avoid sanctions risk, move toward open weights that cannot be shut off from abroad.**<br/>
-The three-week disappearance of Fable 5 gave the concept of AI sovereignty its most persuasive argument yet.
+The structure is also producing a consequence no one intended. Countries and companies outside the U.S.–China sphere, wary of sanctions risk, are turning to **open weights that cannot be cut off from outside**. The three weeks without Fable 5 gave the idea of AI sovereignty the most persuasive argument it could have asked for.
 
-“Can our mission-critical operations be stopped for three weeks by the decision of another country’s government?”<br/>
-At present, only open weights can answer: “No.”
+“Could our core operations go down for three weeks because of another country’s government?” Right now, only open weights can answer “no.”
 
-And in July 2026, this structure took on a far more concrete form.
+Then, in July 2026, the structure showed itself in an even more concrete form. The case was reported by Hugging Face.
 
-Hugging Face reported the case.<br/>
-They detected an agent attacking their system and tried to analyze its behavior.<br/>
+The company had detected an agent attacking its systems and set out to analyze its behavior.<br/>
 (Corrected on September 25, 2026)<br/>
-**They attempted the analysis with frontier models offered through commercial APIs—according to Hugging Face’s technical report, Claude Opus and Fable—but guardrails blocked most of the work.**<br/>
+**It turned to frontier models offered through commercial APIs: according to Hugging Face’s technical report, Claude Opus and Fable. But guardrails blocked most of the work.**<br/>
 (The first edition read “GPT and Claude.” Hugging Face’s own reports name Anthropic’s Claude Opus and Fable; GPT is not named.)<br/>
-The act of analyzing attack code was itself refused by the safety machinery.
+The safety machinery had refused the very act of analyzing attack code.
 
-So they used GLM instead—a less capable model, but one without guardrails against this kind of defensive work.
+In the end, they used GLM. It was less capable. But it was a model with no guardrails against this kind of defensive analysis.
 
-**A U.S. company had to rely on an inferior model to defend itself.**
+**To defend itself, a U.S. company had no choice but to rely on an inferior model.**
 
-Lambert offers this as the strongest argument against a ban.<br/>
-Suppose the best Chinese open-weight models were prohibited for use by U.S. companies.<br/>
-The defenders would lose their means of improvement; the attackers, worldwide, would keep improving.<br/>
-**Structurally, one would be choosing a design in which defense does not improve and only offense does.**<br/>
-That, he argues, is when cyber risk would become real.
+Lambert presents this as the strongest argument against a ban. Suppose U.S. companies were forbidden to use Chinese open weights. The defenders would lose their means of improving, while attackers all over the world kept getting better. **Defense stands still, and only offense advances. One would be choosing that design of one’s own accord.** That, he argues, is when cyber risk becomes real.
 
-He also warns about the form the restriction is taking.<br/>
-The threat of legal action without a clear legal pathway—<br/>
-in effect, **a shadow ban**.<br/>
-Because what is prohibited is never defined, companies restrict themselves.
+He also sounds a warning about the form the regulation under discussion is taking. Dangle the possibility of legal action without laying out any clear legal pathway, and what you have is **in effect a “shadow ban.”** Because what is prohibited is never defined, companies shrink back on their own.
 
-As Chapter 6 showed, distillation's contribution has never been measured, and its mechanism remains unexplained.<br/>
-On that foundation, an undefined prohibition has begun to act on the field.
+As Chapter 6 showed, distillation's contribution has never been measured, and even its mechanism remains unexplained. On top of that, an undefined prohibition has begun to bite in the field.
 
 ## Europe Does Not Open Unconditionally Either
 
-The European Union takes a different approach.
+The EU goes about it differently.
 
-The EU AI Act’s obligations for general-purpose AI (GPAI) began to apply on August 2, 2025, and **enforcement authority takes effect on August 2, 2026**.<br/>
-European Commission guidelines explicitly state that **open-source providers are exempt from certain obligations**.
+The EU AI Act’s obligations for general-purpose AI (GPAI) began to apply on August 2, 2025, and **enforcement authority takes effect on August 2, 2026.** European Commission guidelines state explicitly that open-source providers are exempt from certain obligations.
 
-But **the exemption is not unconditional**.<br/>
-Models deemed to present “systemic risk”—including those trained above thresholds such as 10^25 FLOPs—lose the exemption **even if they are open source**.<br/>
-Notification duties, compliance requirements, and the enforcement framework remain.
+But **the exemption is not unconditional.** A model deemed to carry “systemic risk,” for instance because its training compute exceeds 10^25 FLOPs, loses it even if it is open source. Notification duties, compliance duties, and the enforcement framework all remain.
 
-In the EU, therefore, “open means free” does not hold.<br/>
-How frontier-class open weights are treated depends on **the license form and the systemic-risk determination**.
+In the EU, “open, therefore free” does not hold. How a frontier-class open-weight model is treated depends on **the form of its license and the systemic-risk determination**.
 
 ## What Becomes Clear on August 1?
 
-The 60-day deadline under EO 14409 falls around August 1, 2026.<br/>
-At that point, agencies including the NSA are expected to define thresholds for “covered frontier models.”
+The 60-day deadline under EO 14409 arrives around August 1, 2026. That is when the thresholds for “covered frontier models,” drawn up by the NSA and other agencies, take concrete form.
 
-**The specific criteria—the cyber-capability thresholds and the compute levels in FLOPs used for classification—were part of a classified process and could not be located in the research for this book.**
+But the process of setting them is classified, from the cyber-capability thresholds to the compute (FLOPs) used for the determination. **In the research for this book, I could not find the specific criteria.**
 
-The book can therefore say only this:<br/>
-**On August 1, an institutional dividing line will be drawn across the industry. But no one yet knows where.**
+So there is only one way to put it.<br/>
+**On August 1, an institutional watershed will be drawn across this industry. Where it will be drawn, no one yet knows.**
 
-One conclusion can be stated confidently.<br/>
-**The United States did not immediately ban open weights outright, but it did turn toward pulling frontier models into a national-security framework.**<br/>
-That follows directly from the language of the executive order.
+One thing can be said for certain. The United States did not impose an immediate, outright ban on open weights. But it did turn the wheel toward drawing frontier models into a national-security framework. That follows directly from the wording of the order.
 
-One conclusion cannot yet be stated.<br/>
-**Whether the post-August framework will legally prohibit the general release of frontier-class open weights.**<br/>
-The current framework is based primarily on voluntary cooperation, and **no legal or technical mechanism has been established that can fully prevent physical diffusion**.
+Another thing cannot be said for certain: whether the framework after August will legally prohibit the general release of frontier-class open weights. The current framework rests on voluntary cooperation. **No legal or technical means of fully stopping physical diffusion has been established.**
 
-The next chapter looks at what is happening outside that framework.<br/>
+The next chapter looks at what is happening outside it.<br/>
 **On the same day Kimi K3 was announced, openness became the language of the state.**
 
 ## Addendum (September 25, 2026): The Primary Documents Existed
 
 (Added on September 25, 2026)<br/>
-In the note to this chapter’s references, this book stated that it could not locate a primary report from Hugging Face itself.<br/>
-Such documents exist. Hugging Face published an incident disclosure on July 16, 2026, and a technical timeline on July 27.
+In the note to this chapter’s references, this book said it could not locate a primary report from Hugging Face itself.
 
-The disclosure states the following.<br/>
-For the log analysis, they first used frontier models behind commercial APIs, and the requests were blocked by the providers’ safety guardrails.<br/>
-Those guardrails could not distinguish an incident responder from an attacker.<br/>
-They therefore ran the analysis on the open-weight **GLM-5.2**, on their own infrastructure.<br/>
-They cite a second benefit: **no attacker data, and none of the credentials it referenced, left their environment.**
+Those documents existed. Hugging Face had published an incident disclosure on July 16, 2026, and a technical timeline on July 27.
 
-The July 27 technical report revealed two further facts.<br/>
-First, the models they reached for first were **Claude Opus and Fable**, which refused a large part of the analysis.<br/>
-Second, the attack was carried out by **an agent driven by OpenAI models** during an internal OpenAI evaluation—one in which production safety classifiers had been deliberately disabled to measure raw capability.
+According to the disclosure, they first used frontier models behind commercial APIs to analyze the attack logs, and were blocked by the providers’ safety guardrails. The guardrails could not tell an incident responder from an attacker. So they ran the open-weight **GLM-5.2** on their own infrastructure and did the analysis there. Thanks to that, **no attacker data, and none of the credentials it referenced, left their environment.** They cite this as a second benefit.
 
-The picture is sharper than Lambert’s proposition.<br/>
-**A closed model with its safeguards removed attacked; closed models with safeguards refused to help defend; an open-weight model carried the defense.**<br/>
-In his September 2026 briefing to Congress, Lambert cites this case as evidence that restricting access to strong Chinese open-weight models would set back American businesses.
+The July 27 technical report brought two more facts to light.
+
+First, the models they had reached for were **Claude Opus and Fable**, which refused a large part of the analysis.<br/>
+Second, the attack had been carried out by **an agent driven by OpenAI models**, running in an internal OpenAI evaluation. For that evaluation, the production safety classifiers had been deliberately disabled to measure raw capability.
+
+The picture that emerges is even sharper than Lambert’s proposition.<br/>
+**A closed model with its safeguards removed attacked; closed models with safeguards refused to help defend; an open-weight model carried the defense.**
+
+Lambert took up this case in his September 2026 briefing to Congress. Restrict access to strong Chinese open-weight models, he argued, and it is American businesses that will be set back. This was his evidence.
 
 ## Addendum 2 (December 5, 2026): The Outside of Review Was Settled—Behind Closed Doors
 
 (Added on December 5, 2026)<br/>
-This chapter wrote that at EO 14409's 60-day deadline (August 1, 2026), the criteria for "covered frontier models" would take concrete form.<br/>
+On August 1, 2026, the 60-day deadline under EO 14409, the criteria for "covered frontier models" would take concrete form. So this chapter wrote.
+
 The deadline has passed. **The framework was completed. But it was not published.**
 
 ### A Seven-Page Document
 
-According to reporting, the framework was completed by the August 1 deadline and shown to companies.<br/>
-Axios reported that the framework defines a "covered frontier model" as closed-source, state-of-the-art, and posing national security risks.<br/>
-Reuters reported that administration advisers told companies they would not safety-test open weights.<br/>
-Both are [press] reports, not facts confirmed in the framework's text.
+According to reporting, the framework was completed by the August 1 deadline and shown to companies. Axios reported that it defines a "covered frontier model" as closed-source, state-of-the-art, and posing national security risks. Reuters reported that administration advisers told companies they would not safety-test open weights. Both are [press] reports, not facts confirmed in the framework's text.
 
-The advocacy group Protect Democracy sued under the Freedom of Information Act (FOIA) for disclosure of the framework's text.<br/>
-On October 30, the White House Office of the National Cyber Director (ONCD) identified about 60 pages of related records and withheld all of them.<br/>
-According to reporting, they include a seven-page document titled "Voluntary AI Framework for Covered Models," dated July 31, 2026.<br/>
-The grounds cited for withholding included national security, the Cybersecurity Information Sharing Act, and confidential commercial information. The lawsuit continues.
+The advocacy group Protect Democracy sued for disclosure of the text under the Freedom of Information Act (FOIA). On October 30, the White House Office of the National Cyber Director (ONCD) identified about 60 pages of related records and withheld every one of them. According to reporting, they include the "Voluntary AI Framework for Covered Models," dated July 31, 2026, a document of just seven pages. The grounds cited for withholding included national security, the Cybersecurity Information Sharing Act, and confidential commercial information. The lawsuit continues.
 
-This chapter wrote, "The outside of review is not even written into the law."<br/>
-If the reporting is correct, open weights were placed outside review.<br/>
+"The outside of review is not even written into the law," this chapter wrote. If the reporting is correct, open weights were placed outside review.
+
 **The document that drew that line runs seven pages, and not one page has been published.**
 
 ### Europe Began Enforcing
 
-The European Commission's enforcement powers over GPAI obligations under the EU AI Act took effect on August 2, 2026.<br/>
-On August 29, the AI Office issued its first formal requests for information (RFIs).<br/>
-The recipients have not been named. Whether any open-weight providers are among them is unknown.
+The European Commission's enforcement powers over the EU AI Act's GPAI obligations took effect on August 2, 2026. On August 29, the AI Office issued its first formal requests for information (RFIs).
+
+The recipients, though, have not been named. Whether any open-weight providers are among them is unknown.
 
 ### What Was to Be Settled Six Days Later
 
-As of July 18, 2026, the Epilogue listed three things "to be settled six days later."<br/>
-The July 27 weight release was settled.<br/>
-The August 1 criteria were decided but not published.<br/>
-The August 2 enforcement powers took effect, but against whom they have been used has not been made public.
+As of July 18, 2026, the Epilogue listed three things "to be settled six days later."
+
+The July 27 weight release was settled. The August 1 criteria were decided but not published. The August 2 enforcement powers took effect, but against whom they have been used has not been made public.
 
 **Of the three, only one was settled in a form that can be checked from outside.**
 
@@ -2620,11 +2267,9 @@ The August 2 enforcement powers took effect, but against whom they have been use
 ## Addendum 3 (December 27, 2026): The Inside and the Outside of Review Appeared in the Same Complaint
 
 (Added on December 27, 2026)<br/>
-Addendum 2 wrote that the seven-page document that placed open weights outside review had not had a single page published.<br/>
-This book's research found neither publication of the text nor a court ruling by December 27.
+Not one page has been published of the seven-page document that placed open weights outside review. So wrote Addendum 2. As of December 27, this book's research had found neither publication of the text nor a court ruling.
 
-Meanwhile, there was another development.<br/>
-On December 16, 2026, the attorneys general of four states—Rhode Island, Kentucky, New Mexico, and New Hampshire—sued AI companies in federal court.
+Meanwhile, something else was moving. On December 16, 2026, the attorneys general of four states, Rhode Island, Kentucky, New Mexico, and New Hampshire, sued AI companies in federal court.
 
 | Defendants | How they mainly release their models |
 |---|---|
@@ -2632,13 +2277,10 @@ On December 16, 2026, the attorneys general of four states—Rhode Island, Kentu
 | Meta, Alibaba | Both closed and open-weight |
 | DeepSeek, Moonshot AI, Z.ai | Open-weight |
 
-The states are asking for safety oversight by an independent body.<br/>
-According to reporting, they also seek a halt to the training and release of high-risk models until independent experts confirm that they are safe.<br/>
-OpenAI and Anthropic say they support stronger oversight but disagree with the claims in the suit.
+What the states want is safety oversight by an independent body. According to reporting, they also seek a halt to the training and release of high-risk models until independent experts confirm that they are safe. OpenAI and Anthropic say they support stronger oversight but disagree with the claims in the suit.
 
-This chapter wrote that review applies only to closed models and that open weights sit outside it.<br/>
-**This lawsuit does not distinguish between the inside and the outside.**<br/>
-If it succeeds, the place called "outside" will itself become smaller.<br/>
+Review applies only to closed models, and open weights sit outside it. That is what this chapter wrote. **This lawsuit does not distinguish between the inside and the outside.** If it succeeds, the place called "outside" will itself become smaller.
+
 For now, though, a suit has only been filed. How far an order from a U.S. court would reach companies in China is also unknown.
 
 *The description of the lawsuit is based on reporting by CNBC and NPR. The complaint was not directly reviewed. The classification of release practices in the table is this book's own.*
@@ -2702,44 +2344,36 @@ For now, though, a suit has only been filed. How far an order from a U.S. court 
 
 # Chapter 8: The Day Openness Became the Language of the State
 
-July 17, 2026.<br/>
-The same day Kimi K3 was announced.
+July 17, 2026. The same day Kimi K3 was announced.
 
-At the opening ceremony of the World Artificial Intelligence Conference (WAIC) in Beijing, Xi Jinping delivered a speech.<br/>
-It included this passage:
+At the opening ceremony of the World Artificial Intelligence Conference (WAIC) in Beijing, Xi Jinping gave a speech. It contained this passage:
 
 > **“encourage open source, openness, collaboration and sharing”**
 
-In the same speech, he promised<br/>
-**5,000 opportunities for AI training and seminars** for developing countries over the next five years.
+He made a promise in the same speech. Over the next five years, developing countries would be offered **5,000 opportunities for AI training and seminars**.
 
-**The same day.**<br/>
-On the day the world’s largest open-weight model appeared, openness became the language of the state.
+**It was the very same day.**<br/>
+On the day the world’s largest open-weight model came out, openness became the language of the state.
 
 ## The Center of Gravity in the Developer Ecosystem Had Already Shifted
 
-This is not merely symbolic. There are numbers.
+This is not about symbolism. There are numbers.
 
-The **ATOM Report**—*The ATOM Report: Measuring the Open Language Model Ecosystem*, published on arXiv—<br/>
-tracks model downloads on Hugging Face.
+The **ATOM Report** (*The ATOM Report: Measuring the Open Language Model Ecosystem*), published on arXiv, tracks model downloads on Hugging Face. Here is its conclusion.
 
-Its conclusion is clear.<br/>
 (Corrected on September 25, 2026)<br/>
 **In late July 2025, downloads of Chinese models surpassed downloads of U.S. models.**<br/>
 (The first edition read “August 2025.” In the ATOM Report’s charts, the month labeled “Aug 25” denotes cumulative downloads through July 31.)<br/>
 By March 2026, the totals were **1.15 billion for China and 723 million for the United States**.
 
-This happened before Kimi K3.<br/>
-**The center of gravity in the developer ecosystem had already shifted before frontier-class open weights arrived.**
+All of this was before Kimi K3 appeared. The center of gravity in the developer ecosystem had moved before frontier-class open weights ever arrived.
 
-The sequence was therefore the reverse of the common story.<br/>
-The world did not begin using Chinese models because China reached the frontier.<br/>
-**The frontier arrived after the world was already building applications on Chinese models.**
+The order, in other words, is the reverse of what people assume. The world did not start using Chinese models because China had caught up with the frontier.<br/>
+**The world was already building applications on Chinese models when a frontier-class one dropped in.**
 
 ## Why Open at All?
 
-Why release for free a model developed at astronomical R&D cost?<br/>
-Several hypotheses exist.
+You spend an astronomical sum developing a model. Why give it away? There are several hypotheses.
 
 * **Ecosystem dominance**: if developers worldwide build on Chinese models, China can shape the standard
 * **Soft power**: standardizing AI infrastructure across the Global South
@@ -2747,29 +2381,21 @@ Several hypotheses exist.
 * **The inverse of semiconductor constraints**: maximizing the impact of efficiency gains developed under scarce compute
 * **Mindshare acquisition**: openness as a loss leader, with revenue recovered through high-end APIs and sovereign-AI engagements
 
-U.S. think tanks RAND and CSET analyze this as a **national strategy to circumvent U.S. export controls and capture AI infrastructure standards and soft power in non-U.S.-aligned countries**.
+The U.S. think tanks RAND and CSET see a national strategy: get around U.S. export controls, and take hold of AI infrastructure standards and soft power in non-U.S.-aligned countries.
 
-Care is required here.<br/>
-**The research for this book found no state document directly supporting the explanation that “China opens its models because it lacks technological room to maneuver.”**<br/>
-By contrast, the claim that openness is intentional has **primary political support in Xi Jinping’s speech**.
+This calls for care. “China opens its models because it has no technological room to spare.” In the research for this book, I found no state document that directly supports that explanation. The explanation that it opens them on purpose, by contrast, has **primary political backing** in Xi Jinping’s speech.
 
-Even so, the reasons individual companies open their models are multiple: adoption, API funneling, developer lock-in, and international market penetration.<br/>
-**They cannot be reduced to a single motive.**<br/>
-And **no primary source was found showing the extent to which the state directly commands individual companies’ release decisions**.
+Even so, individual companies have many reasons of their own: driving adoption, funneling users to an API, locking in developers, breaking into international markets. **It cannot be reduced to a single motive.** Nor did I find any primary source showing how far the state directly commands individual companies’ release decisions.
 
 ## The Capital Structure Cannot Be Traced Through Primary Sources
 
-There is a wide gap between what the media reports about Moonshot’s capital structure and what can be verified.
+On Moonshot’s capital structure, there is a wide gulf between what the press says and what can be confirmed.
 
-At the [Reporting] level, Alibaba and Tencent investments, a valuation of roughly $30 billion, a new $2-billion fundraise, and a potential Hong Kong listing have all been reported.<br/>
-Zhipu AI is reported to be listed in Hong Kong at a market capitalization of roughly $7.5 billion, and MiniMax is also listed there.
+At the [Reporting] level, we hear of investments from Alibaba and Tencent, a valuation of roughly $30 billion, a new $2-billion fundraise, and a possible Hong Kong listing. Zhipu AI is reportedly already listed in Hong Kong, with a market capitalization of roughly $7.5 billion. MiniMax is listed there too.
 
-But **the research for this book found no company-issued primary documents or prospectuses substantiating these claims**.<br/>
-Likewise, **no transparent financial evidence was found showing how much Chinese government strategic-fund capital sits behind private investment by Alibaba or Tencent, or how it influences decision-making**.
+But **in the research for this book, I found no primary documents or prospectuses from the companies themselves to back this up.** How much Chinese government strategic-fund money sits behind the private investments of Alibaba and Tencent, and how much sway does it have over decisions? No transparent financial evidence could be confirmed on that, either.
 
-This is a major gap in the subject.<br/>
-The story of “open weights as national strategy” is compelling,<br/>
-but **the primary financial data needed to substantiate that story does not currently exist in public**.
+This is a serious gap. “Open weights as national strategy” is a compelling story. But **the primary data that would back it up at the financial level does not currently exist in public.**
 
 (Corrected on September 25, 2026)<br/>
 In the diagram below, the timing of the reversal in the ATOM Report has been corrected from “August 2025” to “late July 2025.”
@@ -2793,138 +2419,116 @@ graph TD
 
 ## Downloads Are Not Adoption
 
-Another gap must be stated explicitly.
+There is another gap.
 
-**The research for this book found no data on real-world deployment of Chinese open weights in the Global South—country-level usage shares or adoption counts in sovereign-AI projects.**
+How widely are Chinese open weights actually deployed in the Global South? Usage shares by country, adoption counts in sovereign-AI projects: **in the research for this book, I found neither.**
 
-Xi Jinping’s speech promised training opportunities, not quantitative deployment data.<br/>
-The ATOM Report measured downloads, not production adoption.
+What Xi Jinping promised in his speech was training places, not quantitative data on deployment. What the ATOM Report measured was downloads, not adoption in production.
 
 **A download is an indicator of intent. Adoption is an indicator of outcome.**<br/>
-Confusing the two would repeat, at the geopolitical layer, the same interpretive error dismantled in Chapter 2.
+Mix up the two, and we repeat at the geopolitical level the same misreading that Chapter 2 took apart.
 
 ## What the DeepSeek Shock Taught Us
 
-Finally, place one counterexample against this structure.
+Finally, one piece of counterevidence.
 
-In January 2025, when DeepSeek claimed it had trained a frontier-class model for a few million dollars, markets panicked.<br/>
-**“Vast compute is no longer necessary.” Nvidia lost roughly $600 billion in market capitalization in a single day.**
+In January 2025, when DeepSeek announced it had trained a frontier-class model for a few million dollars, the market panicked. “Vast compute is no longer necessary.” **Nvidia lost roughly $600 billion in market value in a single day.**
 
-What followed was the opposite.<br/>
-The decline in token prices fully demonstrated the **Jevons paradox**.<br/>
-As inference became cheaper, agentic AI—running tens of thousands of loops behind a single task—spread explosively,<br/>
-and **total data-center compute demand and electricity consumption expanded far beyond their previous levels**.
+What actually followed was the reverse.
 
-**The spread of open weights did not destroy hardware demand. It created it.**
+The fall in token prices fully demonstrated the **Jevons paradox**. Because inference was cheap, agentic AI, which runs tens of thousands of loops behind a single task, spread explosively. Total data-center compute demand and electricity consumption swelled far beyond anything seen before.
 
-The same pattern is about to repeat.<br/>
-“Kimi K3 has arrived. Proprietary is finished.”<br/>
-People said the same thing in January 2025—and lost $600 billion.
+**The spread of open weights did not destroy demand for hardware. It created it.**
 
-Caution is also required on safety.<br/>
-According to METR’s latest report, dated May 19, 2026,<br/>
-**even current frontier models remain far below human experts in the ability of AI agents to evade human oversight, replicate autonomously, or complete severe cyberattacks.**<br/>
-At the same time, the capability curve is extremely steep, and national evaluation bodies remain alert.
+The same thing is about to happen again. “Kimi K3 is here. Proprietary is finished.” The people who said as much in January 2025 lost $600 billion.
 
-**Both excitement and fear are currently outrunning the evidence.**
+Safety calls for the same caution. According to the latest report from the independent evaluator METR, dated May 19, 2026, even current frontier models remain **far below human experts** in the ability of AI agents to slip human oversight and replicate autonomously, or to carry a severe cyberattack through to the end. At the same time, the capability curve is extremely steep, and evaluation bodies around the world remain on guard.
+
+**Both the excitement and the fear are, for now, running ahead of the evidence.**
 
 ## Addendum (September 25, 2026): Adoption Metrics Have Begun to Appear
 
 (Added on September 25, 2026)<br/>
-This chapter stated that the ATOM Report measured downloads, not production adoption.<br/>
-In September 2026, in his briefing to the U.S. Congress, Nathan Lambert presented usage-side indicators distinct from downloads.
+What the ATOM Report measured was downloads, not adoption in production. So this chapter wrote.
 
-On OpenRouter, an inference platform that lets users switch among many models, weekly open-model volume grew from about 1 trillion tokens in a week of September 2025 to about 80 trillion tokens per week.<br/>
-Over the same period, the share of usage going to Chinese models rose from about 70% to over 80%.<br/>
-On OpenCode, an open-source coding agent, about 95% or more of inference volume runs on Chinese models.<br/>
-Research papers show the same trend: among arXiv papers in the major machine-learning categories, the share mentioning Alibaba’s Qwen has reached about 30%, above Meta’s Llama at about 21%.
+In September 2026, in his briefing to the U.S. Congress, Nathan Lambert presented figures from the usage side, separate from downloads.
 
-Lambert himself, however, describes these figures as **approximations** of actual usage.<br/>
-They exclude inference platforms that do not disclose per-model breakdowns, such as Together AI and Fireworks AI, as well as private enterprise deployments.<br/>
-And he states plainly that **there is no good data on how open models are used in countries other than the U.S. and China.**
+Take OpenRouter, an inference platform that lets users switch among many models. Its open-model volume grew from about 1 trillion tokens in a week of September 2025 to about 80 trillion a week. Over the same period, the share going to Chinese models rose from about 70% to over 80%. On OpenCode, an open-source coding agent, about 95% or more of inference volume runs on Chinese models. Research papers show the same trend. Among arXiv papers in the major machine-learning categories, the share mentioning Alibaba’s Qwen has reached about 30%, ahead of Meta’s Llama at about 21%.
 
-The gap this chapter identified—deployment data in the Global South—has been confirmed as a gap by the very researcher who measures this field most closely.<br/>
+Lambert himself, however, describes these figures as **approximations** of actual usage. They leave out inference platforms that do not disclose per-model breakdowns, such as Together AI and Fireworks AI. Private use inside companies is not counted either. And he says plainly that **there is no good data on how open models are used in countries other than the U.S. and China.**
+
+Deployment data in the Global South: the gap this chapter pointed to has been confirmed, still a gap, by the very researcher who measures this field most closely.
+
 **Adoption metrics have begun to appear inside the U.S. and China. Outside them, no one can yet see.**
 
 ## Addendum 2 (October 18, 2026): The Prospectus Is Still Not Visible
 
 (Added on October 18, 2026)<br/>
-This chapter placed Moonshot's "potential Hong Kong listing" at the [Reporting] level and recorded that no company-issued primary document could be found.<br/>
-On September 3, 2026, Reuters reported that Moonshot had filed **confidentially** for a listing on the Hong Kong Stock Exchange.<br/>
-According to three people with knowledge of the plans, the target raise is about US$3 billion, and the valuation in an ongoing funding round is about US$50 billion.<br/>
-Moonshot had not replied to a request for comment. Chinese outlet LatePost reported the filing first, the same week.
+This chapter placed Moonshot's "possible Hong Kong listing" at the [Reporting] level, because no primary document from the company itself could be found.
 
-The valuation this chapter recorded as [Reporting] in July was about US$30 billion. The September reporting says US$50 billion.<br/>
-But **this chapter's judgment does not change.**<br/>
-A confidential filing, as the name says, does not publish a prospectus.<br/>
-A company-issued primary document appears only when the filing turns public and the prospectus is posted on the Hong Kong exchange's site.<br/>
-Until then, the valuation, the raise, and the Alibaba and Tencent stakes all remain [Reporting].
+On September 3, 2026, Reuters reported that Moonshot had filed **confidentially** for a listing on the Hong Kong Stock Exchange. According to three people with knowledge of the plans, the target raise is about US$3 billion, and the valuation in an ongoing funding round is about US$50 billion. Moonshot had not replied to a request for comment. The Chinese outlet LatePost had broken the news earlier the same week.
 
-This chapter wrote that the primary financial data needed to substantiate the story of "open weights as national strategy" does not currently exist in public.<br/>
-**The place where that primary data will first appear has now been identified: the prospectus.**<br/>
-When it is posted, one of this chapter's gaps will close. This book will add to the record at that point.
+In July, the valuation this chapter recorded as [Reporting] was about US$30 billion. The September reporting says US$50 billion. But **this chapter's judgment does not change.**
+
+A confidential filing, as the name says, does not publish a prospectus. A primary document from the company itself appears only when the filing turns public and the prospectus is posted on the Hong Kong exchange's site. Until then, the valuation, the raise, and the Alibaba and Tencent stakes all remain [Reporting].
+
+The primary data that would back up the story of "open weights as national strategy" at the financial level does not currently exist in public. So this chapter wrote.<br/>
+**The place where that data will first appear has now been identified: the prospectus.**
+
+When it is posted, one of this chapter's gaps will close. This book will add to the record then.
 
 *The facts in this addendum are based on reporting by Reuters (September 3, 2026, Hong Kong; Laurie Chen, Kane Wu, and Yantoultra Ngui) and TechNode (same day). No announcement by Moonshot itself could be confirmed; TechNode reports that Moonshot said it had no comment on the market report and had no information to disclose at this time. In this addendum, the filing itself, the target raise, and the valuation are all treated as [Reporting].*
 
 ## Addendum 3 (December 5, 2026): The Language of the State Turned to What Comes Before and After the Weights
 
 (Added on December 5, 2026)<br/>
-Under the title "The Day Openness Became the Language of the State," this chapter described openness from China's side.<br/>
-In November 2026, the language of the state grew louder on the U.S. side too.<br/>
-What it targeted was not the weights themselves.
+Under the title "The Day Openness Became the Language of the State," this chapter told the story of openness from China's side.
+
+In November 2026, the language of the state grew louder on the U.S. side too. But what it was aimed at was not the weights themselves.
 
 ### Controls on Compute
 
-A rule by the U.S. Commerce Department's Bureau of Industry and Security (BIS) took effect on November 19, 2026.<br/>
-It covers certain overseas data centers that remotely provide large amounts of advanced computing power to companies headquartered in China and other restricted jurisdictions.<br/>
-According to VOA (December 3), BIS guidance issued on December 1 requires some operators already providing such services to obtain permission by February 17, 2027, to continue.
+On November 19, 2026, a rule by the U.S. Commerce Department's Bureau of Industry and Security (BIS) took effect. It covers certain overseas data centers that remotely provide large amounts of advanced computing power to companies headquartered in China and other restricted jurisdictions. According to VOA (December 3), BIS guidance issued on December 1 requires some operators already providing such services to obtain permission by February 17, 2027, if they want to continue.
 
-Reuters (November 26, via VOA) reported that Zhipu's GLM-5.5, originally expected in November, was behind schedule and could slip to the first quarter of 2027 or later under the new rules.<br/>
-A person familiar with Moonshot's operations reportedly said that if the company lost all access to overseas computing power, the interval between its major releases could stretch from about six months to more than a year.<br/>
-Both are [press] reports.
+The effects are being reported as well. Reuters (November 26, via VOA) said that Zhipu's GLM-5.5, originally expected in November, was behind schedule and could slip to the first quarter of 2027 or later under the new rules. A person familiar with Moonshot's operations reportedly said that if the company lost all access to overseas computing power, the interval between its major releases could stretch from about six months to more than a year. Both are [press] reports.
 
 ### Exclusion from Procurement
 
-On November 20, the House Committee on Homeland Security and the House Select Committee on China issued a joint investigative report.<br/>
-Among its twelve policy recommendations are these:
+On November 20, the House Committee on Homeland Security and the House Select Committee on China issued a joint investigative report. Among its twelve policy recommendations are these.
 
 * Ban the use of PRC models in federal information systems by statute
 * Bar PRC-developed open-weight models from federal contract deliverables and sensitive defense research
 * Create a federal program to support trusted domestic open-weight models
 * Impose civil and criminal penalties on distillation proxy networks
 
-The report is not binding; lawmakers reportedly plan to advance legislation in early 2027.
+The report is not binding. Lawmakers reportedly plan to advance legislation in early 2027.
 
 ### Being Made in the U.S. Became a Selling Point
 
-On December 1, Amazon released Amazon Ergo (Addendum 5 to Chapters 3 and 4).<br/>
-According to reporting, AWS CEO Matt Garman described Ergo as a U.S.-built open-weight model.<br/>
-CNBC reported that it gives AWS customers a U.S.-made open-weight option as businesses weigh possible U.S. restrictions on the use of Chinese AI models.
+On December 1, Amazon released Amazon Ergo (Addendum 5 to Chapters 3 and 4). According to reporting, AWS CEO Matt Garman described it as a U.S.-built open-weight model. CNBC reported that it gives AWS customers a U.S.-made open-weight option as businesses weigh possible U.S. restrictions on the use of Chinese AI models.
 
-This chapter wrote that China made openness the language of the state.<br/>
+China made openness the language of the state.<br/>
 **In the United States, it is not openness itself but the nationality of the opened weights that is beginning to become the language of the state.**
 
 ### Adoption Indicators Still Point to China
 
-In its "State of Open Source" report of November 30 (updated December 3 to add Ergo), Hugging Face wrote that most of the most-liked open models now come from labs based in China, such as Qwen, Kimi, and DeepSeek.<br/>
-Derivatives built on Qwen reportedly number over 180,000.<br/>
-No breakdown of downloads by country is given. As Addendum 1 to this chapter noted, this too is not a measurement of adoption.
+According to Hugging Face's "State of Open Source" report of November 30 (updated December 3 to add Ergo), most of the most-liked open models now come from labs based in China, such as Qwen, Kimi, and DeepSeek. Derivatives built on Qwen reportedly number over 180,000.
+
+No breakdown of downloads by country is given, however. As Addendum 1 noted, this too is not a measurement of adoption.
 
 ### The Prospectus Is Still Not Visible
 
-Addendum 2 recorded Moonshot's confidential IPO filing as [press].<br/>
-Subsequent reporting is as follows:
+Addendum 2 recorded Moonshot's confidential IPO filing as [press]. Here is what has been reported since.
 
 * Bloomberg (October 6, via Yahoo Finance): Moonshot closed its final private round at a valuation of about $50 billion and is targeting a Hong Kong listing in the first quarter of 2027, considering raising up to $5 billion
 * The Wall Street Journal (November 13, as relayed by multiple outlets): Moonshot has begun unwinding its offshore holding structure ahead of the listing
 
-This book's research could not confirm the publication of a prospectus on the Hong Kong exchange.<br/>
-**Addendum 2's judgment does not change.** The place where the primary data will first appear is still the prospectus.
+This book's research could not confirm the publication of a prospectus on the Hong Kong exchange. **Addendum 2's judgment does not change.** The place where the primary data will first appear is still the prospectus.
 
 ### Before the Weights, and After Them
 
-Within this book's records, no measure has stopped the distributed weights themselves.<br/>
-What the state has begun to move is **compute**, which sits before the weights, and **procurement**, which sits after them.<br/>
+Within this book's records, no measure has stopped the distributed weights themselves. What the state has begun to move is **compute**, which sits before the weights, and **procurement**, which sits after them.
+
 **The state has begun adding new layers to the walls of Privileged Open.**
 
 *The countries subject to the BIS rule and the locations of the covered data centers are not specified in the sources this addendum consulted. The House report's recommendations are based on a summary in reporting (CASRAI, November 21, 2026); the report's text was not directly reviewed in this addendum. All statements about Moonshot's IPO are [press].*
@@ -2932,8 +2536,8 @@ What the state has begun to move is **compute**, which sits before the weights, 
 ## Addendum 4 (December 27, 2026): The Hand of the State Reached for the Weights Themselves
 
 (Added on December 27, 2026)<br/>
-Addendum 3 wrote that what the state had begun to move was compute, which sits before the weights, and procurement, which sits after them.<br/>
-It also recorded that no measure had stopped the distributed weights themselves.<br/>
+What the state had begun to move was compute, before the weights, and procurement, after them. No measure had stopped the distributed weights themselves. That was the record in Addendum 3.
+
 In December came the first bill in this book's records aimed at what lies between the two: **the distribution of weights**.
 
 ```mermaid
@@ -2948,33 +2552,28 @@ flowchart TD
 
 ### Before: Compute Through the Cloud
 
-Besides the distillation provisions covered in Addendum 3 to Chapter 6, S. 6088, passed by both chambers, contains provisions on compute.<br/>
-When companies headquartered in countries of concern, among others, use controlled chips, a license is required even if the use is over a network, such as through a cloud service.<br/>
-The Commerce Department must issue final regulations within 60 days of enactment. Those regulations will set the scale at which the requirement applies.
+S. 6088, passed by both chambers, contains provisions on compute as well as the distillation provisions covered in Addendum 3 to Chapter 6. When companies headquartered in countries of concern, among others, use controlled chips, a license is required even if the use is over a network, such as through a cloud service. The Commerce Department must issue final regulations within 60 days of enactment, and those regulations will set the scale at which the requirement applies.
 
 What Addendum 3 recorded was a Commerce Department rule. **If the bill becomes law, the basis for licensing compute moves from an agency rule to a statute.**
 
-There is movement on the Chinese side as well. Moonshot wrote that Kimi K3.2 Flash, announced on December 22, has been optimized for chips including Huawei's Ascend 950DT and T-Head's Zhenwu M890. This is a statement by a [party-to-the-claim].
+The Chinese side is moving too. Moonshot wrote that Kimi K3.2 Flash, announced on December 22, has been optimized for chips including Huawei's Ascend 950DT and T-Head's Zhenwu M890. This is a statement by a [party-to-the-claim].
 
 ### The Door: Identity Registration to Download Weights
 
-On December 9, 2026, Representatives Gottheimer (Democrat) and Moolenaar (Republican) introduced the TRACE Act (H.R. 11301) in the House.<br/>
-It covers models developed by companies in China and other countries that are above a size to be set by the Commerce Department or are designated by it, among others.
+On December 9, 2026, Representatives Gottheimer (Democrat) and Moolenaar (Republican) introduced the TRACE Act (H.R. 11301) in the House. It covers models developed by companies in China and other countries that are above a size to be set by the Commerce Department or are designated by it, among others.
 
 * **Those who download**: register their name, country, affiliation, and a verified email address and phone number
 * **Those who upload**: individuals need a government ID; organizations need formation documents and verification of their beneficial owners
 * **Records**: the date, time, IP address, and which model was transferred
 * **Penalties**: up to $50,000 per violation for a distribution site
 
-It reaches beyond the original models. **Derivatives** made by fine-tuning, distilling, or quantizing them are also covered.<br/>
-The sponsors' release names Hugging Face and GitHub as examples of the sites concerned. A site that serves users in the United States is covered even if it is based elsewhere.
+It does not stop at the original models. **Derivatives** made by fine-tuning, distilling, or quantizing them are covered as well. The sponsors' release names Hugging Face and GitHub as examples of the sites concerned. A site that serves users in the United States is covered even if it is based elsewhere.
 
-The bill does not ban downloads. It also states that it does not authorize denying access to a user who has registered as required.<br/>
-Even so, if it became law, the meaning of open weights would change.<br/>
-**That anyone could take the weights home without giving a name was a premise of open weights. This bill puts its hand on that premise.**
+The bill does not ban downloads. It also states that it does not authorize denying access to a user who has registered as required. Even so, if it became law, the meaning of open weights would change.
 
-For now, however, the bill has only been introduced. It has been referred to committee, and no vote has been held.<br/>
-The 119th Congress ends on January 3, 2027. If the bill is not enacted by then, it dies and would have to be reintroduced in the next Congress.
+**Anyone could take the weights home without giving a name. That was a premise of open weights, and this bill puts its hand on it.**
+
+For now, however, the bill has only been introduced. It has been referred to committee, and no vote has been held. The 119th Congress ends on January 3, 2027. If the bill is not enacted by then, it dies and would have to be reintroduced in the next Congress.
 
 ### The Prospectus Is Still Not Visible
 
@@ -2983,12 +2582,11 @@ On Moonshot's IPO, this book's research could not confirm the publication of a p
 
 ### All Three Stages Are Now in View
 
-In Addendum 3, the hand of the state was reaching for what comes before and after the weights.<br/>
-December's bill filled in the middle that remained.<br/>
+As of Addendum 3, the hand of the state was reaching for what comes before and after the weights. December's bill filled in the middle that remained.
+
 **The stage before has passed both chambers, the middle has been introduced, and the stage after has been recommended. They are at different points, but the state has begun to lay its hand on all three.**
 
-This chapter wrote about the day openness became the language of the state.<br/>
-What is now being written in the United States is the language of attaching conditions to openness.
+This chapter wrote about the day openness became the language of the state. What is now being written in the United States is the language of attaching conditions to openness.
 
 *The descriptions of S. 6088 and the TRACE Act were both confirmed in the bill texts published on Congress.gov. The President's response is recorded in Addendum 3 to Chapter 6. The statement on Moonshot's IPO rests on information found by search up to late December; the Hong Kong exchange's site was not directly checked.*
 
@@ -3051,11 +2649,12 @@ What is now being written in the United States is the language of attaching cond
 <br/>
 
 ---
+
 # Epilogue: Beyond Privileged Open
 
 ## Eight Walls, All Saying the Same Thing
 
-Across eight chapters, this book has examined eight walls.
+Eight chapters, eight walls.
 
 | Chapter | Wall | What fails to cross |
 |---|---|---|
@@ -3068,8 +2667,7 @@ Across eight chapters, this book has examined eight walls.
 | Chapter 7 | The wall of review | No review exists in law, yet a model stopped for three weeks; the outside cannot be stopped |
 | Chapter 8 | The wall of nations | Openness became the language of the state, but no one has measured real deployment |
 
-The walls expand from matter to discourse, from individuals to states.<br/>
-Yet at every layer, the same proposition repeats.
+The walls spread from matter to discourse, from individuals to states. Yet at every layer, the same scene repeated.
 
 **The frontier opened. But it did not become “open.”**
 
@@ -3077,97 +2675,81 @@ Yet at every layer, the same proposition repeats.
 
 ### Objection 1: “Once the weights are released on July 27, Privileged Open will disappear.”
 
-It will not.<br/>
-Even after the weights are distributed, the 64-accelerator requirement remains. The 1.4–5.6 TB mass remains.<br/>
-If the license contains threshold clauses, the largest commercial users will face the most conditions.<br/>
-**What disappears is unverifiability, not inaccessibility.**
+It will not.
 
-Indeed, the debate will become more precise after July 27.<br/>
-Once Artificial Analysis, Vals AI, METR, and AISI begin replication tests, half of the present controversy will be resolved.<br/>
-**The claim of this book is not that “it will never open.” It is that opening and transferring capability are different things.**
+Even with the weights handed out, the 64-accelerator requirement remains. So does the 1.4–5.6 TB of mass. If the license contains threshold clauses, the larger the commercial use, the more conditions it will carry. **The problem that goes away is not being able to verify. The problem of not being able to reach it stays.**
+
+If anything, the debate gets sharper after July 27. Once Artificial Analysis, Vals AI, METR, and AISI begin their replication tests, half of the present controversy will be settled. This book is not saying that it will never open. **It is saying that opening something and putting it in people’s hands are different things.**
 
 ### Objection 2: “This is merely Chinese propaganda.”
 
-It is not.<br/>
-Artificial Analysis measured an Intelligence Index of 57, placing K3 4th among 189 models.<br/>
-Vals AI measured a Vals Index of 74.70%, placing it 2nd among 38 models.<br/>
-Arena.ai ranked K3 first through blinded human preference.<br/>
-**All are independent organizations without a stake in Moonshot.**
+It is not.
 
-Facts are facts.<br/>
-Underestimation distorts judgment just as surely as overestimation.
+Artificial Analysis measured an Intelligence Index of 57, 4th among 189 models. Vals AI measured a Vals Index of 74.70%, 2nd among 38. At Arena.ai, people choosing blind put K3 in first place. **All three are independent organizations with no stake in Moonshot.**
+
+Facts are facts. Underestimating distorts judgment every bit as much as overestimating.
 
 ### Objection 3: “Proprietary is already finished.”
 
-The data does not support it.<br/>
-Anthropic’s run rate is $47 billion, and more than 1,000 customers spend over $1 million annually.<br/>
-OpenAI earns $2 billion per month, with enterprise revenue above 40%.<br/>
-An estimated 89% of enterprise LLM spending still flows to closed providers.
+The data does not support it.
 
-And above all, those who said the same thing in January 2025 **lost $600 billion**.<br/>
-The Jevons paradox showed that the spread of open weights creates hardware demand rather than destroying it.
+Anthropic’s run rate is $47 billion, and more than 1,000 customers spend over $1 million a year. OpenAI takes in $2 billion a month, with enterprise revenue above 40%. And 89% of enterprise LLM spending is still on the closed side.
 
-**What happens is not collapse. What closed-model companies sell changes from capability to operational assurance.**
+Above all, the people who said the same thing in January 2025 **lost $600 billion.** What the Jevons paradox showed is that the spread of open weights does not destroy demand for hardware. It creates it.
+
+**What is coming is not collapse. What closed models sell is shifting from capability to operational assurance.**
 
 ## What Moved Was the Location of Scarcity
 
-The central proposition of this book can now be stated once more.
+Let us return, one last time, to the heart of this book.
 
-**What moved was not ownership of the model. It was the location of scarcity.**
+**What moved was not ownership of the model. It was where scarcity lies.**
 
-Intelligence is no longer scarce.<br/>
-As Epoch AI measured, the distance from the frontier is three to four months. Wait a few months and comparable weights become broadly available.<br/>
+Intelligence is no longer scarce. As Epoch AI measured, the distance to the frontier is three to four months. Wait a few months more, and anyone can get hold of comparable weights.
+
 So what is scarce now?
 
-**Context that cannot be substituted by weights.**
+**Context, which no weights can stand in for.**
 
-Kimi K3 has 2.8 trillion parameters. It knows nothing about your company’s business processes.<br/>
-Fable 5 has the world’s highest Intelligence Index. It knows nothing about what troubles your customers.<br/>
-**Only what the model does not possess will remain scarce.**
+Kimi K3 has 2.8 trillion parameters. It does not know a single thing about your company’s business processes. Fable 5 has the highest Intelligence Index in the world. It does not know a single thing about what troubles your customers.
+
+**Only what the model does not have will be scarce from here on.**
 
 ## Redefining D&V
 
-I have developed a methodology called *Depth & Velocity*.<br/>
-In the age of Privileged Open, its two axes must be redefined.
+I have been writing about a methodology called *Depth & Velocity*. In the age of Privileged Open, its two axes need new definitions.
 
 **Redefining Depth.**<br/>
-Depth once meant the discernment to select the smartest model.<br/>
-Now Depth means **the proprietary context your organization places on top of publicly available weights**.<br/>
-Primary information. The structure of work. Criteria for judgment. None of these are contained in the weights.<br/>
-**The more models are democratized, the more valuable everything outside the model becomes.**
+Depth used to mean an eye for picking the smartest model. Now it means **the context unique to your company, placed on top of publicly available weights**. Primary information. The structure of the work. The criteria for judgment. None of it is in the weights. The more models are democratized, the more what is not in them is worth.
 
 **Redefining Velocity.**<br/>
-Velocity once meant the speed with which an organization adopted the latest API.<br/>
-Now Velocity means **the speed with which it can design simultaneously for the inside and outside of review**.<br/>
-Fable 5 stopped for three weeks. GPT-5.6 was delayed by 13 days. Kimi K3 did not stop for a single day.<br/>
-**A design that bets on only one side is no longer viable.**
+Velocity used to mean how fast you could keep up with the latest API. Now it means **how fast you can design for the inside and the outside of review at the same time**. Fable 5 was down for three weeks. GPT-5.6 was 13 days late. Kimi K3 did not stop for a single day. A design that bets on only one side no longer works.
 
-The 10:80:10 principle operates here as well.<br/>
-The first 10%: deciding which inference runs where and what your organization retains as proprietary context.<br/>
-The middle 80%: handled by the model, now at nearly the same quality whether open or closed.<br/>
-The final 10%: asking who measured the number.<br/>
-**That final 10% is precisely what this book has done.**
+And the 10:80:10 principle is at work here, too.
+
+The first 10% is judgment: which inference to run where, and what to keep as your own context. The middle 80% is the model’s job, and whether it is open or closed, the quality is now almost the same. The last 10% is judgment again: asking who measured the number.
+
+**What this book has been doing is precisely that last 10%.**
 
 ## What Will Become Certain Six Days Later
 
-This book was written on July 18, 2026.<br/>
-Six days later, three events were scheduled.
+This book was written on July 18, 2026. In the six-day span ahead, three things happen in succession.
 
 * **July 27**: Kimi K3’s weights are scheduled for release. Independent verification becomes possible for the first time
 * **August 1**: The 60-day deadline under EO 14409. Thresholds for “covered frontier models” become concrete
 * **August 2**: Enforcement authority for the EU AI Act’s GPAI obligations takes effect
 
-**Within those six days, half of this book’s factual foundation will be updated.**
+**In those six days, half of this book’s factual foundation will be updated.**
 
 > **Addendum (July 28, 2026)**<br/>
 > On July 27, the weights were released as promised. The license was disclosed at the same time, under the name "Kimi K3 License."<br/>
 > The distribution format was MXFP4, with a reported file size of 1.56 TB. The recommendation of 64 accelerators has not changed.<br/>
-> Details are recorded in the addenda to Chapters 3 and 4.<br/>
-> August 1 (EO 14409) and August 2 (EU AI Act) had not yet arrived at the time of this addendum.
+> Details are in the addenda to Chapters 3 and 4.<br/>
+> At the time of this addendum, August 1 (EO 14409) and August 2 (EU AI Act) are still to come.
 
 > **Addendum (December 5, 2026)**<br/>
 > The August 1 criteria were reported to have been completed as a seven-page framework dated July 31. Its text, however, was withheld in full on October 30.<br/>
-> On August 2, the EU AI Act's enforcement powers took effect. The recipients of the first requests for information have not been named.<br/>
+> On August 2, the EU AI Act's enforcement powers took effect. Who received the first requests for information has not been made public.<br/>
 > Details are in Addendum 2 to Chapter 7.
 
 > **Addendum (December 27, 2026)**<br/>
@@ -3176,20 +2758,19 @@ Six days later, three events were scheduled.
 > At the same time, more hands appeared in front of the door. Europe, too, drew a line in its license, and in the United States a bill was introduced to require identity registration for downloads (Addendum 6 to Chapter 4 and Addendum 4 to Chapter 8).<br/>
 > **In the month the physical barrier came down one step below the top, the barriers of institutions and the state stepped forward.**
 
-But one thing will not change:<br/>
-**the discipline of continuing to ask, “Who measured it?”**
+But one thing will not be updated.<br/>
+**The habit of asking, again and again, “Who measured it?”**
 
-In this field, unverified numbers become assumptions without ever being verified.<br/>
-Only those who can stand outside the chain—not as a [Vendor], [Interested Party], or [Reporter]—can escape it.
+In this field today, unverified numbers harden into assumptions without ever being verified. Only those who can stand somewhere other than [Vendor], [Interested Party], or [Reporter] can step outside that chain.
 
-I wrote this book from that position.<br/>
-I do not sell Kimi K3. I do not sell proprietary APIs.<br/>
-No GEO tool or consulting contract is tied to this conclusion.<br/>
-**That is why I can write this:**
+I wrote this book standing there. I am not in the business of selling Kimi K3. I am not in the business of selling proprietary APIs. No GEO tool and no consulting contract is tied to this conclusion.
+
+**That is why I can write this.**
 
 **The frontier opened. But it did not become “open.”**<br/>
-And in a world where both are true at once, the scarce resource is not the weights.<br/>
-**It is your context—the context the weights do not possess.**
+And in a world where both are true at once, what is scarce is not the weights.
+
+**It is your context, which the weights do not have.**
 
 <br/>
 
